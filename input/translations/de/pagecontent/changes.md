@@ -40,6 +40,12 @@
   MÜSSEN die Komponente (Untermedikation) referenzieren, nicht nur die Packung. Eine PZN-Verordnung
   einer Packung wird durch eine Packungs-Verordnung plus je eine Verordnung pro Komponente
   (`basedOn`) abgebildet; siehe Startseite ([HDB-986](https://hl7germany.atlassian.net/browse/HDB-986)).
+* `Changed`: [UML-Diagramme](uml-diagrams.html), [MII LM Medikation](StructureDefinition-mii-lm-medikation.html) — UML-Klassendiagramm und
+  logisches Modell zeigen `Bestandteil` als optional (`1..*` → `0..*`), passend zum
+  Medication-Profil. Das Diagramm wird jetzt aus der PlantUML-Quelle `Medikation_v2.0.puml`
+  erzeugt, die das bisherige StarUML-Bild mit gleichen Klassen und gleichem Layout ersetzt
+  ([HDB-980](https://hl7germany.atlassian.net/browse/HDB-980),
+  [HDB-1038](https://hl7germany.atlassian.net/browse/HDB-1038)).
 
 **Version 2027.0.0-ballot** — 11.09.2026
 

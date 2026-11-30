@@ -41,6 +41,12 @@ Changes from the ballot reconciliation of 2027.0.0-ballot:
   reference the component (sub-`Medication`), not only the package. A PZN order of a package is
   represented by a package request plus one request per component (`basedOn`); see the home page
   ([HDB-986](https://hl7germany.atlassian.net/browse/HDB-986)).
+* `Changed`: [UML diagrams](uml-diagrams.html), [MII LM Medikation](StructureDefinition-mii-lm-medikation.html) — the UML class diagram and the
+  logical model show `Bestandteil` as optional (`1..*` → `0..*`), in line with the Medication
+  profile. The diagram is now rendered from the PlantUML source `Medikation_v2.0.puml`, which
+  replaces the former StarUML image with the same classes and layout
+  ([HDB-980](https://hl7germany.atlassian.net/browse/HDB-980),
+  [HDB-1038](https://hl7germany.atlassian.net/browse/HDB-1038)).
 
 **Version 2027.0.0-ballot** — 2026-09-11
 
