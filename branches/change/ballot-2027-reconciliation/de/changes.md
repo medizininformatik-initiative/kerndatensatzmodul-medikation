@@ -5,7 +5,7 @@
 
 ## Änderungshistorie
 
- Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md). 
+Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
 
 ### Release Notes
 
@@ -21,6 +21,7 @@
 * `Added`: [MII PR Medikation MedicationAdministration](StructureDefinition-mii-pr-medikation-medication-administration.md) — Hinweis, dass `effective[x]` als Best Practice nach ISiK Stufe 6 sekundengenau angegeben werden SOLL; gröbere Angaben bleiben gültig. MedicationStatement bleibt unverändert ([HDB-985](https://hl7germany.atlassian.net/browse/HDB-985)).
 * `Added`: [MII PR Medikation MedicationStatement](StructureDefinition-mii-pr-medikation-medication-statement.md), [MII PR Medikation MedicationAdministration](StructureDefinition-mii-pr-medikation-medication-administration.md) — Best Practice aus ISiK Stufe 6 zur Pausierung einer Medikation: mehrere Ressourcen statt Überschreiben einer bestehenden. Der Status der ersten Ressource nach einer Fortsetzung ist eine offene Frage; eine aktuelle Implementierung ist beschrieben, Rückmeldungen sind erwünscht ([HDB-979](https://hl7germany.atlassian.net/browse/HDB-979)).
 * `Changed`: [MII PR Medikation MedicationRequest](StructureDefinition-mii-pr-medikation-medication-request.md), [MII PR Medikation MedicationStatement](StructureDefinition-mii-pr-medikation-medication-statement.md), [MII PR Medikation MedicationAdministration](StructureDefinition-mii-pr-medikation-medication-administration.md) — Kombinationspackungen: Verordnung, Medikationseintrag und Verabreichung MÜSSEN die Komponente (Untermedikation) referenzieren, nicht nur die Packung. Eine PZN-Verordnung einer Packung wird durch eine Packungs-Verordnung plus je eine Verordnung pro Komponente (`basedOn`) abgebildet; siehe Startseite ([HDB-986](https://hl7germany.atlassian.net/browse/HDB-986)).
+* `Changed`: [UML-Diagramme](uml-diagrams.md), [MII LM Medikation](StructureDefinition-mii-lm-medikation.md) — UML-Klassendiagramm und logisches Modell zeigen `Bestandteil` als optional (`1..*` → `0..*`), passend zum Medication-Profil. Das Diagramm wird jetzt aus der PlantUML-Quelle `Medikation_v2.0.puml` erzeugt, die das bisherige StarUML-Bild mit gleichen Klassen und gleichem Layout ersetzt ([HDB-980](https://hl7germany.atlassian.net/browse/HDB-980), [HDB-1038](https://hl7germany.atlassian.net/browse/HDB-1038)).
 
 **Version 2027.0.0-ballot** — 11.09.2026
 

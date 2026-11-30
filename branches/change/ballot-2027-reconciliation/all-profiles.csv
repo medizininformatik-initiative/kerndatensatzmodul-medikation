@@ -111,8 +111,8 @@ ext-1:Must have either extensions or value[x], not both {extension.exists() != v
 ","Code","Ein Code (oder eine Reihe von Codes), die dieses Medikament spezifizieren, oder eine Textbeschreibung, wenn kein Code verfügbar ist.","FHIR-Mapping: Medication.code","","","","","","","","",,,,,"",,,,"BasismodulMedikation.Medikation.Code",0,1,"",""
 "mii-lm-medikation","BasismodulMedikation.Medikation.Darreichungsform","BasismodulMedikation.Medikation.Darreichungsform","","","",0,1,"","","","CodeableConcept {[]} {[]}
 ","Darreichungsform","Darreichungsform nach EDQM","FHIR-Mapping: Medication.form","","","","","","","","",,,,,"",,,,"BasismodulMedikation.Medikation.Darreichungsform",0,1,"",""
-"mii-lm-medikation","BasismodulMedikation.Medikation.Bestandteil","BasismodulMedikation.Medikation.Bestandteil","","","",1,*,"","","","BackboneElement {[]} {[]}
-","Bestandteil","Aktiver oder nicht-aktiver Inhaltsstoff. Identifiziert einen bestimmten Bestandteil der Medikation.","FHIR-Mapping: Medication.ingredient","","","","","","","","",,,,,"",,,,"BasismodulMedikation.Medikation.Bestandteil",1,*,"","ele-1:All FHIR elements must have a @value or children {hasValue() or (children().count() > id.count())}
+"mii-lm-medikation","BasismodulMedikation.Medikation.Bestandteil","BasismodulMedikation.Medikation.Bestandteil","","","",0,*,"","","","BackboneElement {[]} {[]}
+","Bestandteil","Aktiver oder nicht-aktiver Inhaltsstoff. Identifiziert einen bestimmten Bestandteil der Medikation.","FHIR-Mapping: Medication.ingredient","","","","","","","","",,,,,"",,,,"BasismodulMedikation.Medikation.Bestandteil",0,*,"","ele-1:All FHIR elements must have a @value or children {hasValue() or (children().count() > id.count())}
 "
 "mii-lm-medikation","BasismodulMedikation.Medikation.Bestandteil.id","BasismodulMedikation.Medikation.Bestandteil.id","","","",0,1,"","","","string {[]} {[]}
 ","Unique id for inter-element referencing","Unique id for the element within a resource (for internal references). This may be any string value that does not contain spaces.","","","","","","","","","",,,,,"",,,,"Element.id",0,1,"",""
