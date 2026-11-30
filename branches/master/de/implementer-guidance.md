@@ -6,6 +6,8 @@
 
 ## Anleitung für Implementierende
 
+Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
+
 ### Kontext im Gesamtprojekt / Bezüge zu anderen Modulen
 
 Die Medikamentenverordnung und -vergabe sind Kernprozesse der Routineversorgung und finden an allen Kliniken der MII statt. Der Anteil digital dokumentierter Verordnungen ist zwischen den Standorten in Bezug auf den Strukturierungsgrad, die abgedeckten Populationen und Medikamente jedoch sehr unterschiedlich. Ein Gesamtüberblick zur Verfügbarkeit strukturierter Medikationsdaten an den Konsortialstandorten liegt aktuell nicht vor. Diesem Umstand wird durch die vorgeschlagene abgestufte Bereitstellung — abhängig von den vorhandenen Daten — Rechnung getragen. Die Dokumentation von Medikationsplänen ist gesetzlich vorgeschrieben und sollte an allen Standorten verfügbar sein, wobei auch hier der Anteil strukturierter Dokumentation sehr unterschiedlich ist.

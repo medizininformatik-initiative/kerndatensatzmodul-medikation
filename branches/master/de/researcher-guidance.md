@@ -6,7 +6,7 @@
 
 ## Anleitung für Forschende
 
- Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md). 
+Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
 
 > Diese Seite ist bei der Migration neu geschrieben worden. Der Simplifier-Guide hatte keine Anleitung für Forschende; der Text fasst Aussagen aus Modulbeschreibung, Terminologien und Kontextkapitel für diese Zielgruppe zusammen. Fachlich zu prüfen.
 

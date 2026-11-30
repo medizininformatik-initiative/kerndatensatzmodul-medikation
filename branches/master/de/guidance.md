@@ -5,7 +5,7 @@
 
 ## Anleitung
 
- Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md). 
+Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
 
 > Diese Einleitung und die Linkliste sind bei der Migration neu entstanden — die Quell-Hubseite trug nur den Satz „Diese Seite wurde absichtlich leer gelassen".
 
