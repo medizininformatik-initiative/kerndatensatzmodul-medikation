@@ -15,8 +15,8 @@ created from the
 and keeps that template's tooling (workflows, scripts, convention checker).
 `ig.ini` references the MII IG template
 [`ig-template-mii-kds`](https://github.com/medizininformatik-initiative/ig-template-mii-kds)
-by repository URL until the package is published; the vendored `ig-template/`
-is the offline fallback (see
+by repository URL until the package is published; there is no vendored
+`ig-template/` copy in this module (see
 [`docs/recipes/switch-template-to-published.md`](docs/recipes/switch-template-to-published.md)).
 See [`README.md`](README.md) for the module itself.
 
@@ -69,10 +69,11 @@ Author identity is the configured human committer.
   Jekyll in `ig-publisher.yml`, `go-publish.yml`, `module-release.yml`; the
   SUSHI fallback in `validation.yml`). `scripts/toolchain-pins.test.mjs` fails
   on drift; change them together.
-- **`ig-template/` is a machine-synced mirror**, maintained by
-  `scripts/sync-ig-template.sh` (`--check` fails on drift; `sync-ig-template.yml`
-  runs it). Never hand-edit it, and never rewrite the `template =` line in
-  `ig.ini` into a package pin before the package is published.
+- **The IG template is not vendored here.** `ig.ini` references
+  [`ig-template-mii-kds`](https://github.com/medizininformatik-initiative/ig-template-mii-kds) by URL; there is no
+  `ig-template/` folder to sync. Template fixes go to that repository, not
+  into this module. Never rewrite the `template =` line into a package pin
+  before the package is published.
 - **The single convention checker** is `wiki-consistency-check` +
   `scripts/convention-check.mjs`. Do not add a second metadata linter.
   `convention-check.yml` also runs `scripts/language-model-check.sh` — a
