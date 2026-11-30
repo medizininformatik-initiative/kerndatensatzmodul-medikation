@@ -98,8 +98,7 @@ Security Label: [test health data (Details: ActReason code HTEST = 'test health 
       },
       {
         "system" : "http://terminology.hl7.org/CodeSystem/CAS",
-        "code" : "11116-97-5",
-        "display" : "Calcium lactate gluconate"
+        "code" : "11116-97-5"
       },
       {
         "system" : "http://snomed.info/sct",
@@ -148,8 +147,7 @@ Security Label: [test health data (Details: ActReason code HTEST = 'test health 
       },
       {
         "system" : "http://terminology.hl7.org/CodeSystem/CAS",
-        "code" : "471-34-1",
-        "display" : "Calcium carbonate"
+        "code" : "471-34-1"
       },
       {
         "system" : "http://snomed.info/sct",
@@ -212,8 +210,7 @@ Security Label: [test health data (Details: ActReason code HTEST = 'test health 
       },
       {
         "system" : "http://terminology.hl7.org/CodeSystem/CAS",
-        "code" : "14127-61-8",
-        "display" : "Calcium cation"
+        "code" : "14127-61-8"
       },
       {
         "system" : "http://snomed.info/sct",
