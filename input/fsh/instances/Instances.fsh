@@ -49,7 +49,7 @@ Usage: #example
 * ingredient[=].extension.url = "http://fhir.de/StructureDefinition/WirkstofftypEX"
 * ingredient[=].extension.valueCoding = $cs-wirkstofftyp-de#PIN
 * ingredient[=].itemCodeableConcept.coding[0] = $fdasis#472LWJ3Y9N "CALCIUM LACTATE GLUCONATE"
-* ingredient[=].itemCodeableConcept.coding[+] = $cas#11116-97-5 "Calcium lactate gluconate"
+* ingredient[=].itemCodeableConcept.coding[+] = $cas#11116-97-5
 * ingredient[=].itemCodeableConcept.coding[+] = $sct-no-ver#422232005 "Calcium lactate gluconate (substance)"
 * ingredient[=].strength.numerator = 2945.15 'mg' "milligram"
 * ingredient[=].strength.denominator = 1 '1' "Effervescent tablet"
@@ -58,7 +58,7 @@ Usage: #example
 * ingredient[=].extension.url = "http://fhir.de/StructureDefinition/WirkstofftypEX"
 * ingredient[=].extension.valueCoding = $cs-wirkstofftyp-de#PIN
 * ingredient[=].itemCodeableConcept.coding[0] = $fdasis#H0G9379FGK "CALCIUM CARBONATE"
-* ingredient[=].itemCodeableConcept.coding[+] = $cas#471-34-1 "Calcium carbonate"
+* ingredient[=].itemCodeableConcept.coding[+] = $cas#471-34-1
 * ingredient[=].itemCodeableConcept.coding[+] = $sct-no-ver#387307005 "Calcium carbonate (substance)"
 * ingredient[=].strength.numerator = 300 'mg' "milligram"
 * ingredient[=].strength.denominator = 1 '1' "Effervescent tablet"
@@ -73,7 +73,7 @@ Usage: #example
 * ingredient[=].extension[=].extension.valueUri = "#ing_2"
 * ingredient[=].extension[=].url = "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/wirkstoffrelation"
 * ingredient[=].itemCodeableConcept.coding[0] = $fdasis#2M83C4R6ZB "CALCIUM CATION"
-* ingredient[=].itemCodeableConcept.coding[+] = $cas#14127-61-8 "Calcium cation"
+* ingredient[=].itemCodeableConcept.coding[+] = $cas#14127-61-8
 * ingredient[=].itemCodeableConcept.coding[+] = $sct-no-ver#5540006 "Calcium (substance)"
 * ingredient[=].strength.numerator = 500.54 'mg' "milligram"
 * ingredient[=].strength.denominator = 1 '1' "Effervescent tablet"
