@@ -97,11 +97,18 @@ export function parseWorkflowEnvPin(yamlText, key) {
  * Parse the `dependencies:` block of a sushi-config.yaml into { id: version }.
  * Taken over from the MII KDS sample IG's scripts/check-updates.py: only pinned
  * (version starts with a digit), non-commented entries count; the block ends
- * at the first non-indented line.
+ * at the first non-indented line. Besides the short form `id: 1.2.3` it reads
+ * SUSHI's long form, where the id stands alone and an indented `version:` (and
+ * e.g. `uri:`) follows:
+ *
+ *   de.ihe-d.terminology:
+ *     version: 3.0.1
+ *     uri: http://…/ImplementationGuide/…
  */
 export function parseSushiDependencies(yamlText) {
   const deps = {};
   let inBlock = false;
+  let pending = null; // { id, indent } of a long-form entry awaiting `version:`
   for (const line of yamlText.split("\n")) {
     if (/^dependencies:/.test(line)) {
       inBlock = true;
@@ -109,7 +116,19 @@ export function parseSushiDependencies(yamlText) {
     }
     if (!inBlock) continue;
     if (/^\S/.test(line)) break; // end of the dependencies block
-    if (line.trimStart().startsWith("#")) continue;
+    if (line.trim() === "" || line.trimStart().startsWith("#")) continue;
+    const indent = line.length - line.trimStart().length;
+    if (pending && indent > pending.indent) {
+      const v = line.match(/^\s+version:\s*["']?([0-9][^\s#"']*)/);
+      if (v) deps[pending.id] = v[1];
+      continue; // other long-form keys (uri, reason, …) are not versions
+    }
+    pending = null;
+    const long = line.match(/^(\s+)([a-z0-9.\-]+):\s*(#.*)?$/);
+    if (long) {
+      pending = { id: long[2], indent: long[1].length };
+      continue;
+    }
     const m = line.match(/^\s+([a-z0-9.\-]+):\s*([0-9][^\s#]*)/);
     if (m) deps[m[1]] = m[2];
   }
