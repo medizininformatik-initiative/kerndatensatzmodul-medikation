@@ -63,6 +63,10 @@ Weitere Änderungen:
   `de.ihe-d.terminology` trägt jetzt eine `ImplementationGuide`-uri. Das Paket enthält keine
   ImplementationGuide-Ressource, daher war die erzeugte uri der bloße Paket-Canonical, den der
   IG Publisher als Fehler meldet (`IG_DEPENDENCY_DIRECT`).
+* `Changed`: [ImplementationGuide](ImplementationGuide-mii-ig-medikation.html) — Abhängigkeiten
+  `hl7.terminology.r4` 7.3.0 → 7.5.0 und `hl7.fhir.uv.extensions.r4` 5.3.0 → 5.4.1, abgestimmt
+  mit dem MII-Metamodul. Das Extensions Pack 5.4.x setzt THO 7.5.0 voraus, daher werden beide
+  Pins gemeinsam angehoben.
 
 **Version 2027.0.0-ballot** — 11.09.2026
 
