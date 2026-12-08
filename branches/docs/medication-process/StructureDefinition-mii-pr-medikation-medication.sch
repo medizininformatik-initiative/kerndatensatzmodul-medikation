@@ -10,12 +10,6 @@
     single schematron that validates contained resources (if you have any) 
   -->
   <sch:pattern>
-    <sch:title>f:Medication</sch:title>
-    <sch:rule context="f:Medication">
-      <sch:assert test="count(f:ingredient) &gt;= 1">ingredient: minimum cardinality of 'ingredient' is 1</sch:assert>
-    </sch:rule>
-  </sch:pattern>
-  <sch:pattern>
     <sch:title>f:Medication/f:meta</sch:title>
     <sch:rule context="f:Medication/f:meta">
       <sch:assert test="count(f:id) &lt;= 1">id: maximum cardinality of 'id' is 1</sch:assert>
@@ -85,7 +79,7 @@
   <sch:pattern>
     <sch:title>f:Medication/f:ingredient</sch:title>
     <sch:rule context="f:Medication/f:ingredient">
-      <sch:assert test="count(f:extension[@url = 'https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/wirkstofftyp']) &lt;= 1">extension with URL = 'https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/wirkstofftyp': maximum cardinality of 'extension' is 1</sch:assert>
+      <sch:assert test="count(f:extension[@url = 'http://fhir.de/StructureDefinition/WirkstofftypEX']) &lt;= 1">extension with URL = 'http://fhir.de/StructureDefinition/WirkstofftypEX': maximum cardinality of 'extension' is 1</sch:assert>
     </sch:rule>
   </sch:pattern>
   <sch:pattern>

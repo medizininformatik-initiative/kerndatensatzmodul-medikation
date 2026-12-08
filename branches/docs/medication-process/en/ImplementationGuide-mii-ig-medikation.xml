@@ -1136,6 +1136,17 @@
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ConceptMap"/>
+      </extension>
+      <reference>
+        <reference value="ConceptMap/mii-cm-medikation-wirkstofftyp"/>
+      </reference>
+      <name value="MII CM Medikation Wirkstofftyp"/>
+      <description value="Abbildung der veralteten MII-Wirkstofftypen auf das CodeSystem WirkstofftypCS der deutschen Basisprofile (de.basisprofil.r4)."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
         <valueString value="CapabilityStatement"/>
       </extension>
       <reference>
@@ -1230,7 +1241,7 @@
         <reference value="StructureDefinition/mii-pr-medikation-medication"/>
       </reference>
       <name value="MII PR Medikation Medication"/>
-      <description value="Dieses Profil beschreibt die Medikation, die angesetzt, geplant oder verabreicht wird. Es kann sich um ein Fertigarzneimittel oder eine Rezeptur handeln. Auch die Angabe nur des Wirkstoffes ist möglich. Die Angabe mindestens eines Wirkstoffes wird verlangt."/>
+      <description value="Dieses Profil beschreibt die Medikation, die angesetzt, geplant oder verabreicht wird. Es kann sich um ein Fertigarzneimittel oder eine Rezeptur handeln. Auch die Angabe nur des Wirkstoffes ist möglich. Die Medikation MUSS über einen Code oder mindestens einen Bestandteil identifiziert werden; die Angabe des Wirkstoffes SOLL erfolgen."/>
       <exampleBoolean value="false"/>
     </resource>
     <resource>

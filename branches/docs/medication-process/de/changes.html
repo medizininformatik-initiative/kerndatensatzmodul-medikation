@@ -313,6 +313,53 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 <h3 id="release-notes">Release Notes</h3>
 
+<p><strong>Version 2027.0.0</strong> — unveröffentlicht</p>
+
+<!-- Ab 2027.0.0 beginnt jeder Eintrag mit einem Link auf das betroffene Artefakt. -->
+
+<p>Änderungen aus der Ballot-Kommentierung zu 2027.0.0-ballot:</p>
+
+<ul>
+  <li><code class="language-plaintext highlighter-rouge">Changed</code>: <a href="StructureDefinition-mii-pr-medikation-medication.html">MII PR Medikation Medication</a> — <code class="language-plaintext highlighter-rouge">Medication.ingredient</code> ist optional (<code class="language-plaintext highlighter-rouge">1..*</code> → <code class="language-plaintext highlighter-rouge">0..*</code>), sodass ein nur per
+PZN oder ATC kodiertes Fertigarzneimittel ohne Platzhalter-Bestandteil konform ist.
+Die neue Invariante <code class="language-plaintext highlighter-rouge">mii-med-1</code> verlangt einen <code class="language-plaintext highlighter-rouge">code</code> oder mindestens ein <code class="language-plaintext highlighter-rouge">ingredient</code>
+(<a href="https://hl7germany.atlassian.net/browse/HDB-980">HDB-980</a>,
+<a href="https://hl7germany.atlassian.net/browse/HDB-1038">HDB-1038</a>).</li>
+  <li><code class="language-plaintext highlighter-rouge">Changed</code>: <a href="StructureDefinition-mii-pr-medikation-medication-request.html">MII PR Medikation MedicationRequest</a> — <code class="language-plaintext highlighter-rouge">MedicationRequest.doNotPerform</code> ist erlaubt und Must Support
+(<code class="language-plaintext highlighter-rouge">0..0</code> → <code class="language-plaintext highlighter-rouge">0..1</code>), wie in ISiK Stufe 6, sodass ISiK-Verordnungen mit diesem Element
+konform sind (<a href="https://hl7germany.atlassian.net/browse/HDB-984">HDB-984</a>).</li>
+  <li><code class="language-plaintext highlighter-rouge">Changed</code>: <a href="StructureDefinition-mii-pr-medikation-medication.html">MII PR Medikation Medication</a> — <code class="language-plaintext highlighter-rouge">Medication.status</code> ist Must Support, mit dem Hinweis, dass <code class="language-plaintext highlighter-rouge">inactive</code>
+und <code class="language-plaintext highlighter-rouge">entered-in-error</code> ausgewertet werden müssen. Anders als in ISiK Stufe 6 bleibt
+<code class="language-plaintext highlighter-rouge">status</code> optional (<code class="language-plaintext highlighter-rouge">0..1</code>) (<a href="https://hl7germany.atlassian.net/browse/HDB-982">HDB-982</a>).</li>
+  <li><code class="language-plaintext highlighter-rouge">Changed</code>: <a href="StructureDefinition-mii-pr-medikation-medication-administration.html">MII PR Medikation MedicationAdministration</a> — <strong>breaking:</strong> <code class="language-plaintext highlighter-rouge">MedicationAdministration.dosage.dose</code> ist (<em>required</em>)
+an <code class="language-plaintext highlighter-rouge">DosageDoseQuantityDE</code> gebunden, die Bindung, die MedicationRequest und
+MedicationStatement über <code class="language-plaintext highlighter-rouge">DosageDE</code> bereits verwenden. Dosisangaben in anderen
+Einheiten werden ungültig (<a href="https://hl7germany.atlassian.net/browse/HDB-967">HDB-967</a>).</li>
+  <li><code class="language-plaintext highlighter-rouge">Deprecated</code>: <a href="StructureDefinition-mii-pr-medikation-medication.html">MII PR Medikation Medication</a>, <a href="StructureDefinition-mii-ex-medikation-wirkstofftyp.html">MII EX Medikation Wirkstofftyp</a> — der Wirkstofftyp verwendet die Basisprofil-DE-Extension
+<code class="language-plaintext highlighter-rouge">WirkstofftypEX</code> (Codes aus <code class="language-plaintext highlighter-rouge">WirkstofftypCS</code>), wie ISiK. MII-Extension, ValueSet und
+CodeSystem bleiben im Leitfaden, sind veraltet und werden in einem späteren Release stillgelegt;
+die Invariante <code class="language-plaintext highlighter-rouge">mii-med-2</code> warnt bei Verwendung der MII-Extension. Die neue ConceptMap
+<a href="ConceptMap-mii-cm-medikation-wirkstofftyp.html">MII CM Medikation Wirkstofftyp</a> bildet die MII-Codes auf <code class="language-plaintext highlighter-rouge">WirkstofftypCS</code> ab. Beispiele angepasst
+(<a href="https://hl7germany.atlassian.net/browse/HDB-983">HDB-983</a>).</li>
+  <li><code class="language-plaintext highlighter-rouge">Added</code>: <a href="StructureDefinition-mii-pr-medikation-medication-administration.html">MII PR Medikation MedicationAdministration</a> — Hinweis, dass <code class="language-plaintext highlighter-rouge">effective[x]</code> als Best Practice nach ISiK Stufe 6
+sekundengenau angegeben werden SOLL; gröbere Angaben bleiben gültig. MedicationStatement
+bleibt unverändert (<a href="https://hl7germany.atlassian.net/browse/HDB-985">HDB-985</a>).</li>
+  <li><code class="language-plaintext highlighter-rouge">Added</code>: <a href="StructureDefinition-mii-pr-medikation-medication-statement.html">MII PR Medikation MedicationStatement</a>, <a href="StructureDefinition-mii-pr-medikation-medication-administration.html">MII PR Medikation MedicationAdministration</a> — Best Practice aus ISiK Stufe 6 zur Pausierung einer Medikation: mehrere
+Ressourcen statt Überschreiben einer bestehenden. Der Status der ersten Ressource nach einer
+Fortsetzung ist eine offene Frage; eine aktuelle Implementierung ist beschrieben,
+Rückmeldungen sind erwünscht (<a href="https://hl7germany.atlassian.net/browse/HDB-979">HDB-979</a>).</li>
+  <li><code class="language-plaintext highlighter-rouge">Changed</code>: <a href="StructureDefinition-mii-pr-medikation-medication-request.html">MII PR Medikation MedicationRequest</a>, <a href="StructureDefinition-mii-pr-medikation-medication-statement.html">MII PR Medikation MedicationStatement</a>, <a href="StructureDefinition-mii-pr-medikation-medication-administration.html">MII PR Medikation MedicationAdministration</a> — Kombinationspackungen: Verordnung, Medikationseintrag und Verabreichung
+MÜSSEN die Komponente (Untermedikation) referenzieren, nicht nur die Packung. Eine PZN-Verordnung
+einer Packung wird durch eine Packungs-Verordnung plus je eine Verordnung pro Komponente
+(<code class="language-plaintext highlighter-rouge">basedOn</code>) abgebildet; siehe Startseite (<a href="https://hl7germany.atlassian.net/browse/HDB-986">HDB-986</a>).</li>
+  <li><code class="language-plaintext highlighter-rouge">Changed</code>: <a href="uml-diagrams.html">UML-Diagramme</a>, <a href="StructureDefinition-mii-lm-medikation.html">MII LM Medikation</a> — UML-Klassendiagramm und
+logisches Modell zeigen <code class="language-plaintext highlighter-rouge">Bestandteil</code> als optional (<code class="language-plaintext highlighter-rouge">1..*</code> → <code class="language-plaintext highlighter-rouge">0..*</code>), passend zum
+Medication-Profil. Das Diagramm wird jetzt aus der PlantUML-Quelle <code class="language-plaintext highlighter-rouge">Medikation_v2.0.puml</code>
+erzeugt, die das bisherige StarUML-Bild mit gleichen Klassen und gleichem Layout ersetzt
+(<a href="https://hl7germany.atlassian.net/browse/HDB-980">HDB-980</a>,
+<a href="https://hl7germany.atlassian.net/browse/HDB-1038">HDB-1038</a>).</li>
+</ul>
+
 <p><strong>Version 2027.0.0-ballot</strong> — 11.09.2026</p>
 
 <ul>
@@ -435,7 +482,7 @@ genannten Korrekturen.</em></p>
 
           IG © 2019+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.netzwerk-universitaetsmedizin.de">NUM-DIZ</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.medikation#2027.0.0-ballot basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
-          Erstellt <span title="Tue, Dec 8, 2026 11:46+0000">2026-12-08</span>
+          Erstellt <span title="Tue, Dec 8, 2026 14:00+0000">2026-12-08</span>
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
             <!-- Branding override for the fhir2.base.template footer fragment.

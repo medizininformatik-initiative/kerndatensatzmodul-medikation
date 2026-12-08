@@ -1,13 +1,14 @@
 MII_IG_Medikation : Validation Results
 =========================================
 
-err = 4, warn = 390, info = 2041
+err = 1, warn = 393, info = 2053
 $--
 Generated $--. FHIR version $-- for de.medizininformatikinitiative.kerndatensatz.medikation#$-- (canonical = https://www.medizininformatik-initiative.de/fhir/core/modul-medikation)
  Build Errors : 0 / 29 / 0
  /home/runner/work/kerndatensatzmodul-medikation/kerndatensatzmodul-medikation/fsh-generated/resources/CapabilityStatement-mii-cps-medikation-capabilitystatement : 0 / 2 / 140
  /home/runner/work/kerndatensatzmodul-medikation/kerndatensatzmodul-medikation/fsh-generated/resources/CodeSystem-mii-cs-medikation-pzn-sales-status-code : 0 / 3 / 19
  /home/runner/work/kerndatensatzmodul-medikation/kerndatensatzmodul-medikation/fsh-generated/resources/CodeSystem-mii-cs-medikation-wirkstofftyp : 0 / 3 / 28
+ /home/runner/work/kerndatensatzmodul-medikation/kerndatensatzmodul-medikation/fsh-generated/resources/ConceptMap-mii-cm-medikation-wirkstofftyp : 0 / 2 / 8
  /home/runner/work/kerndatensatzmodul-medikation/kerndatensatzmodul-medikation/fsh-generated/resources/Encounter-mii-exa-medikation-einrichtungskontakt : 0 / 0 / 1
  /home/runner/work/kerndatensatzmodul-medikation/kerndatensatzmodul-medikation/fsh-generated/resources/ImplementationGuide-mii-ig-medikation : 1 / 9 / 71
  /home/runner/work/kerndatensatzmodul-medikation/kerndatensatzmodul-medikation/fsh-generated/resources/List-mii-exa-medikation-list-admission : 0 / 0 / 2
@@ -15,7 +16,7 @@ Generated $--. FHIR version $-- for de.medizininformatikinitiative.kerndatensatz
  /home/runner/work/kerndatensatzmodul-medikation/kerndatensatzmodul-medikation/fsh-generated/resources/List-mii-exa-medikation-medikationsliste-aufnahmemedikation : 0 / 0 / 2
  /home/runner/work/kerndatensatzmodul-medikation/kerndatensatzmodul-medikation/fsh-generated/resources/Medication-mii-exa-medikation-medication-ass-100 : 0 / 2 / 6
  /home/runner/work/kerndatensatzmodul-medikation/kerndatensatzmodul-medikation/fsh-generated/resources/Medication-mii-exa-medikation-medication-caelyx : 0 / 3 / 6
- /home/runner/work/kerndatensatzmodul-medikation/kerndatensatzmodul-medikation/fsh-generated/resources/Medication-mii-exa-medikation-medication-calcium : 3 / 13 / 10
+ /home/runner/work/kerndatensatzmodul-medikation/kerndatensatzmodul-medikation/fsh-generated/resources/Medication-mii-exa-medikation-medication-calcium : 0 / 13 / 10
  /home/runner/work/kerndatensatzmodul-medikation/kerndatensatzmodul-medikation/fsh-generated/resources/Medication-mii-exa-medikation-medication-dolomo : 0 / 3 / 6
  /home/runner/work/kerndatensatzmodul-medikation/kerndatensatzmodul-medikation/fsh-generated/resources/Medication-mii-exa-medikation-medication-dolomo-nacht : 0 / 9 / 12
  /home/runner/work/kerndatensatzmodul-medikation/kerndatensatzmodul-medikation/fsh-generated/resources/Medication-mii-exa-medikation-medication-dolomo-tag : 0 / 9 / 12
@@ -23,7 +24,7 @@ Generated $--. FHIR version $-- for de.medizininformatikinitiative.kerndatensatz
  /home/runner/work/kerndatensatzmodul-medikation/kerndatensatzmodul-medikation/fsh-generated/resources/Medication-mii-exa-medikation-medication-propofol : 0 / 1 / 6
  /home/runner/work/kerndatensatzmodul-medikation/kerndatensatzmodul-medikation/fsh-generated/resources/Medication-mii-exa-medikation-medication-rezeptur : 0 / 0 / 7
  /home/runner/work/kerndatensatzmodul-medikation/kerndatensatzmodul-medikation/fsh-generated/resources/Medication-mii-exa-medikation-medication-thiotepa : 0 / 2 / 2
- /home/runner/work/kerndatensatzmodul-medikation/kerndatensatzmodul-medikation/fsh-generated/resources/MedicationAdministration-mii-exa-medikation-medication-administration : 0 / 0 / 7
+ /home/runner/work/kerndatensatzmodul-medikation/kerndatensatzmodul-medikation/fsh-generated/resources/MedicationAdministration-mii-exa-medikation-medication-administration : 0 / 0 / 8
  /home/runner/work/kerndatensatzmodul-medikation/kerndatensatzmodul-medikation/fsh-generated/resources/MedicationRequest-mii-exa-medikation-medication-request-caelyx : 0 / 0 / 7
  /home/runner/work/kerndatensatzmodul-medikation/kerndatensatzmodul-medikation/fsh-generated/resources/MedicationStatement-mii-exa-medikation-medication-statement : 0 / 0 / 7
  /home/runner/work/kerndatensatzmodul-medikation/kerndatensatzmodul-medikation/fsh-generated/resources/MedicationStatement-mii-exa-medikation-medication-statement-caelyx : 0 / 0 / 7
@@ -37,10 +38,10 @@ Generated $--. FHIR version $-- for de.medizininformatikinitiative.kerndatensatz
  /home/runner/work/kerndatensatzmodul-medikation/kerndatensatzmodul-medikation/fsh-generated/resources/Patient-mii-exa-medikation-patient : 0 / 1 / 1
  /home/runner/work/kerndatensatzmodul-medikation/kerndatensatzmodul-medikation/fsh-generated/resources/Procedure-mii-exa-medikation-procedure-thiotepa : 0 / 0 / 1
  /home/runner/work/kerndatensatzmodul-medikation/kerndatensatzmodul-medikation/fsh-generated/resources/StructureDefinition-mii-ex-medikation-wirkstoffrelation : 0 / 2 / 44
- /home/runner/work/kerndatensatzmodul-medikation/kerndatensatzmodul-medikation/fsh-generated/resources/StructureDefinition-mii-ex-medikation-wirkstofftyp : 0 / 2 / 39
+ /home/runner/work/kerndatensatzmodul-medikation/kerndatensatzmodul-medikation/fsh-generated/resources/StructureDefinition-mii-ex-medikation-wirkstofftyp : 0 / 3 / 39
  /home/runner/work/kerndatensatzmodul-medikation/kerndatensatzmodul-medikation/fsh-generated/resources/StructureDefinition-mii-lm-medikation : 0 / 252 / 186
- /home/runner/work/kerndatensatzmodul-medikation/kerndatensatzmodul-medikation/fsh-generated/resources/StructureDefinition-mii-pr-medikation-medication : 0 / 2 / 184
- /home/runner/work/kerndatensatzmodul-medikation/kerndatensatzmodul-medikation/fsh-generated/resources/StructureDefinition-mii-pr-medikation-medication-administration : 0 / 2 / 211
+ /home/runner/work/kerndatensatzmodul-medikation/kerndatensatzmodul-medikation/fsh-generated/resources/StructureDefinition-mii-pr-medikation-medication : 0 / 2 / 188
+ /home/runner/work/kerndatensatzmodul-medikation/kerndatensatzmodul-medikation/fsh-generated/resources/StructureDefinition-mii-pr-medikation-medication-administration : 0 / 2 / 213
  /home/runner/work/kerndatensatzmodul-medikation/kerndatensatzmodul-medikation/fsh-generated/resources/StructureDefinition-mii-pr-medikation-medication-request : 0 / 2 / 386
  /home/runner/work/kerndatensatzmodul-medikation/kerndatensatzmodul-medikation/fsh-generated/resources/StructureDefinition-mii-pr-medikation-medication-statement : 0 / 2 / 366
  /home/runner/work/kerndatensatzmodul-medikation/kerndatensatzmodul-medikation/fsh-generated/resources/StructureDefinition-mii-pr-medikation-medikationsliste : 0 / 2 / 103
@@ -268,6 +269,14 @@ INFORMATION: CodeSystem/mii-cs-medikation-wirkstofftyp: CodeSystem.extension[2]:
 INFORMATION: CodeSystem/mii-cs-medikation-wirkstofftyp: CodeSystem.extension[13]: This element does not match any known slice defined in the profile http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-publishablecodesystem|2.0.0 (this may not be a problem, but you should check that it's not intended to match a slice)
 INFORMATION: CodeSystem/mii-cs-medikation-wirkstofftyp: CodeSystem.extension[14]: This element does not match any known slice defined in the profile http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-publishablecodesystem|2.0.0 (this may not be a problem, but you should check that it's not intended to match a slice)
 WARNING: Resource: The resource CodeSystem/mii-cs-medikation-wirkstofftyp should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/fhir-tools-ig/CodeSystem-ig-parameters.html#ig-parameters-auto-oid-root)
+== fsh-generated/resources/ConceptMap-mii-cm-medikation-wirkstofftyp.json ==
+INFORMATION: ConceptMap.group[0].source: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/wirkstofftyp to 2027.0.0-ballot
+INFORMATION: ConceptMap.group[0].target: Pinned the version of http://fhir.de/CodeSystem/WirkstofftypCS to 1.6.0
+WARNING: ConceptMap/mii-cm-medikation-wirkstofftyp: ConceptMap.meta.extension[0].extension[2].value.ofType(uri): No definition could be found for URL value 'https://www.medizininformatik-initiative.de/fhir/core/modul-medikation'
+INFORMATION: ConceptMap/mii-cm-medikation-wirkstofftyp: ConceptMap.extension[3].value.ofType(CodeableConcept): Reference to experimental CodeSystem http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl|26.0.5-d
+INFORMATION: ConceptMap/mii-cm-medikation-wirkstofftyp: ConceptMap.extension[12].value.ofType(CodeableConcept): Reference to draft CodeSystem http://hl7.org/fhir/spdx-license|84728b7
+WARNING: ConceptMap/mii-cm-medikation-wirkstofftyp: ConceptMap.jurisdiction[0].coding[0].system: A definition for CodeSystem 'urn:iso:std:iso:3166:-2' could not be found, so the code cannot be validated
+INFORMATION: Resource: The resource ConceptMap/mii-cm-medikation-wirkstofftyp could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/fhir-tools-ig/CodeSystem-ig-parameters.html#ig-parameters-auto-oid-root)
 == fsh-generated/resources/Encounter-mii-exa-medikation-einrichtungskontakt.json ==
 == fsh-generated/resources/ImplementationGuide-mii-ig-medikation.json ==
 INFORMATION: ImplementationGuide.meta.profile[0]: Pinned the version of http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareableimplementationguide to 2.0.0
@@ -276,8 +285,7 @@ INFORMATION: ImplementationGuide.meta.profile[2]: Pinned the version of http://h
 INFORMATION: ImplementationGuide.definition.resource[0].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/medikationsliste to 2027.0.0-ballot
 INFORMATION: ImplementationGuide.definition.resource[1].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/medikationsliste to 2027.0.0-ballot
 INFORMATION: ImplementationGuide.definition.resource[2].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/medikationsliste to 2027.0.0-ballot
-INFORMATION: ImplementationGuide.definition.resource[22].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/MedicationAdministration to 2027.0.0-ballot
-INFORMATION: ImplementationGuide.definition.resource[23].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/Medication to 2027.0.0-ballot
+INFORMATION: ImplementationGuide.definition.resource[23].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/MedicationAdministration to 2027.0.0-ballot
 INFORMATION: ImplementationGuide.definition.resource[24].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/Medication to 2027.0.0-ballot
 INFORMATION: ImplementationGuide.definition.resource[25].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/Medication to 2027.0.0-ballot
 INFORMATION: ImplementationGuide.definition.resource[26].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/Medication to 2027.0.0-ballot
@@ -285,9 +293,9 @@ INFORMATION: ImplementationGuide.definition.resource[27].profile[0]: Pinned the 
 INFORMATION: ImplementationGuide.definition.resource[28].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/Medication to 2027.0.0-ballot
 INFORMATION: ImplementationGuide.definition.resource[29].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/Medication to 2027.0.0-ballot
 INFORMATION: ImplementationGuide.definition.resource[30].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/Medication to 2027.0.0-ballot
-INFORMATION: ImplementationGuide.definition.resource[31].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/MedicationRequest to 2027.0.0-ballot
-INFORMATION: ImplementationGuide.definition.resource[32].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/Medication to 2027.0.0-ballot
-INFORMATION: ImplementationGuide.definition.resource[33].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/MedicationStatement to 2027.0.0-ballot
+INFORMATION: ImplementationGuide.definition.resource[31].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/Medication to 2027.0.0-ballot
+INFORMATION: ImplementationGuide.definition.resource[32].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/MedicationRequest to 2027.0.0-ballot
+INFORMATION: ImplementationGuide.definition.resource[33].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/Medication to 2027.0.0-ballot
 INFORMATION: ImplementationGuide.definition.resource[34].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/MedicationStatement to 2027.0.0-ballot
 INFORMATION: ImplementationGuide.definition.resource[35].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/MedicationStatement to 2027.0.0-ballot
 INFORMATION: ImplementationGuide.definition.resource[36].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/MedicationStatement to 2027.0.0-ballot
@@ -296,7 +304,8 @@ INFORMATION: ImplementationGuide.definition.resource[38].profile[0]: Pinned the 
 INFORMATION: ImplementationGuide.definition.resource[39].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/MedicationStatement to 2027.0.0-ballot
 INFORMATION: ImplementationGuide.definition.resource[40].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/MedicationStatement to 2027.0.0-ballot
 INFORMATION: ImplementationGuide.definition.resource[41].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/MedicationStatement to 2027.0.0-ballot
-INFORMATION: ImplementationGuide.definition.resource[42].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/Medication to 2027.0.0-ballot
+INFORMATION: ImplementationGuide.definition.resource[42].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/MedicationStatement to 2027.0.0-ballot
+INFORMATION: ImplementationGuide.definition.resource[43].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/Medication to 2027.0.0-ballot
 INFORMATION: ImplementationGuide.title: Unused 'de' translation 'MII Implementation Guide MII IG Medikation' -> 'MII Implementierungsleitfaden MII IG Medikation'
 INFORMATION: ImplementationGuide/mii-ig-medikation: ImplementationGuide.language: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
 INFORMATION: ImplementationGuide/mii-ig-medikation: ImplementationGuide.language: Reference to trial-use ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
@@ -369,21 +378,18 @@ WARNING: Medication/mii-exa-medikation-medication-caelyx: Medication.ingredient[
 WARNING: Medication/mii-exa-medikation-medication-calcium: Medication.code.coding[2].system: A definition for CodeSystem 'http://www.whocc.no/atc' version '2023' could not be found, so the code cannot be validated. No versions of this code system are known
 INFORMATION: Medication/mii-exa-medikation-medication-calcium: Medication.form: Reference to trial-use ValueSet http://hl7.org/fhir/uv/ips/ValueSet/medicine-doseform|2.0.0
 INFORMATION: Medication/mii-exa-medikation-medication-calcium: Medication.form: None of the codings provided are in the value set 'Medicine EDQM Doseform - IPS' (http://hl7.org/fhir/uv/ips/ValueSet/medicine-doseform|2.0.0), and a coding is recommended to come from this value set (codes = http://standardterms.edqm.eu#10222000)
-ERROR: Medication/mii-exa-medikation-medication-calcium: Medication.ingredient[0].item.ofType(CodeableConcept).coding[1].display: Wrong Display Name 'Calcium lactate gluconate' for http://terminology.hl7.org/CodeSystem/CAS#11116-97-5. There are no valid display names found for language(s) 'en'. Default display is 'null'
 WARNING: Medication/mii-exa-medikation-medication-calcium: Medication.ingredient[0].item.ofType(CodeableConcept).coding[0].system: A definition for CodeSystem 'http://fdasis.nlm.nih.gov' version '20250702' could not be found, so the code cannot be validated. Valid versions: 20260226
 WARNING: Medication/mii-exa-medikation-medication-calcium: Medication.ingredient[0].item.ofType(CodeableConcept).coding[0].system: A definition for CodeSystem 'http://fdasis.nlm.nih.gov' could not be found, so the code cannot be validated
 INFORMATION: Medication/mii-exa-medikation-medication-calcium: Medication.ingredient[0].strength.numerator: Reference to experimental CodeSystem http://unitsofmeasure.org|
 INFORMATION: Medication/mii-exa-medikation-medication-calcium: Medication.ingredient[0].strength.denominator: Reference to experimental CodeSystem http://unitsofmeasure.org|
 WARNING: Medication/mii-exa-medikation-medication-calcium: Medication.ingredient[0].strength.denominator.code: Unknown Code '1' in the CodeSystem 'http://unitsofmeasure.org' version '' - note that the code system is labeled as a fragment, so the code may be valid in some other fragment
 WARNING: Medication/mii-exa-medikation-medication-calcium: Medication.ingredient[0].strength.denominator.extension[0].value.ofType(Quantity).system: No definition could be found for URL value 'http://standardterms.edqm.eu'
-ERROR: Medication/mii-exa-medikation-medication-calcium: Medication.ingredient[1].item.ofType(CodeableConcept).coding[1].display: Wrong Display Name 'Calcium carbonate' for http://terminology.hl7.org/CodeSystem/CAS#471-34-1. There are no valid display names found for language(s) 'en'. Default display is 'null'
 WARNING: Medication/mii-exa-medikation-medication-calcium: Medication.ingredient[1].item.ofType(CodeableConcept).coding[0].system: A definition for CodeSystem 'http://fdasis.nlm.nih.gov' version '20250702' could not be found, so the code cannot be validated. Valid versions: 20260226
 WARNING: Medication/mii-exa-medikation-medication-calcium: Medication.ingredient[1].item.ofType(CodeableConcept).coding[0].system: A definition for CodeSystem 'http://fdasis.nlm.nih.gov' could not be found, so the code cannot be validated
 INFORMATION: Medication/mii-exa-medikation-medication-calcium: Medication.ingredient[1].strength.numerator: Reference to experimental CodeSystem http://unitsofmeasure.org|
 INFORMATION: Medication/mii-exa-medikation-medication-calcium: Medication.ingredient[1].strength.denominator: Reference to experimental CodeSystem http://unitsofmeasure.org|
 WARNING: Medication/mii-exa-medikation-medication-calcium: Medication.ingredient[1].strength.denominator.code: Unknown Code '1' in the CodeSystem 'http://unitsofmeasure.org' version '' - note that the code system is labeled as a fragment, so the code may be valid in some other fragment
 WARNING: Medication/mii-exa-medikation-medication-calcium: Medication.ingredient[1].strength.denominator.extension[0].value.ofType(Quantity).system: No definition could be found for URL value 'http://standardterms.edqm.eu'
-ERROR: Medication/mii-exa-medikation-medication-calcium: Medication.ingredient[2].item.ofType(CodeableConcept).coding[1].display: Wrong Display Name 'Calcium cation' for http://terminology.hl7.org/CodeSystem/CAS#14127-61-8. There are no valid display names found for language(s) 'en'. Default display is 'null'
 WARNING: Medication/mii-exa-medikation-medication-calcium: Medication.ingredient[2].item.ofType(CodeableConcept).coding[0].system: A definition for CodeSystem 'http://fdasis.nlm.nih.gov' version '20250702' could not be found, so the code cannot be validated. Valid versions: 20260226
 WARNING: Medication/mii-exa-medikation-medication-calcium: Medication.ingredient[2].item.ofType(CodeableConcept).coding[0].system: A definition for CodeSystem 'http://fdasis.nlm.nih.gov' could not be found, so the code cannot be validated
 INFORMATION: Medication/mii-exa-medikation-medication-calcium: Medication.ingredient[2].strength.numerator: Reference to experimental CodeSystem http://unitsofmeasure.org|
@@ -468,6 +474,7 @@ WARNING: Medication/mii-exa-medikation-medication-thiotepa: Medication.ingredien
 INFORMATION: MedicationAdministration/mii-exa-medikation-medication-administration: MedicationAdministration.dosage.route.coding[0]: Reference to trial-use ValueSet http://hl7.org/fhir/uv/ips/ValueSet/medicine-route-of-administration|2.0.0
 INFORMATION: MedicationAdministration/mii-exa-medikation-medication-administration: MedicationAdministration.dosage.route.coding[0]: The code provided (http://standardterms.edqm.eu#20045000) is not in the value set 'Medicine EDQM Route of Administration - IPS' (http://hl7.org/fhir/uv/ips/ValueSet/medicine-route-of-administration|2.0.0), and a code is recommended to come from this value set
 INFORMATION: MedicationAdministration/mii-exa-medikation-medication-administration: MedicationAdministration.dosage.dose: Reference to experimental CodeSystem http://unitsofmeasure.org|
+INFORMATION: MedicationAdministration/mii-exa-medikation-medication-administration: MedicationAdministration.dosage.dose: Reference to experimental ValueSet http://ig.fhir.de/igs/medication/ValueSet/EDQMUnitOfPresentation|1.0.7
 INFORMATION: MedicationAdministration/mii-exa-medikation-medication-administration: MedicationAdministration.dosage.rate.ofType(Ratio).numerator: Reference to experimental CodeSystem http://unitsofmeasure.org|
 INFORMATION: MedicationAdministration/mii-exa-medikation-medication-administration: MedicationAdministration.dosage.rate.ofType(Ratio).denominator: Reference to experimental CodeSystem http://unitsofmeasure.org|
 == fsh-generated/resources/MedicationRequest-mii-exa-medikation-medication-request-caelyx.json ==
@@ -635,6 +642,7 @@ INFORMATION: StructureDefinition/mii-ex-medikation-wirkstofftyp: StructureDefini
 INFORMATION: StructureDefinition/mii-ex-medikation-wirkstofftyp: StructureDefinition.extension[14]: This element does not match any known slice defined in the profile http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-publishablestructuredefinition|2.0.0 (this may not be a problem, but you should check that it's not intended to match a slice)
 INFORMATION: StructureDefinition/mii-ex-medikation-wirkstofftyp: StructureDefinition.extension[15]: This element does not match any known slice defined in the profile http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-publishablestructuredefinition|2.0.0 (this may not be a problem, but you should check that it's not intended to match a slice)
 INFORMATION: Resource: The resource StructureDefinition/mii-ex-medikation-wirkstofftyp could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/fhir-tools-ig/CodeSystem-ig-parameters.html#ig-parameters-auto-oid-root)
+WARNING: StructureDefinition.where(url = 'https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/wirkstofftyp'): The Implementation Guide contains no examples for this extension
 == fsh-generated/resources/StructureDefinition-mii-lm-medikation.json ==
 INFORMATION: StructureDefinition.meta.profile[0]: Pinned the version of http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareablestructuredefinition to 2.0.0
 INFORMATION: StructureDefinition.meta.profile[1]: Pinned the version of http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-publishablestructuredefinition to 2.0.0
@@ -1079,6 +1087,7 @@ INFORMATION: StructureDefinition.snapshot.element[0].constraint[1].source: Pinne
 INFORMATION: StructureDefinition.snapshot.element[0].constraint[2].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/DomainResource to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[0].constraint[3].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/DomainResource to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[0].constraint[4].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/DomainResource to 4.0.1
+INFORMATION: StructureDefinition.snapshot.element[0].constraint[5].source: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/Medication to 2027.0.0-ballot
 INFORMATION: StructureDefinition.snapshot.element[2].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[4].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[4].constraint[1].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Extension to 4.0.1
@@ -1145,9 +1154,10 @@ INFORMATION: StructureDefinition.snapshot.element[60].constraint[0].source: Pinn
 INFORMATION: StructureDefinition.snapshot.element[61].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[62].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[63].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
+INFORMATION: StructureDefinition.snapshot.element[63].constraint[1].source: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/Medication to 2027.0.0-ballot
 INFORMATION: StructureDefinition.snapshot.element[65].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[65].constraint[1].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Extension to 4.0.1
-INFORMATION: StructureDefinition.snapshot.element[66].type[0].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/wirkstofftyp to 2027.0.0-ballot
+INFORMATION: StructureDefinition.snapshot.element[66].type[0].profile[0]: Pinned the version of http://fhir.de/StructureDefinition/WirkstofftypEX to 1.6.0
 INFORMATION: StructureDefinition.snapshot.element[66].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[66].constraint[1].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Extension to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[67].type[0].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/wirkstoffrelation to 2027.0.0-ballot
@@ -1211,14 +1221,16 @@ INFORMATION: StructureDefinition.snapshot.element[117].constraint[0].source: Pin
 INFORMATION: StructureDefinition.snapshot.element[117].constraint[1].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Extension to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[118].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[119].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
+INFORMATION: StructureDefinition.differential.element[0].constraint[0].source: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/Medication to 2027.0.0-ballot
 INFORMATION: StructureDefinition.differential.element[10].binding.valueSet: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/ValueSet/mii-vs-medikation-atc to 2027.0.0-ballot
-INFORMATION: StructureDefinition.differential.element[19].binding.valueSet: Pinned the version of http://hl7.org/fhir/uv/ips/ValueSet/medicine-doseform to 2.0.0
-INFORMATION: StructureDefinition.differential.element[26].type[0].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/wirkstofftyp to 2027.0.0-ballot
-INFORMATION: StructureDefinition.differential.element[27].type[0].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/wirkstoffrelation to 2027.0.0-ballot
-INFORMATION: StructureDefinition.differential.element[29].type[0].targetProfile[0]: Pinned the version of http://hl7.org/fhir/StructureDefinition/Substance to 4.0.1
-INFORMATION: StructureDefinition.differential.element[29].type[0].targetProfile[1]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/Medication to 2027.0.0-ballot
-INFORMATION: StructureDefinition.differential.element[32].binding.valueSet: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/ValueSet/mii-vs-medikation-ask to 2027.0.0-ballot
-INFORMATION: StructureDefinition.differential.element[35].binding.valueSet: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/ValueSet/mii-vs-medikation-unii to 2027.0.0-ballot
+INFORMATION: StructureDefinition.differential.element[20].binding.valueSet: Pinned the version of http://hl7.org/fhir/uv/ips/ValueSet/medicine-doseform to 2.0.0
+INFORMATION: StructureDefinition.differential.element[25].constraint[0].source: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/Medication to 2027.0.0-ballot
+INFORMATION: StructureDefinition.differential.element[27].type[0].profile[0]: Pinned the version of http://fhir.de/StructureDefinition/WirkstofftypEX to 1.6.0
+INFORMATION: StructureDefinition.differential.element[28].type[0].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/wirkstoffrelation to 2027.0.0-ballot
+INFORMATION: StructureDefinition.differential.element[30].type[0].targetProfile[0]: Pinned the version of http://hl7.org/fhir/StructureDefinition/Substance to 4.0.1
+INFORMATION: StructureDefinition.differential.element[30].type[0].targetProfile[1]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/Medication to 2027.0.0-ballot
+INFORMATION: StructureDefinition.differential.element[33].binding.valueSet: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/ValueSet/mii-vs-medikation-ask to 2027.0.0-ballot
+INFORMATION: StructureDefinition.differential.element[36].binding.valueSet: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/ValueSet/mii-vs-medikation-unii to 2027.0.0-ballot
 INFORMATION: StructureDefinition/mii-pr-medikation-medication: StructureDefinition.extension[3]: This element does not match any known slice defined in the profile http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareablestructuredefinition|2.0.0 (this may not be a problem, but you should check that it's not intended to match a slice)
 INFORMATION: StructureDefinition/mii-pr-medikation-medication: StructureDefinition.extension[4]: This element does not match any known slice defined in the profile http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareablestructuredefinition|2.0.0 (this may not be a problem, but you should check that it's not intended to match a slice)
 INFORMATION: StructureDefinition/mii-pr-medikation-medication: StructureDefinition.extension[5]: This element does not match any known slice defined in the profile http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareablestructuredefinition|2.0.0 (this may not be a problem, but you should check that it's not intended to match a slice)
@@ -1236,8 +1248,8 @@ INFORMATION: StructureDefinition/mii-pr-medikation-medication: StructureDefiniti
 INFORMATION: StructureDefinition/mii-pr-medikation-medication: StructureDefinition.extension[15].value.ofType(CodeableConcept): Reference to draft CodeSystem http://hl7.org/fhir/spdx-license|84728b7
 WARNING: StructureDefinition/mii-pr-medikation-medication: StructureDefinition.jurisdiction[0].coding[0].system: A definition for CodeSystem 'urn:iso:std:iso:3166:-2' could not be found, so the code cannot be validated
 INFORMATION: StructureDefinition/mii-pr-medikation-medication: StructureDefinition.differential.element[6].slicing.discriminator[0]: The discriminator type 'pattern' is deprecated in R5+. For future compatibility, you could consider using type=value with a pattern[x] instead (if this is not an inherited slicing)
-INFORMATION: StructureDefinition/mii-pr-medikation-medication: StructureDefinition.differential.element[20].slicing.discriminator[0]: The discriminator type 'pattern' is deprecated in R5+. For future compatibility, you could consider using type=value with a pattern[x] instead (if this is not an inherited slicing)
-INFORMATION: StructureDefinition/mii-pr-medikation-medication: StructureDefinition.differential.element[31].slicing.discriminator[0]: The discriminator type 'pattern' is deprecated in R5+. For future compatibility, you could consider using type=value with a pattern[x] instead (if this is not an inherited slicing)
+INFORMATION: StructureDefinition/mii-pr-medikation-medication: StructureDefinition.differential.element[21].slicing.discriminator[0]: The discriminator type 'pattern' is deprecated in R5+. For future compatibility, you could consider using type=value with a pattern[x] instead (if this is not an inherited slicing)
+INFORMATION: StructureDefinition/mii-pr-medikation-medication: StructureDefinition.differential.element[32].slicing.discriminator[0]: The discriminator type 'pattern' is deprecated in R5+. For future compatibility, you could consider using type=value with a pattern[x] instead (if this is not an inherited slicing)
 INFORMATION: StructureDefinition/mii-pr-medikation-medication: StructureDefinition.snapshot.element[21].slicing.discriminator[0]: The discriminator type 'pattern' is deprecated in R5+. For future compatibility, you could consider using type=value with a pattern[x] instead (if this is not an inherited slicing)
 INFORMATION: StructureDefinition/mii-pr-medikation-medication: StructureDefinition.snapshot.element[22].pattern.ofType(Coding): The repeating element has a pattern. The pattern will apply to all the repeats (this has not been clear to all users)
 INFORMATION: StructureDefinition/mii-pr-medikation-medication: StructureDefinition.snapshot.element[30].pattern.ofType(Coding): The repeating element has a pattern. The pattern will apply to all the repeats (this has not been clear to all users)
@@ -1389,6 +1401,7 @@ INFORMATION: StructureDefinition.snapshot.element[116].constraint[0].source: Pin
 INFORMATION: StructureDefinition.snapshot.element[117].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[118].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[119].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
+INFORMATION: StructureDefinition.snapshot.element[119].binding.valueSet: Pinned the version of http://ig.fhir.de/igs/medication/ValueSet/DosageDoseQuantityDE to 1.0.7
 INFORMATION: StructureDefinition.snapshot.element[121].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[121].constraint[1].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Extension to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[122].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
@@ -1430,6 +1443,7 @@ INFORMATION: StructureDefinition.differential.element[10].type[0].targetProfile[
 INFORMATION: StructureDefinition.differential.element[16].binding.valueSet: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/ValueSet/mii-vs-medikation-atc to 2027.0.0-ballot
 INFORMATION: StructureDefinition.differential.element[40].binding.valueSet: Pinned the version of http://hl7.org/fhir/uv/ips/ValueSet/body-site-uv-ips to 2.0.0
 INFORMATION: StructureDefinition.differential.element[45].binding.valueSet: Pinned the version of http://hl7.org/fhir/uv/ips/ValueSet/medicine-route-of-administration to 2.0.0
+INFORMATION: StructureDefinition.differential.element[51].binding.valueSet: Pinned the version of http://ig.fhir.de/igs/medication/ValueSet/DosageDoseQuantityDE to 1.0.7
 INFORMATION: StructureDefinition.differential.element[68].type[0].profile[0]: Pinned the version of http://hl7.org/fhir/StructureDefinition/SimpleQuantity to 4.0.1
 INFORMATION: StructureDefinition/mii-pr-medikation-medication-administration: StructureDefinition.extension[3]: This element does not match any known slice defined in the profile http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareablestructuredefinition|2.0.0 (this may not be a problem, but you should check that it's not intended to match a slice)
 INFORMATION: StructureDefinition/mii-pr-medikation-medication-administration: StructureDefinition.extension[4]: This element does not match any known slice defined in the profile http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareablestructuredefinition|2.0.0 (this may not be a problem, but you should check that it's not intended to match a slice)
@@ -2496,7 +2510,7 @@ INFORMATION: ValueSet/mii-vs-medikation-unii: ValueSet.extension[14]: This eleme
 INFORMATION: ValueSet/mii-vs-medikation-unii: ValueSet.extension[15]: This element does not match any known slice defined in the profile http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-computablevalueset|2.0.0 (this may not be a problem, but you should check that it's not intended to match a slice)
 WARNING: Resource: The resource ValueSet/mii-vs-medikation-unii should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/fhir-tools-ig/CodeSystem-ig-parameters.html#ig-parameters-auto-oid-root)
 WARNING: ValueSet.where(id = 'mii-vs-medikation-unii'): Error from http://127.0.0.1:8090/fhir: Error: A definition for CodeSystem 'http://fdasis.nlm.nih.gov' version '20250702' could not be found, so the value set cannot be expanded. Valid versions: 20260226
-Information: X-Request-Id: adc6fdc1-92d5-40df-9cce-1b5626e0492d
+Information: X-Request-Id: a668f6f7-3700-40a5-82af-e240a1b26e87
 == fsh-generated/resources/ValueSet-mii-vs-medikation-wirkstofftyp.json ==
 INFORMATION: ValueSet.compose.include[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/wirkstofftyp to 2027.0.0-ballot
 INFORMATION: ValueSet.meta.profile[0]: Pinned the version of http://hl7.org/fhir/StructureDefinition/shareablevalueset to 4.0.2

@@ -401,6 +401,10 @@ Element ID:     <code>
 
 <div style="display:inline-block" markdown="1">
 
+<div class="ig-highlight ig-highlight-orange">
+  <p><strong>Veraltet (deprecated) — Stilllegung geplant.</strong> Seit Version 2027.0.0 verwendet das Profil <a href="StructureDefinition-mii-pr-medikation-medication.html">MII PR Medikation Medication</a> dieses Artefakt nicht mehr. Der Wirkstofftyp wird mit der Extension <a href="https://simplifier.net/packages/de.basisprofil.r4/1.6.0/files/3644264">WirkstofftypEX</a> und dem CodeSystem <a href="https://simplifier.net/packages/de.basisprofil.r4/1.6.0/files/3644187">WirkstofftypCS</a> aus den deutschen Basisprofilen (<code class="language-plaintext highlighter-rouge">de.basisprofil.r4</code> 1.6.0) angegeben. Diese Extension ist aus der ursprünglichen MII-Extension hervorgegangen: Sie hat denselben Kontext (<code class="language-plaintext highlighter-rouge">Medication.ingredient</code>) und dieselben Codes (<code class="language-plaintext highlighter-rouge">IN</code>, <code class="language-plaintext highlighter-rouge">PIN</code>, <code class="language-plaintext highlighter-rouge">MIN</code>), und ISiK (z. B. <a href="https://gematik.github.io/spec-ISiK-Basismodul/main-stufe-6/ISiK-Medikation/en/StructureDefinition-ISiKMedikament.html">ISiK Medikament, Stufe 6</a>) sowie weitere deutsche Spezifikationen verwenden sie. Eine gemeinsame Extension vermeidet zwei parallele Artefakte für dasselbe Konzept. Die MII-Extension, das ValueSet und das CodeSystem bleiben für bestehende Daten in diesem Leitfaden und werden in einem späteren Release auf <code class="language-plaintext highlighter-rouge">retired</code> gesetzt. Daten, die noch die MII-Extension verwenden, lösen die Warnung <code class="language-plaintext highlighter-rouge">mii-med-2</code> aus. Die ConceptMap <a href="ConceptMap-mii-cm-medikation-wirkstofftyp.html">MII CM Medikation Wirkstofftyp</a> bildet die MII-Codes auf <code class="language-plaintext highlighter-rouge">WirkstofftypCS</code> ab.</p>
+</div>
+
 <h3 id="inhalt">Inhalt</h3>
 
 <p>Durch die Extension KANN bei der Berechnung der Dosisangaben zwischen dem genauen Wirkstoff (der ein Salz, Ester etc. sein kann) und dem reinen Wirkstoff unterschieden werden, um anzugeben, ob die Berechnung auf dem Derivat (seltener) oder der reinen/"allgemeinen" Substanz (meist) beruht. Aus diesem Grund wurde eine Extension definiert, welche zusätzlich zur Wirkstoffcodierung angegeben werden KANN. Diese Extension verweist auf ein ValueSet mit Codes für:</p>
@@ -422,8 +426,7 @@ Element ID:     <code>
   <p><b>Usage info</b></p>
   <p><b>Usages:</b></p>
 <ul>
- <li>Use this Extension: <a href="StructureDefinition-mii-pr-medikation-medication.html">MII PR Medikation Medication</a></li>
- <li>Examples for this Extension: <a href="Medication-mii-exa-medikation-medication-calcium.html">Medication/mii-exa-medikation-medication-calcium</a> and <a href="Medication-mii-exa-medikation-medication-thiotepa.html">Medication/mii-exa-medikation-medication-thiotepa</a></li>
+ <li>This Extension is not used by any profiles in this Specification</li>
 </ul>
 <p>You can also check for <a href="https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.medikation|current/StructureDefinition/StructureDefinition-mii-ex-medikation-wirkstofftyp.json">usages in the FHIR IG Statistics</a></p>
 
@@ -499,7 +502,7 @@ Element ID:     <code>
 <td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 0px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">1..<span style="opacity: 0.5">1</span></td>
 <td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 0px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy"><a style="opacity: 0.5; opacity: 0.5" href="http://hl7.org/fhir/R4/datatypes.html#code">code</a></td>
 <td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 0px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy"><span style="opacity: 0.5">Symbol in syntax defined by the system</span></td></tr>
-<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // ec0134c3-e3c0-4ab9-aa92-be375e37bffa
+<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // 7b022470-17b7-4af9-b5ea-acf48f207343
 document.getElementById('cbmii-ex-medikation-wirkstofftypD-binding').checked = 'false' != localStorage.getItem('ht-table-states-binding');
 filterDesc(document.getElementById('mii-ex-medikation-wirkstofftypD'), 'binding', document.getElementById('cbmii-ex-medikation-wirkstofftypD-binding').checked, document.getElementById('ppmii-ex-medikation-wirkstofftypD'));
 document.getElementById('cbmii-ex-medikation-wirkstofftypD-constraint').checked = 'false' != localStorage.getItem('ht-table-states-constraint');
@@ -622,7 +625,7 @@ filterDesc(document.getElementById('mii-ex-medikation-wirkstofftypD'), 'obligati
 <td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 0px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">0..1</td>
 <td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 0px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy"><a href="http://hl7.org/fhir/R4/datatypes.html#boolean">boolean</a></td>
 <td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 0px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">If this coding was chosen directly by the user</td></tr>
-<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // ec0134c3-e3c0-4ab9-aa92-be375e37bffa
+<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // 7b022470-17b7-4af9-b5ea-acf48f207343
 document.getElementById('cbmii-ex-medikation-wirkstofftypS-binding').checked = 'false' != localStorage.getItem('ht-table-states-binding');
 filterDesc(document.getElementById('mii-ex-medikation-wirkstofftypS'), 'binding', document.getElementById('cbmii-ex-medikation-wirkstofftypS-binding').checked, document.getElementById('ppmii-ex-medikation-wirkstofftypS'));
 document.getElementById('cbmii-ex-medikation-wirkstofftypS-constraint').checked = 'false' != localStorage.getItem('ht-table-states-constraint');
@@ -818,7 +821,7 @@ Summary
 <td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 0px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">1..<span style="opacity: 0.5">1</span></td>
 <td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 0px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy"><a style="opacity: 0.5; opacity: 0.5" href="http://hl7.org/fhir/R4/datatypes.html#code">code</a></td>
 <td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 0px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy"><span style="opacity: 0.5">Symbol in syntax defined by the system</span></td></tr>
-<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // ec0134c3-e3c0-4ab9-aa92-be375e37bffa
+<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // 7b022470-17b7-4af9-b5ea-acf48f207343
 document.getElementById('cbmii-ex-medikation-wirkstofftypDA-binding').checked = 'false' != localStorage.getItem('ht-table-states-binding');
 filterDesc(document.getElementById('mii-ex-medikation-wirkstofftypDA'), 'binding', document.getElementById('cbmii-ex-medikation-wirkstofftypDA-binding').checked, document.getElementById('ppmii-ex-medikation-wirkstofftypDA'));
 document.getElementById('cbmii-ex-medikation-wirkstofftypDA-constraint').checked = 'false' != localStorage.getItem('ht-table-states-constraint');
@@ -937,7 +940,7 @@ filterDesc(document.getElementById('mii-ex-medikation-wirkstofftypDA'), 'obligat
 <td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 0px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">0..1</td>
 <td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 0px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy"><a href="http://hl7.org/fhir/R4/datatypes.html#boolean">boolean</a></td>
 <td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 0px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">If this coding was chosen directly by the user</td></tr>
-<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // ec0134c3-e3c0-4ab9-aa92-be375e37bffa
+<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // 7b022470-17b7-4af9-b5ea-acf48f207343
 document.getElementById('cbmii-ex-medikation-wirkstofftypSA-binding').checked = 'false' != localStorage.getItem('ht-table-states-binding');
 filterDesc(document.getElementById('mii-ex-medikation-wirkstofftypSA'), 'binding', document.getElementById('cbmii-ex-medikation-wirkstofftypSA-binding').checked, document.getElementById('ppmii-ex-medikation-wirkstofftypSA'));
 document.getElementById('cbmii-ex-medikation-wirkstofftypSA-constraint').checked = 'false' != localStorage.getItem('ht-table-states-constraint');
@@ -1122,7 +1125,7 @@ Summary
 
           IG © 2019+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.netzwerk-universitaetsmedizin.de">NUM-DIZ</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.medikation#2027.0.0-ballot basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
-          Erstellt <span title="Tue, Dec 8, 2026 11:46+0000">2026-12-08</span>
+          Erstellt <span title="Tue, Dec 8, 2026 14:00+0000">2026-12-08</span>
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
             <!-- Branding override for the fhir2.base.template footer fragment.

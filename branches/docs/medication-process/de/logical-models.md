@@ -26,7 +26,7 @@ Die vollständige Struktur mit Datentypen, Bindings und Invarianten steht auf de
 | `Medikation` | 0..* | Definition eines Medikamentes zum Zwecke der Verschreibung, Abgabe und Verabreichung. Es kann sich um ein fertiges Arzneimittelprodukt, einen Wirkstoff oder eine Rezeptur handeln. |
 |     `Code` | 0..1 | Ein Code (oder eine Reihe von Codes), die dieses Medikament spezifizieren, oder eine Textbeschreibung, wenn kein Code verfügbar ist. |
 |     `Darreichungsform` | 0..1 | Darreichungsform nach EDQM |
-|     `Bestandteil` | 1..* | Aktiver oder nicht-aktiver Inhaltsstoff. Identifiziert einen bestimmten Bestandteil der Medikation. |
+|     `Bestandteil` | 0..* | Aktiver oder nicht-aktiver Inhaltsstoff. Identifiziert einen bestimmten Bestandteil der Medikation. |
 |         `Code` | 0..1 | Ein Code für den Inhaltsstoff oder Wirkstoff, z.B. aus ASK, UNII, CAS oder SNOMED CT. |
 |         `Wirkstofftyp` | 0..1 | Differenzierung des Wirkstofftyps in allgemeinen, genauen oder Kombinationswirkstoff. |
 |         `MengeStaerke` | 0..1 | Wirkstärke, Menge der aktiven Substanz pro Dosiseinheit entsprechend Darreichungsform (1 Tablette, 1 Ampulle, 1 mL etc.) |

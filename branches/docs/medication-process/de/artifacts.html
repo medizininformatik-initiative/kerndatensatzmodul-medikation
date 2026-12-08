@@ -320,10 +320,13 @@ Für die aktuelle Seite ist keine Übersetzung verfügbar, daher wurde sie in de
          <a href="#6">Terminologie: CodeSysteme</a>
       </li>
       <li>
-         <a href="#7">Beispiel: Beispielinstanzen</a>
+         <a href="#7">Terminologie: ConceptMaps</a>
       </li>
       <li>
-         <a href="#8">Sonstige</a>
+         <a href="#8">Beispiel: Beispielinstanzen</a>
+      </li>
+      <li>
+         <a href="#9">Sonstige</a>
       </li>
    </ul>
 </div>
@@ -386,7 +389,7 @@ Für die aktuelle Seite ist keine Übersetzung verfügbar, daher wurde sie in de
                </a>
             </td>
             <td>
-<p>Dieses Profil beschreibt die Medikation, die angesetzt, geplant oder verabreicht wird. Es kann sich um ein Fertigarzneimittel oder eine Rezeptur handeln. Auch die Angabe nur des Wirkstoffes ist möglich. Die Angabe mindestens eines Wirkstoffes wird verlangt.</p>
+<p>Dieses Profil beschreibt die Medikation, die angesetzt, geplant oder verabreicht wird. Es kann sich um ein Fertigarzneimittel oder eine Rezeptur handeln. Auch die Angabe nur des Wirkstoffes ist möglich. Die Medikation MUSS über einen Code oder mindestens einen Bestandteil identifiziert werden; die Angabe des Wirkstoffes SOLL erfolgen.</p>
 </td>
          </tr>
          <tr>
@@ -584,6 +587,26 @@ Für die aktuelle Seite ist keine Übersetzung verfügbar, daher wurde sie in de
       </tbody>
    </table>
    <a name="7"> </a>
+   <h3>Terminologie: ConceptMaps </h3>
+    <p>Diese definieren Transformationen zur Konvertierung zwischen Codes durch Systeme, die mit diesem Implementierungsleitfaden konform sind.</p>
+<table class="grid">
+      <col style="width:20%"/>
+      <tbody>
+         <tr>
+            <td style="column-width:30%">
+               <a href="ConceptMap-mii-cm-medikation-wirkstofftyp.html"
+                  title="ConceptMap/mii-cm-medikation-wirkstofftyp">
+                  <span title="ConceptMap/mii-cm-medikation-wirkstofftyp">MII CM Medikation Wirkstofftyp
+</span>
+               </a>
+            </td>
+            <td>
+<p>Abbildung der veralteten MII-Wirkstofftypen auf das CodeSystem WirkstofftypCS der deutschen Basisprofile (de.basisprofil.r4).</p>
+</td>
+         </tr>
+      </tbody>
+   </table>
+   <a name="8"> </a>
    <h3>Beispiel: Beispielinstanzen </h3>
     <p>Dies sind Beispielinstanzen, die zeigen, wie Daten aussehen könnten, die von Systemen produziert und konsumiert werden, die mit diesem Implementierungsleitfaden konform sind.</p>
 <table class="grid">
@@ -915,7 +938,7 @@ Für die aktuelle Seite ist keine Übersetzung verfügbar, daher wurde sie in de
          </tr>
       </tbody>
    </table>
-   <a name="8"> </a>
+   <a name="9"> </a>
    <h3>Sonstige </h3>
     <p>Dies sind Ressourcen, die in diesem Implementierungsleitfaden verwendet werden, die in keine der anderen Kategorien passen.</p>
 <table class="grid">
@@ -956,7 +979,7 @@ Für die aktuelle Seite ist keine Übersetzung verfügbar, daher wurde sie in de
 
           IG © 2019+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.netzwerk-universitaetsmedizin.de">NUM-DIZ</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.medikation#2027.0.0-ballot basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
-          Erstellt <span title="Tue, Dec 8, 2026 11:46+0000">2026-12-08</span>
+          Erstellt <span title="Tue, Dec 8, 2026 14:00+0000">2026-12-08</span>
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
             <!-- Branding override for the fhir2.base.template footer fragment.

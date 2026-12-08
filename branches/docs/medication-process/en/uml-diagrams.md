@@ -12,5 +12,7 @@ As a more abstract version of an information model, and to better illustrate the
 
 This logical model serves only to represent the data elements and their descriptions. The data types and cardinalities used are not to be regarded as binding — that is determined conclusively by the FHIR profiles. The assignment of FHIR elements to the ART-DECOR specification is described in the comment field in ART-DECOR.
 
-![](UML-2.x.png)
+![](Medikation_v2.0.png)
+
+The diagram is rendered from the PlantUML source [Medikation_v2.0.puml](Medikation_v2.0.puml).
 

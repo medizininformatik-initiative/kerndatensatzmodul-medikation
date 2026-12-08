@@ -362,7 +362,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 <p>A <code class="language-plaintext highlighter-rouge">Medication</code> references further <code class="language-plaintext highlighter-rouge">Medication</code> resources through <code class="language-plaintext highlighter-rouge">ingredient.itemReference</code>. This is needed in two places:</p>
 
 <ul>
-  <li><strong>Combination packages.</strong> The outer resource carries the PZN of the package; the inner ones describe the individual preparations with their ingredients, each without a PZN of its own.</li>
+  <li><strong>Combination packages.</strong> The outer resource carries the PZN of the package; the inner ones describe the individual preparations with their ingredients, each without a PZN of its own. Orders, statements and administrations reference the inner component, not only the package.</li>
   <li><strong>Compounded preparations and infusion solutions.</strong> The prepared solution references its components.</li>
 </ul>
 
@@ -411,7 +411,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
           IG © 2019+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.netzwerk-universitaetsmedizin.de">NUM-DIZ</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.medikation#2027.0.0-ballot based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
-          Generated <span title="Tue, Dec 8, 2026 11:46+0000">2026-12-08</span>
+          Generated <span title="Tue, Dec 8, 2026 14:00+0000">2026-12-08</span>
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
             <!-- Branding override for the fhir2.base.template footer fragment.

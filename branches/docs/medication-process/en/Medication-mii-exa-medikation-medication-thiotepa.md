@@ -41,9 +41,9 @@ Security Label: [test health data (Details: ActReason code HTEST = 'test health 
   },
   "ingredient" : [{
     "extension" : [{
-      "url" : "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/wirkstofftyp",
+      "url" : "http://fhir.de/StructureDefinition/WirkstofftypEX",
       "valueCoding" : {
-        "system" : "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/wirkstofftyp",
+        "system" : "http://fhir.de/CodeSystem/WirkstofftypCS",
         "code" : "IN",
         "display" : "ingredient"
       }
