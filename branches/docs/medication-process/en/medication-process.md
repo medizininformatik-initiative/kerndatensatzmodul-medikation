@@ -10,32 +10,29 @@ This page shows how the resources of the Medikation module work together over on
 
 The example: a patient is admitted with three home medications (Ramipril, Metformin and Ibuprofen as self-medication). Ibuprofen is stopped on admission, Ramipril is continued, Metformin is held and later resumed, and an intravenous antibiotic (piperacillin/tazobactam, "Pip/Taz") is started. At discharge the patient goes home with Ramipril and Metformin.
 
-Read the figures left to right for the clinical sequence. Arrows labelled `entry.item`, `basedOn`, `request` or `priorPrescription` point from the resource that contains the reference to the referenced resource. The arrow labelled "updated" connects two views of the same inpatient List.
+Read Figures 1 and 2 left to right for the clinical sequence. Arrows labelled `entry.item`, `basedOn`, `request` or `priorPrescription` point from the resource that contains the reference to the referenced resource. The arrow labelled "updated" connects two views of the same inpatient List.
 
 ![](medication-process-en.svg)
 
-Select the figure to open it at full size.
-
-The figures are drawn with draw.io; their source is `input/images-source/medication-process.drawio` in the repository.
-
+**Figure 1:**Medication resources over one hospital stay, from admission to discharge. Columns are the phases of the stay, rows the resource types; arrows are FHIR references labelled with the referencing element.
 ### Reading the diagram
 
 The rows answer four different questions: which medications belong together (List), what medication use is reported or documented (MedicationStatement), what was ordered (MedicationRequest), and what was actually given (MedicationAdministration).
 
-* **Admission** — the medication history is taken: one [MedicationStatement](StructureDefinition-mii-pr-medikation-medication-statement.md) per medication the patient reports, here with `informationSource` = the patient. A [List](StructureDefinition-mii-pr-medikation-medikationsliste.md) with the context code E210 groups them as the admission medication through `List.entry.item`; because it records the state at one point in time, its `mode` must be `snapshot`. The statements may carry the same context code in `category`; the figure shows this once.
-* **Inpatient stay** — the inpatient List (E200) is a `working` list: the same List resource is updated during the stay. The figure shows it at two times. While Metformin is held, its entry points to a statement with `status` = `on-hold`; after resumption, the entry points to a new statement with `status` = `active`. The admission List keeps pointing to the admission statements throughout, so what the patient reported on admission is preserved. Ibuprofen, stopped on admission, is not on the working list.
+* **Admission** — the medication history is taken: one [MedicationStatement](StructureDefinition-mii-pr-medikation-medication-statement.md) per medication the patient reports, here with `informationSource` = the patient. A [List](StructureDefinition-mii-pr-medikation-medikationsliste.md) with the context code E210 groups them as the admission medication through `List.entry.item`; because it records the state at one point in time, its `mode` must be `snapshot`. The statements may carry the same context code in `category`; Figure 1 shows this once.
+* **Inpatient stay** — the inpatient List (E200) is a `working` list: the same List resource is updated during the stay. Figure 1 shows it at two times. While Metformin is held, its entry points to a statement with `status` = `on-hold`; after resumption, the entry points to a new statement with `status` = `active`. The admission List keeps pointing to the admission statements throughout, so what the patient reported on admission is preserved. Ibuprofen, stopped on admission, is not on the working list.
 * **Inpatient stay, the antibiotic** — the new therapy is ordered with a [MedicationRequest](StructureDefinition-mii-pr-medikation-medication-request.md) whose `dosageInstruction` carries the schedule as clock times (`timing.repeat.timeOfDay` 06:00, 14:00, 22:00), one of the timing schemes of the [Medication IG DE](https://ig.fhir.de/igs/medication/index.html) on which the module's dosage profile builds. That IG does not combine an hourly interval such as "every 8 hours" with clock times: a dosage gives either the interval or the clock times. Each dose actually given is a [MedicationAdministration](StructureDefinition-mii-pr-medikation-medication-administration.md) with its own time; in the example both administrations point to the order through `request`. The statement on the working list summarizes the regimen and, in the example, points to the order through `basedOn`. The order schedules three doses a day; administrations document the doses at 14:03 and 22:10. Whether the scheduled 06:00 dose was given is unknown: neither the order nor the statement shows that a dose was given.
 * **Discharge** — the medication in the discharge summary is recorded as statements and grouped in a `snapshot` List with the context code E230. These statements describe the regimen to continue at home; what the patient actually takes after discharge is not known. Medications that were stopped (Ibuprofen) or completed (the antibiotic) are not on it. A discharge prescription is a separate clinical record and is not shown.
 * **Medication** — statements, requests and administrations name the drug in `medication[x]`: either inline as `medicationCodeableConcept` (PZN, ATC …) or as `medicationReference` to a [Medication](StructureDefinition-mii-pr-medikation-medication.md) resource that carries the code and/or the ingredients with their strength. A List reaches the drug only through its statements.
 
-The links drawn in the figure are choices made for this example. The profiles require the List's context code and the matching `mode`, and allow only MedicationStatements as list entries. `MedicationAdministration.request`, `MedicationStatement.basedOn` and `MedicationRequest.priorPrescription` are optional Must Support references: populate them when the source system knows the relationship. A statement may also carry the context code in `category`. Which encounter each resource references is described in the [Guidance for Implementers](implementer-guidance.md).
+The links drawn in Figures 1 and 2 are choices made for this example. The profiles require the List's context code and the matching `mode`, and allow only MedicationStatements as list entries. `MedicationAdministration.request`, `MedicationStatement.basedOn` and `MedicationRequest.priorPrescription` are optional Must Support references: populate them when the source system knows the relationship. A statement may also carry the context code in `category`. Which encounter each resource references is described in the [Guidance for Implementers](implementer-guidance.md).
 
 ### Worked example: changing an order
 
 On day 3 at 10:00 the antibiotic is changed from three to four doses a day (06:00, 14:00, 22:00 → 00:00, 06:00, 12:00, 18:00). The order is not edited: a new MedicationRequest is created that points to the one it replaces through `priorPrescription`, and the old order is stopped. Each administration points to the order that was valid when the dose was given. If the regimen is also documented as statements, there is one statement per regimen, and their `effective[x]` periods follow on from one another (see the section on dose changes on the [home page](index.md)).
 
-![](medication-order-change-en.svg)
-
+**Figure 2:**Changing an order. The new MedicationRequest replaces the previous one through
+`priorPrescription`; each MedicationAdministration refers to the order valid at the time of the dose.
 ### Which resource for what?
 
 | | | | | |
