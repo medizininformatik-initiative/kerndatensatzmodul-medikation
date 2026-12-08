@@ -1177,6 +1177,24 @@
             }
           ]
         },
+        "comment": "Best Practice wie in ISiK Stufe 6: Der Zeitpunkt bzw. Zeitraum der Verabreichung SOLL sekundengenau angegeben werden. Gröbere Angaben, etwa nur das Datum aus retrospektiven Quellen, bleiben zulässig.",
+        "_comment": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "en-US"
+                },
+                {
+                  "url": "content",
+                  "valueString": "Best practice as in ISiK stage 6: the time or period of administration SHOULD be given to the second. Coarser values such as a date only from retrospective sources remain valid."
+                }
+              ]
+            }
+          ]
+        },
         "mustSupport": true
       },
       {
@@ -2228,7 +2246,11 @@
             }
           ]
         },
-        "mustSupport": true
+        "mustSupport": true,
+        "binding": {
+          "strength": "required",
+          "valueSet": "http://ig.fhir.de/igs/medication/ValueSet/DosageDoseQuantityDE"
+        }
       },
       {
         "id": "MedicationAdministration.dosage.dose.value",

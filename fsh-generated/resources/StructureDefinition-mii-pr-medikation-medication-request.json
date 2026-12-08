@@ -503,7 +503,43 @@
       {
         "id": "MedicationRequest.doNotPerform",
         "path": "MedicationRequest.doNotPerform",
-        "max": "0"
+        "short": "Nicht durchführen",
+        "_short": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "en-US"
+                },
+                {
+                  "url": "content",
+                  "valueString": "Do not perform"
+                }
+              ]
+            }
+          ]
+        },
+        "comment": "Begründung MS: Modifier-Element der Kernspezifikation. Die Angabe ist erlaubt, weil ISiK Stufe 6, E-Rezept und ePA sie nicht verbieten. doNotPerform = true kennzeichnet die Anordnung, das Medikament NICHT zu geben. Empfangende Systeme MÜSSEN den Wert auswerten.",
+        "_comment": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "en-US"
+                },
+                {
+                  "url": "content",
+                  "valueString": "Reason for MS: modifier element of the core specification. It is allowed because ISiK stage 6, e-prescription and ePA do not prohibit it. doNotPerform = true marks an order NOT to give the medication. Receiving systems MUST evaluate the value."
+                }
+              ]
+            }
+          ]
+        },
+        "mustSupport": true
       },
       {
         "id": "MedicationRequest.medication[x]",

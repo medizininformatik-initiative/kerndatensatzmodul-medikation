@@ -222,7 +222,7 @@
       ]
     }
   ],
-  "description": "Dieses Profil beschreibt die Medikation, die angesetzt, geplant oder verabreicht wird. Es kann sich um ein Fertigarzneimittel oder eine Rezeptur handeln. Auch die Angabe nur des Wirkstoffes ist möglich. Die Angabe mindestens eines Wirkstoffes wird verlangt.",
+  "description": "Dieses Profil beschreibt die Medikation, die angesetzt, geplant oder verabreicht wird. Es kann sich um ein Fertigarzneimittel oder eine Rezeptur handeln. Auch die Angabe nur des Wirkstoffes ist möglich. Die Medikation MUSS über einen Code oder mindestens einen Bestandteil identifiziert werden; die Angabe des Wirkstoffes SOLL erfolgen.",
   "_description": {
     "extension": [
       {
@@ -251,7 +251,16 @@
       {
         "id": "Medication",
         "path": "Medication",
-        "comment": "MI-I Medikation"
+        "comment": "MI-I Medikation",
+        "constraint": [
+          {
+            "key": "mii-med-1",
+            "severity": "error",
+            "human": "Medication must carry a code or at least one ingredient",
+            "expression": "code.exists() or ingredient.exists()",
+            "source": "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/Medication"
+          }
+        ]
       },
       {
         "id": "Medication.id",
@@ -571,6 +580,47 @@
         "mustSupport": true
       },
       {
+        "id": "Medication.status",
+        "path": "Medication.status",
+        "short": "Status",
+        "_short": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "en-US"
+                },
+                {
+                  "url": "content",
+                  "valueString": "Status"
+                }
+              ]
+            }
+          ]
+        },
+        "comment": "Modifier-Element: inactive und entered-in-error ändern die Bedeutung der Ressource und MÜSSEN von empfangenden Systemen ausgewertet werden. Abweichend von ISiK Stufe 6, wo status 1..1 ist, bleibt status optional.",
+        "_comment": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "en-US"
+                },
+                {
+                  "url": "content",
+                  "valueString": "Modifier element: inactive and entered-in-error change the meaning of the resource and MUST be evaluated by receiving systems. Unlike ISiK stage 6, where status is 1..1, status stays optional."
+                }
+              ]
+            }
+          ]
+        },
+        "mustSupport": true
+      },
+      {
         "id": "Medication.form",
         "path": "Medication.form",
         "short": "Darreichungsform",
@@ -686,7 +736,15 @@
         "path": "Medication.ingredient",
         "short": "Bestandteil",
         "definition": "Ein Bestandteil des Medikaments",
-        "min": 1,
+        "constraint": [
+          {
+            "key": "mii-med-2",
+            "severity": "warning",
+            "human": "The MII extension wirkstofftyp is deprecated and planned for retirement. Replace it with the Basisprofil DE extension http://fhir.de/StructureDefinition/WirkstofftypEX (codes from http://fhir.de/CodeSystem/WirkstofftypCS).",
+            "expression": "extension.where(url = 'https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/wirkstofftyp').empty()",
+            "source": "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/Medication"
+          }
+        ],
         "mustSupport": true
       },
       {
@@ -713,7 +771,7 @@
           {
             "code": "Extension",
             "profile": [
-              "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/wirkstofftyp"
+              "http://fhir.de/StructureDefinition/WirkstofftypEX"
             ]
           }
         ],
