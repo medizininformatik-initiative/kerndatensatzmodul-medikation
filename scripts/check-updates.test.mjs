@@ -115,6 +115,26 @@ test("parseSushiDependencies reads pinned, non-commented deps only", () => {
   assert.equal("some.floating.dep" in deps, false);
 });
 
+test("parseSushiDependencies reads SUSHI's long form (version + uri)", () => {
+  const yaml = `
+dependencies:
+  de.basisprofil.r4: 1.6.0
+  de.ihe-d.terminology:
+    version: 3.0.1
+    uri: http://fhir.org/packages/de.ihe-d.terminology/ImplementationGuide/de.ihe-d.terminology
+  some.floating.long:
+    version: current
+  hl7.fhir.uv.crmi: 2.0.0
+pages:
+  index.md: {}
+`;
+  assert.deepEqual(parseSushiDependencies(yaml), {
+    "de.basisprofil.r4": "1.6.0",
+    "de.ihe-d.terminology": "3.0.1",
+    "hl7.fhir.uv.crmi": "2.0.0",
+  });
+});
+
 test("parseSushiDependencies stops at the end of the block", () => {
   const deps = parseSushiDependencies(sushiYaml);
   assert.equal("Home" in deps, false);

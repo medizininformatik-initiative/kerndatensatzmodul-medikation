@@ -60,6 +60,10 @@ Further changes:
   `frequency` = days × times of day (Mon/Wed/Fri in the evening); the four-slot examples
   (1-0-0-0, 0-0-0-1) give only the times of day with a dose instead of separate dosages with
   dose 0.
+* `Fixed`: [ImplementationGuide](ImplementationGuide-mii-ig-medikation.html) — the dependency on
+  `de.ihe-d.terminology` now carries an `ImplementationGuide` uri. The package ships no
+  ImplementationGuide resource, so the generated uri was the bare package canonical, which the
+  IG Publisher reports as an error (`IG_DEPENDENCY_DIRECT`).
 
 **Version 2027.0.0-ballot** — 2026-09-11
 

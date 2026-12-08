@@ -59,6 +59,10 @@ Weitere Änderungen:
   den Timing-Schemata des Medication IG DE. Das Wochentagsbeispiel verwendet `periodUnit` `wk`
   mit `frequency` = Tage × Tageszeiten (Mo/Mi/Fr abends); die 4-Schema-Beispiele (1-0-0-0,
   0-0-0-1) nennen nur die Tageszeiten mit Dosis statt eigener Dosierungen mit Dosis 0.
+* `Fixed`: [ImplementationGuide](ImplementationGuide-mii-ig-medikation.html) — die Abhängigkeit von
+  `de.ihe-d.terminology` trägt jetzt eine `ImplementationGuide`-uri. Das Paket enthält keine
+  ImplementationGuide-Ressource, daher war die erzeugte uri der bloße Paket-Canonical, den der
+  IG Publisher als Fehler meldet (`IG_DEPENDENCY_DIRECT`).
 
 **Version 2027.0.0-ballot** — 11.09.2026
 

@@ -276,7 +276,15 @@ extension:
 dependencies:
   # Aus der Quelle uebernommen (sushi-config.yaml auf master, Release 2026.0.1).
   hl7.fhir.uv.ips: 2.0.0
-  de.ihe-d.terminology: 3.0.1
+  # The package ships no ImplementationGuide resource, so SUSHI falls back to the
+  # bare package canonical, which the IG Publisher rejects (IG_DEPENDENCY_DIRECT:
+  # the uri must contain '/ImplementationGuide/'). The validator also requires the
+  # uri to start with '<package canonical>/ImplementationGuide'
+  # (IG_DEPENDENCY_CLASH_CANONICAL), so the uri is built from the canonical the
+  # package declares. It does not resolve; the publisher only warns about that.
+  de.ihe-d.terminology:
+    version: 3.0.1
+    uri: http://fhir.de/packages/de.ihe-d.terminology/ImplementationGuide/de.ihe-d.terminology
   de.fhir.medication: 1.0.7
   # German base profiles (kerndatensatz-basis pins the same 1.5.4).
   de.basisprofil.r4: 1.6.0
