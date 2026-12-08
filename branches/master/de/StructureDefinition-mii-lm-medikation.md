@@ -40,7 +40,7 @@ Diese Struktur ist abgeleitet von [Element](http://hl7.org/fhir/R4/datatypes.htm
 
 ** Summary **
 
-Mandatory: 0 element(12 nested mandatory elements)
+Mandatory: 0 element(11 nested mandatory elements)
 
 **Structures**
 
@@ -64,7 +64,7 @@ Diese Struktur ist abgeleitet von [Element](http://hl7.org/fhir/R4/datatypes.htm
 
 ** Summary **
 
-Mandatory: 0 element(12 nested mandatory elements)
+Mandatory: 0 element(11 nested mandatory elements)
 
 **Structures**
 
@@ -381,7 +381,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-medik
       "short" : "Bestandteil",
       "definition" : "Aktiver oder nicht-aktiver Inhaltsstoff. Identifiziert einen bestimmten Bestandteil der Medikation.",
       "comment" : "FHIR-Mapping: Medication.ingredient",
-      "min" : 1,
+      "min" : 0,
       "max" : "*",
       "type" : [{
         "code" : "BackboneElement"

@@ -487,6 +487,8 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 <p>Combination packages can be represented straightforwardly by nesting <code class="language-plaintext highlighter-rouge">Medication</code> hierarchically, linking from <code class="language-plaintext highlighter-rouge">Item.reference</code> to other <code class="language-plaintext highlighter-rouge">Medication</code> instances. The "upper" <code class="language-plaintext highlighter-rouge">Medication</code> instance thus serves as the package hierarchy and as a container for the actual medication. It also carries the PZN of the combination package. The actual medication (the "sub-medication") is represented as a complete <code class="language-plaintext highlighter-rouge">Medication</code> instance — each without a PZN, with complete medication data including ASK and, where applicable, ATC.</p>
 
+<p><strong>Orders, statements and administrations of combination packages.</strong> A MedicationRequest, MedicationStatement or MedicationAdministration MUST reference the component that is ordered, taken or administered, i.e. the sub-<code class="language-plaintext highlighter-rouge">Medication</code>; referencing only the "upper" combination-package <code class="language-plaintext highlighter-rouge">Medication</code> is not sufficient, because dose, dose form and timing differ between the components. If a combination package is ordered by its PZN, the order is represented by several MedicationRequests: one for the package, referencing the "upper" <code class="language-plaintext highlighter-rouge">Medication</code>, and one per component, referencing the sub-<code class="language-plaintext highlighter-rouge">Medication</code> and stating how that component is to be taken. The component requests reference the package request via <code class="language-plaintext highlighter-rouge">basedOn</code>. In hospital information systems a combination package is rarely ordered by its PZN; the component itself is usually the subject of the order or statement.</p>
+
 <h4 id="medication-statement">Medication statement</h4>
 
 <p>For documenting medication events independent of an order or an administration — for example in medication plans, or where patients state their own medication.</p>
@@ -621,7 +623,7 @@ the module-specific <a href="security-and-privacy.html">Security and Privacy</a>
 
           IG © 2019+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.netzwerk-universitaetsmedizin.de">NUM-DIZ</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.medikation#2027.0.0-ballot based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
-          Generated <span title="Mon, Nov 30, 2026 15:09+0000">2026-11-30</span>
+          Generated <span title="Tue, Dec 8, 2026 13:52+0000">2026-12-08</span>
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
             <!-- Branding override for the fhir2.base.template footer fragment.

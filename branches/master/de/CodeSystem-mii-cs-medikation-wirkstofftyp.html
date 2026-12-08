@@ -369,6 +369,18 @@
 
 
 
+<div style="display:inline-block" markdown="1">
+
+<div class="ig-highlight ig-highlight-orange">
+  <p><strong>Veraltet (deprecated) — Stilllegung geplant.</strong> Seit Version 2027.0.0 verwendet das Profil <a href="StructureDefinition-mii-pr-medikation-medication.html">MII PR Medikation Medication</a> dieses Artefakt nicht mehr. Der Wirkstofftyp wird mit der Extension <a href="https://simplifier.net/packages/de.basisprofil.r4/1.6.0/files/3644264">WirkstofftypEX</a> und dem CodeSystem <a href="https://simplifier.net/packages/de.basisprofil.r4/1.6.0/files/3644187">WirkstofftypCS</a> aus den deutschen Basisprofilen (<code class="language-plaintext highlighter-rouge">de.basisprofil.r4</code> 1.6.0) angegeben. Diese Extension ist aus der ursprünglichen MII-Extension hervorgegangen: Sie hat denselben Kontext (<code class="language-plaintext highlighter-rouge">Medication.ingredient</code>) und dieselben Codes (<code class="language-plaintext highlighter-rouge">IN</code>, <code class="language-plaintext highlighter-rouge">PIN</code>, <code class="language-plaintext highlighter-rouge">MIN</code>), und ISiK (z. B. <a href="https://gematik.github.io/spec-ISiK-Basismodul/main-stufe-6/ISiK-Medikation/en/StructureDefinition-ISiKMedikament.html">ISiK Medikament, Stufe 6</a>) sowie weitere deutsche Spezifikationen verwenden sie. Eine gemeinsame Extension vermeidet zwei parallele Artefakte für dasselbe Konzept. Die MII-Extension, das ValueSet und das CodeSystem bleiben für bestehende Daten in diesem Leitfaden und werden in einem späteren Release auf <code class="language-plaintext highlighter-rouge">retired</code> gesetzt. Daten, die noch die MII-Extension verwenden, lösen die Warnung <code class="language-plaintext highlighter-rouge">mii-med-2</code> aus. Die ConceptMap <a href="ConceptMap-mii-cm-medikation-wirkstofftyp.html">MII CM Medikation Wirkstofftyp</a> bildet die MII-Codes auf <code class="language-plaintext highlighter-rouge">WirkstofftypCS</code> ab.</p>
+</div>
+
+
+</div>
+
+
+
+
   <p>Dieses CodeSystem wird in der Definition der folgenden ValueSets referenziert:</p>
 
   
@@ -428,7 +440,7 @@
 
           IG © 2019+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.netzwerk-universitaetsmedizin.de">NUM-DIZ</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.medikation#2027.0.0-ballot basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
-          Erstellt <span title="Mon, Nov 30, 2026 15:09+0000">2026-11-30</span>
+          Erstellt <span title="Tue, Dec 8, 2026 13:52+0000">2026-12-08</span>
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
             <!-- Branding override for the fhir2.base.template footer fragment.

@@ -29,7 +29,7 @@ These define constraints on FHIR resources for systems conforming to this implem
 
 | | |
 | :--- | :--- |
-| [ MII PR Medikation Medication  ](StructureDefinition-mii-pr-medikation-medication.md) | Dieses Profil beschreibt die Medikation, die angesetzt, geplant oder verabreicht wird. Es kann sich um ein Fertigarzneimittel oder eine Rezeptur handeln. Auch die Angabe nur des Wirkstoffes ist möglich. Die Angabe mindestens eines Wirkstoffes wird verlangt. |
+| [ MII PR Medikation Medication  ](StructureDefinition-mii-pr-medikation-medication.md) | Dieses Profil beschreibt die Medikation, die angesetzt, geplant oder verabreicht wird. Es kann sich um ein Fertigarzneimittel oder eine Rezeptur handeln. Auch die Angabe nur des Wirkstoffes ist möglich. Die Medikation MUSS über einen Code oder mindestens einen Bestandteil identifiziert werden; die Angabe des Wirkstoffes SOLL erfolgen. |
 | [ MII PR Medikation MedicationAdministration  ](StructureDefinition-mii-pr-medikation-medication-administration.md) | Dieses Profil beschreibt Medikamentenverabreichungen, einschließlich der Selbstverabreichung von oralen Medikamenten, Injektionen, intravenösen Gaben etc. |
 | [ MII PR Medikation MedicationRequest  ](StructureDefinition-mii-pr-medikation-medication-request.md) | Dieses Profil beschreibt die Verordnung einer Medikation. |
 | [ MII PR Medikation MedicationStatement  ](StructureDefinition-mii-pr-medikation-medication-statement.md) | Das MedicationStatement kann anzeigen, dass der Patient ein Medikament zur Zeit einnimmt, in der Vergangenheit genommen hat oder in Zukunft einnehmen wird. Dabei kann es sich sowohl um verschreibungspflichtige Medikamente handeln, wie auch um OTC-Präparate, welche ein Patient in Eigenverantwortung einnimmt. |
@@ -65,6 +65,14 @@ These define new code systems used by systems conforming to this implementation 
 | :--- | :--- |
 | [ MII CS Medikation PZN Sales Status Codes  ](CodeSystem-mii-cs-medikation-pzn-sales-status-code.md) | This code system contains the sales status codes (catalog #116) for medications in the http://fhir.de/CodeSystem/ifa/pzn CodeSystem. This representation was generated from the MMI Pharmindex R3 raw data files. It is distributed under license for the purposes of integration into the software systems of the Medical Informatics Initiative and the Network University Medicine. |
 | [ MII CS Medikation Wirkstofftyp  ](CodeSystem-mii-cs-medikation-wirkstofftyp.md) | Codes zur Differenzierung von Wirkstoffen zwischen genauer Substanz (z.B. Salz, Ester etc.), allgemeiner (normalisierter) Substanz und Kombinationscode für mehrere Wirkstoffe. |
+
+### Terminology: Concept Maps 
+
+These define transformations to convert between codes by systems conforming with this implementation guide.
+
+| | |
+| :--- | :--- |
+| [ MII CM Medikation Wirkstofftyp  ](ConceptMap-mii-cm-medikation-wirkstofftyp.md) | Abbildung der veralteten MII-Wirkstofftypen auf das CodeSystem WirkstofftypCS der deutschen Basisprofile (de.basisprofil.r4). |
 
 ### Example: Example Instances 
 

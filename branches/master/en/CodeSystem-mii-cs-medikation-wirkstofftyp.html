@@ -397,6 +397,18 @@
 
 
 
+<div style="display:inline-block" markdown="1">
+
+<div class="ig-highlight ig-highlight-orange">
+  <p><strong>Deprecated — planned for retirement.</strong> Since version 2027.0.0 the profile <a href="StructureDefinition-mii-pr-medikation-medication.html">MII PR Medikation Medication</a> no longer uses this artifact. The ingredient type is recorded with the extension <a href="https://simplifier.net/packages/de.basisprofil.r4/1.6.0/files/3644264">WirkstofftypEX</a> and the code system <a href="https://simplifier.net/packages/de.basisprofil.r4/1.6.0/files/3644187">WirkstofftypCS</a> from the German base profiles (<code class="language-plaintext highlighter-rouge">de.basisprofil.r4</code> 1.6.0). That extension grew out of the original MII extension: it has the same context (<code class="language-plaintext highlighter-rouge">Medication.ingredient</code>) and the same codes (<code class="language-plaintext highlighter-rouge">IN</code>, <code class="language-plaintext highlighter-rouge">PIN</code>, <code class="language-plaintext highlighter-rouge">MIN</code>), and ISiK (e.g. <a href="https://gematik.github.io/spec-ISiK-Basismodul/main-stufe-6/ISiK-Medikation/en/StructureDefinition-ISiKMedikament.html">ISiK Medikament, stage 6</a>) and other German specifications use it. Using one shared extension avoids two parallel artifacts for the same concept. The MII extension, value set and code system stay in this guide for existing data and will be set to <code class="language-plaintext highlighter-rouge">retired</code> in a later release. Data that still uses the MII extension triggers the warning <code class="language-plaintext highlighter-rouge">mii-med-2</code>. The ConceptMap <a href="ConceptMap-mii-cm-medikation-wirkstofftyp.html">MII CM Medikation Wirkstofftyp</a> maps the MII codes to <code class="language-plaintext highlighter-rouge">WirkstofftypCS</code>.</p>
+</div>
+
+
+</div>
+
+
+
+
   <p>This Code system is referenced in the definition of the following value sets:</p>
 
   
@@ -456,7 +468,7 @@
 
           IG © 2019+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.netzwerk-universitaetsmedizin.de">NUM-DIZ</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.medikation#2027.0.0-ballot based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
-          Generated <span title="Mon, Nov 30, 2026 15:09+0000">2026-11-30</span>
+          Generated <span title="Tue, Dec 8, 2026 13:52+0000">2026-12-08</span>
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
             <!-- Branding override for the fhir2.base.template footer fragment.
