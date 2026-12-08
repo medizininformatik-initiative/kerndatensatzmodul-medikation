@@ -27,6 +27,7 @@ Weitere Änderungen:
 
 * `Added`: [Medikationsprozess](medication-process.md) — eine neue Anleitungsseite, die einen Krankenhausaufenthalt von der Aufnahme bis zur Entlassung verfolgt und zeigt, wann List, MedicationStatement, MedicationRequest und MedicationAdministration verwendet werden und wie sie sich referenzieren. Zwei Abbildungen (der Aufenthalt als Swimlanes und eine Verordnungsänderung über `priorPrescription`) und eine Tabelle „Welche Ressource wofür?“; die draw.io-Quelle liegt in `input/images-source/`.
 * `Fixed`: Beispiel-MedicationStatements [Marcumar](MedicationStatement-mii-exa-medikation-medication-statement-periodisches-intervall.md), [Concor](MedicationStatement-mii-exa-medikation-medication-statement-concor.md), [Zopiclon](MedicationStatement-mii-exa-medikation-medication-statement-zopiclon.md) — die Dosierungen folgen jetzt den Timing-Schemata des Medication IG DE. Das Wochentagsbeispiel verwendet `periodUnit` `wk` mit `frequency` = Tage × Tageszeiten (Mo/Mi/Fr abends); die 4-Schema-Beispiele (1-0-0-0, 0-0-0-1) nennen nur die Tageszeiten mit Dosis statt eigener Dosierungen mit Dosis 0.
+* `Fixed`: [ImplementationGuide](ImplementationGuide-mii-ig-medikation.md) — die Abhängigkeit von `de.ihe-d.terminology` trägt jetzt eine `ImplementationGuide`-uri. Das Paket enthält keine ImplementationGuide-Ressource, daher war die erzeugte uri der bloße Paket-Canonical, den der IG Publisher als Fehler meldet (`IG_DEPENDENCY_DIRECT`).
 
 **Version 2027.0.0-ballot** — 11.09.2026
 

@@ -278,7 +278,7 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
   },
   {
     "id" : "de_ihe_d_terminology",
-    "uri" : "http://fhir.de/packages/de.ihe-d.terminology",
+    "uri" : "http://fhir.de/packages/de.ihe-d.terminology/ImplementationGuide/de.ihe-d.terminology",
     "packageId" : "de.ihe-d.terminology",
     "version" : "3.0.1"
   },

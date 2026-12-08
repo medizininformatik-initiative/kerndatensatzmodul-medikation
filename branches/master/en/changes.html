@@ -396,6 +396,10 @@ timing schemes of the Medication IG DE. The weekday example uses <code class="la
 <code class="language-plaintext highlighter-rouge">frequency</code> = days × times of day (Mon/Wed/Fri in the evening); the four-slot examples
 (1-0-0-0, 0-0-0-1) give only the times of day with a dose instead of separate dosages with
 dose 0.</li>
+  <li><code class="language-plaintext highlighter-rouge">Fixed</code>: <a href="ImplementationGuide-mii-ig-medikation.html">ImplementationGuide</a> — the dependency on
+<code class="language-plaintext highlighter-rouge">de.ihe-d.terminology</code> now carries an <code class="language-plaintext highlighter-rouge">ImplementationGuide</code> uri. The package ships no
+ImplementationGuide resource, so the generated uri was the bare package canonical, which the
+IG Publisher reports as an error (<code class="language-plaintext highlighter-rouge">IG_DEPENDENCY_DIRECT</code>).</li>
 </ul>
 
 <p><strong>Version 2027.0.0-ballot</strong> — 2026-09-11</p>
@@ -496,7 +500,7 @@ rc1 and rc2 failed in the release tooling, rc3 predates the corrections above.</
 
           IG © 2019+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.netzwerk-universitaetsmedizin.de">NUM-DIZ</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.medikation#2027.0.0-ballot based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
-          Generated <span title="Tue, Dec 8, 2026 14:51+0000">2026-12-08</span>
+          Generated <span title="Tue, Dec 8, 2026 15:19+0000">2026-12-08</span>
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
             <!-- Branding override for the fhir2.base.template footer fragment.

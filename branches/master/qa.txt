@@ -1,16 +1,16 @@
 MII_IG_Medikation : Validation Results
 =========================================
 
-err = 1, warn = 387, info = 2035
-IG Publisher Version: 2.3.2 Out of date - current version is 3.0.9
-Generated Tue Dec 08 14:57:02 UTC 2026. FHIR version 4.0.1 for de.medizininformatikinitiative.kerndatensatz.medikation#2027.0.0-ballot (canonical = https://www.medizininformatik-initiative.de/fhir/core/modul-medikation)
- Build Errors : 0 / 29 / 0
+err = 0, warn = 385, info = 2035
+IG Publisher Version: 2.3.2 Out of date - current version is null
+Generated Tue Dec 08 15:24:18 UTC 2026. FHIR version 4.0.1 for de.medizininformatikinitiative.kerndatensatz.medikation#2027.0.0-ballot (canonical = https://www.medizininformatik-initiative.de/fhir/core/modul-medikation)
+ Build Errors : 0 / 28 / 0
  /home/runner/work/kerndatensatzmodul-medikation/kerndatensatzmodul-medikation/fsh-generated/resources/CapabilityStatement-mii-cps-medikation-capabilitystatement : 0 / 2 / 140
  /home/runner/work/kerndatensatzmodul-medikation/kerndatensatzmodul-medikation/fsh-generated/resources/CodeSystem-mii-cs-medikation-pzn-sales-status-code : 0 / 3 / 19
  /home/runner/work/kerndatensatzmodul-medikation/kerndatensatzmodul-medikation/fsh-generated/resources/CodeSystem-mii-cs-medikation-wirkstofftyp : 0 / 3 / 28
  /home/runner/work/kerndatensatzmodul-medikation/kerndatensatzmodul-medikation/fsh-generated/resources/ConceptMap-mii-cm-medikation-wirkstofftyp : 0 / 2 / 8
  /home/runner/work/kerndatensatzmodul-medikation/kerndatensatzmodul-medikation/fsh-generated/resources/Encounter-mii-exa-medikation-einrichtungskontakt : 0 / 0 / 1
- /home/runner/work/kerndatensatzmodul-medikation/kerndatensatzmodul-medikation/fsh-generated/resources/ImplementationGuide-mii-ig-medikation : 1 / 9 / 71
+ /home/runner/work/kerndatensatzmodul-medikation/kerndatensatzmodul-medikation/fsh-generated/resources/ImplementationGuide-mii-ig-medikation : 0 / 8 / 71
  /home/runner/work/kerndatensatzmodul-medikation/kerndatensatzmodul-medikation/fsh-generated/resources/List-mii-exa-medikation-list-admission : 0 / 0 / 2
  /home/runner/work/kerndatensatzmodul-medikation/kerndatensatzmodul-medikation/fsh-generated/resources/List-mii-exa-medikation-medikationsliste-aktuelle-therapie : 0 / 0 / 2
  /home/runner/work/kerndatensatzmodul-medikation/kerndatensatzmodul-medikation/fsh-generated/resources/List-mii-exa-medikation-medikationsliste-aufnahmemedikation : 0 / 0 / 2
@@ -54,7 +54,6 @@ Generated Tue Dec 08 14:57:02 UTC 2026. FHIR version 4.0.1 for de.medizininforma
  /home/runner/work/kerndatensatzmodul-medikation/kerndatensatzmodul-medikation/input/resources/Parameters-expansion-manifest : 0 / 0 / 1
 </table>
 == n/a ==
-WARNING: ImplementationGuide.dependency[1].url: The canonical URL for an Implementation Guide must point directly to the implementation guide resource, not to the Implementation Guide as a whole
 WARNING: ImplementationGuide.id: The Implementation Guide Resource id should be de.medizininformatikinitiative.kerndatensatz.medikation
 WARNING: Unable to find ImplementationGuide.definition.resource.description for the resource List/mii-exa-medikation-medikationsliste-aktuelle-therapie.  Descriptions are strongly encouraged if they cannot be inferred from the resource to allow proper population of the artifact list.
 WARNING: Unable to find ImplementationGuide.definition.resource.description for the resource List/mii-exa-medikation-list-admission.  Descriptions are strongly encouraged if they cannot be inferred from the resource to allow proper population of the artifact list.
@@ -314,8 +313,6 @@ INFORMATION: ImplementationGuide/mii-ig-medikation: ImplementationGuide.extensio
 WARNING: ImplementationGuide/mii-ig-medikation: ImplementationGuide.jurisdiction[0].coding[0].system: A definition for CodeSystem 'urn:iso:std:iso:3166:-2' could not be found, so the code cannot be validated
 WARNING: ImplementationGuide/mii-ig-medikation: ImplementationGuide.dependsOn[3].uri: A definition could not be found for Canonical URL 'http://fhir.org/packages/de.basisprofil.r4/ImplementationGuide/de.basisprofil.r4'
 WARNING: ImplementationGuide/mii-ig-medikation: ImplementationGuide.dependsOn[0]: The ImplementationGuide uses package hl7.fhir.uv.ips#2.0.0 released on 2025-10-03, but the most recent appropriate version is 2.0.1. This reference is getting old and the more recent version should be considered
-ERROR: ImplementationGuide/mii-ig-medikation: ImplementationGuide.dependsOn[1]: The URL should refer directly to the ImplementationGuide resource (e.g. include '/ImplementationGuide/')
-WARNING: ImplementationGuide/mii-ig-medikation: ImplementationGuide.dependsOn[1]: The canonical URL http://fhir.de/packages/de.ihe-d.terminology doesn't point to an actual ImplementationGuide resource
 WARNING: ImplementationGuide/mii-ig-medikation: ImplementationGuide.dependsOn[2]: The ImplementationGuide uses package de.fhir.medication#1.0.7 released on 2026-06-15, but the most recent appropriate version is 2.0.0. This reference is getting old and the more recent version should be considered
 WARNING: ImplementationGuide/mii-ig-medikation: ImplementationGuide.dependsOn[3]: The canonical URL http://fhir.org/packages/de.basisprofil.r4/ImplementationGuide/de.basisprofil.r4 doesn't point to an actual ImplementationGuide resource
 WARNING: ImplementationGuide/mii-ig-medikation: ImplementationGuide.dependsOn[7]: The ImplementationGuide uses package hl7.terminology.r4#7.3.0 released on 2026-07-27, but the most recent appropriate version is 7.5.0. This reference is getting old and the more recent version should be considered
@@ -2486,7 +2483,7 @@ INFORMATION: ValueSet/mii-vs-medikation-unii: ValueSet.extension[14]: This eleme
 INFORMATION: ValueSet/mii-vs-medikation-unii: ValueSet.extension[15]: This element does not match any known slice defined in the profile http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-computablevalueset|2.0.0 (this may not be a problem, but you should check that it's not intended to match a slice)
 WARNING: Resource: The resource ValueSet/mii-vs-medikation-unii should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/fhir-tools-ig/CodeSystem-ig-parameters.html#ig-parameters-auto-oid-root)
 WARNING: ValueSet.where(id = 'mii-vs-medikation-unii'): Error from http://127.0.0.1:8090/fhir: Error: A definition for CodeSystem 'http://fdasis.nlm.nih.gov' version '20250702' could not be found, so the value set cannot be expanded. Valid versions: 20260226
-Information: X-Request-Id: 872bed9e-80e0-4e27-afde-904ecf4043a2
+Information: X-Request-Id: 627624a7-2ec1-4625-8a05-836a46de9300
 == fsh-generated/resources/ValueSet-mii-vs-medikation-wirkstofftyp.json ==
 INFORMATION: ValueSet.compose.include[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/wirkstofftyp to 2027.0.0-ballot
 INFORMATION: ValueSet.meta.profile[0]: Pinned the version of http://hl7.org/fhir/StructureDefinition/shareablevalueset to 4.0.2
