@@ -6,4 +6,6 @@ Als abstraktere Version eines Informationsmodells und zur besseren Verdeutlichun
 
 Dieses logische Modell dient nur zur Abbildung der Datenelemente und deren Beschreibungen. Verwendete Datentypen und Kardinalitäten sind nicht als verpflichtend anzusehen — dies wird abschließend durch die FHIR-Profile festgelegt. Die Zuordnung der FHIR-Elemente zur ART-DECOR-Spezifikation wird im Kommentar-Feld in ART-DECOR beschrieben.
 
-![UML-Klassendiagramm des Moduls Medikation](UML-2.x.png)
+![UML-Klassendiagramm des Moduls Medikation](Medikation_v2.0.png)
+
+Das Diagramm wird aus der PlantUML-Quelle [Medikation_v2.0.puml](Medikation_v2.0.puml) erzeugt.
