@@ -55,6 +55,10 @@ Weitere Änderungen:
   sie sich referenzieren. Zwei Abbildungen (der Aufenthalt als Swimlanes und eine
   Verordnungsänderung über `priorPrescription`) und eine Tabelle „Welche Ressource wofür?“;
   die draw.io-Quelle liegt in `input/images-source/`.
+* `Fixed`: Beispiel-MedicationStatements [Marcumar](MedicationStatement-mii-exa-medikation-medication-statement-periodisches-intervall.html), [Concor](MedicationStatement-mii-exa-medikation-medication-statement-concor.html), [Zopiclon](MedicationStatement-mii-exa-medikation-medication-statement-zopiclon.html) — die Dosierungen folgen jetzt
+  den Timing-Schemata des Medication IG DE. Das Wochentagsbeispiel verwendet `periodUnit` `wk`
+  mit `frequency` = Tage × Tageszeiten (Mo/Mi/Fr abends); die 4-Schema-Beispiele (1-0-0-0,
+  0-0-0-1) nennen nur die Tageszeiten mit Dosis statt eigener Dosierungen mit Dosis 0.
 
 **Version 2027.0.0-ballot** — 11.09.2026
 

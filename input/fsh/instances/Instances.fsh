@@ -260,13 +260,14 @@ Usage: #example
 // Dosis aus dem in DIESER Instanz referenzierten Produkt: Marcumar 3 mg Tabletten,
 // eine Tablette je Einnahme. DosageDE#DosageStructuredRequiresBoth verlangt beides.
 * dosage.doseAndRate.doseQuantity = 3 'mg' "Milligramm"
+// Wochentagsschema nach Medication IG DE: period 1 wk, frequency = Anzahl Tage x Tageszeiten.
 * dosage.timing.repeat.dayOfWeek[0] = #mon
 * dosage.timing.repeat.dayOfWeek[+] = #wed
 * dosage.timing.repeat.dayOfWeek[+] = #fri
-* dosage.timing.repeat.frequency = 1
+* dosage.timing.repeat.frequency = 3
 * dosage.timing.repeat.period = 1
-* dosage.timing.repeat.periodUnit = #d
-* dosage.timing.repeat.when = #CV
+* dosage.timing.repeat.periodUnit = #wk
+* dosage.timing.repeat.when = #EVE
 * effectiveDateTime = "2020-05-27T17:57:00+01:00"
 * medicationCodeableConcept = $cs-pzn#05541338 "Marcumar 3mg 98 Tbl. N3"
 * status = #active
@@ -394,26 +395,12 @@ Usage: #example
 * medicationCodeableConcept.text = "Concor 2,5mg"
 * subject = Reference(Patient/mii-exa-medikation-patient)
 * effectivePeriod.start = "2022-02-02T12:22:00+00:00"
-* dosage[0].timing.repeat.frequency = 1
-* dosage[=].timing.repeat.period = 1
-* dosage[=].timing.repeat.periodUnit = #d
-* dosage[=].timing.repeat.when = #MORN
-* dosage[=].doseAndRate.doseQuantity = 1 '1' "Tablette"
-* dosage[+].timing.repeat.frequency = 1
-* dosage[=].timing.repeat.period = 1
-* dosage[=].timing.repeat.periodUnit = #d
-* dosage[=].timing.repeat.when = #NOON
-* dosage[=].doseAndRate.doseQuantity = 0 '1' "Tablette"
-* dosage[+].timing.repeat.frequency = 1
-* dosage[=].timing.repeat.period = 1
-* dosage[=].timing.repeat.periodUnit = #d
-* dosage[=].timing.repeat.when = #EVE
-* dosage[=].doseAndRate.doseQuantity = 0 '1' "Tablette"
-* dosage[+].timing.repeat.frequency = 1
-* dosage[=].timing.repeat.period = 1
-* dosage[=].timing.repeat.periodUnit = #d
-* dosage[=].timing.repeat.when = #NIGHT
-* dosage[=].doseAndRate.doseQuantity = 0 '1' "Tablette"
+// 4-Schema nach Medication IG DE: nur Tageszeiten mit Dosis > 0 werden angegeben.
+* dosage.timing.repeat.frequency = 1
+* dosage.timing.repeat.period = 1
+* dosage.timing.repeat.periodUnit = #d
+* dosage.timing.repeat.when = #MORN
+* dosage.doseAndRate.doseQuantity = 1 '1' "Tablette"
 
 Instance: mii-exa-medikation-medication-statement-hct
 InstanceOf: mii-pr-medikation-medication-statement
@@ -460,26 +447,12 @@ Usage: #example
 * medicationCodeableConcept.text = "Zopiclon 3,75mg"
 * subject = Reference(Patient/mii-exa-medikation-patient)
 * effectivePeriod.start = "2022-02-02T12:22:00+00:00"
-* dosage[0].timing.repeat.frequency = 1
-* dosage[=].timing.repeat.period = 1
-* dosage[=].timing.repeat.periodUnit = #d
-* dosage[=].timing.repeat.when = #MORN
-* dosage[=].doseAndRate.doseQuantity = 0 '1' "Tablette"
-* dosage[+].timing.repeat.frequency = 1
-* dosage[=].timing.repeat.period = 1
-* dosage[=].timing.repeat.periodUnit = #d
-* dosage[=].timing.repeat.when = #NOON
-* dosage[=].doseAndRate.doseQuantity = 0 '1' "Tablette"
-* dosage[+].timing.repeat.frequency = 1
-* dosage[=].timing.repeat.period = 1
-* dosage[=].timing.repeat.periodUnit = #d
-* dosage[=].timing.repeat.when = #EVE
-* dosage[=].doseAndRate.doseQuantity = 0 '1' "Tablette"
-* dosage[+].timing.repeat.frequency = 1
-* dosage[=].timing.repeat.period = 1
-* dosage[=].timing.repeat.periodUnit = #d
-* dosage[=].timing.repeat.when = #NIGHT
-* dosage[=].doseAndRate.doseQuantity = 1 '1' "Tablette"
+// 4-Schema nach Medication IG DE: nur Tageszeiten mit Dosis > 0 werden angegeben.
+* dosage.timing.repeat.frequency = 1
+* dosage.timing.repeat.period = 1
+* dosage.timing.repeat.periodUnit = #d
+* dosage.timing.repeat.when = #NIGHT
+* dosage.doseAndRate.doseQuantity = 1 '1' "Tablette"
 
 Instance: mii-exa-medikation-list-admission
 InstanceOf: mii-pr-medikation-medikationsliste
