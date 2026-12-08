@@ -47,6 +47,15 @@
   ([HDB-980](https://hl7germany.atlassian.net/browse/HDB-980),
   [HDB-1038](https://hl7germany.atlassian.net/browse/HDB-1038)).
 
+Weitere Änderungen:
+
+* `Added`: [Medikationsprozess](medication-process.html) — eine neue Anleitungsseite, die einen
+  Krankenhausaufenthalt von der Aufnahme bis zur Entlassung verfolgt und zeigt, wann List,
+  MedicationStatement, MedicationRequest und MedicationAdministration verwendet werden und wie
+  sie sich referenzieren. Zwei Abbildungen (der Aufenthalt als Swimlanes und eine
+  Verordnungsänderung über `priorPrescription`) und eine Tabelle „Welche Ressource wofür?“;
+  die draw.io-Quelle liegt in `input/images-source/`.
+
 **Version 2027.0.0-ballot** — 11.09.2026
 
 * `Added`: Alle Konformitaetsartefakte tragen jetzt CRMI-Metadaten — die

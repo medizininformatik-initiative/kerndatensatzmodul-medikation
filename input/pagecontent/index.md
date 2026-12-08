@@ -51,6 +51,8 @@ Five sub-modules are available for documenting medication, according to their sc
 4. **Medication request** ([MedicationRequest](http://hl7.org/fhir/R4/medicationrequest.html)) describes the ordering of a medication by clinical staff.
 5. **Medication administration** ([MedicationAdministration](http://hl7.org/fhir/R4/medicationadministration.html)) describes an actual administration event of a medication by clinical staff.
 
+How these resources work together from admission to discharge, and when to use which, is shown on the page [Medication process](medication-process.html).
+
 #### Stating the unit "package"
 
 For medication information that demonstrably refers to whole packages via the PZN, the unit for the `Medication` instance is stated as follows:

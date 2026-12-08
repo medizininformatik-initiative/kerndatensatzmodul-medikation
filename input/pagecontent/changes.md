@@ -48,6 +48,14 @@ Changes from the ballot reconciliation of 2027.0.0-ballot:
   ([HDB-980](https://hl7germany.atlassian.net/browse/HDB-980),
   [HDB-1038](https://hl7germany.atlassian.net/browse/HDB-1038)).
 
+Further changes:
+
+* `Added`: [Medication Process](medication-process.html) — a new guidance page that follows one
+  hospital stay from admission to discharge and shows when to use List, MedicationStatement,
+  MedicationRequest and MedicationAdministration and how they reference each other. Two
+  figures (the stay as swimlanes, and an order change via `priorPrescription`) and a
+  "which resource for what" table; the draw.io source is in `input/images-source/`.
+
 **Version 2027.0.0-ballot** — 2026-09-11
 
 * `Added`: every conformance artefact now carries CRMI metadata — the shareable /
