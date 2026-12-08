@@ -21,6 +21,10 @@ Changes from the ballot reconciliation of 2027.0.0-ballot:
 * `Changed`: [MII PR Medikation MedicationRequest](StructureDefinition-mii-pr-medikation-medication-request.md), [MII PR Medikation MedicationStatement](StructureDefinition-mii-pr-medikation-medication-statement.md), [MII PR Medikation MedicationAdministration](StructureDefinition-mii-pr-medikation-medication-administration.md) — combination packages: orders, statements and administrations MUST reference the component (sub-`Medication`), not only the package. A PZN order of a package is represented by a package request plus one request per component (`basedOn`); see the home page ([HDB-986](https://hl7germany.atlassian.net/browse/HDB-986)).
 * `Changed`: [UML diagrams](uml-diagrams.md), [MII LM Medikation](StructureDefinition-mii-lm-medikation.md) — the UML class diagram and the logical model show `Bestandteil` as optional (`1..*` → `0..*`), in line with the Medication profile. The diagram is now rendered from the PlantUML source `Medikation_v2.0.puml`, which replaces the former StarUML image with the same classes and layout ([HDB-980](https://hl7germany.atlassian.net/browse/HDB-980), [HDB-1038](https://hl7germany.atlassian.net/browse/HDB-1038)).
 
+Further changes:
+
+* `Added`: [Medication Process](medication-process.md) — a new guidance page that follows one hospital stay from admission to discharge and shows when to use List, MedicationStatement, MedicationRequest and MedicationAdministration and how they reference each other. Two figures (the stay as swimlanes, and an order change via `priorPrescription`) and a "which resource for what" table; the draw.io source is in `input/images-source/`.
+
 **Version 2027.0.0-ballot** — 2026-09-11
 
 * `Added`: every conformance artefact now carries CRMI metadata — the shareable / publishable / computable profile claims, knowledge capabilities, version policy, package source, approval date, effective period, artefact topic and contributors. The rulesets had been present since the template migration but were never applied.

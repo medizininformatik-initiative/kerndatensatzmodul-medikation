@@ -55,6 +55,8 @@ Entsprechend ihres Anwendungsbereiches stehen fünf Teilmodule für die Dokument
 1. **Medikationsverordnung**([MedicationRequest](http://hl7.org/fhir/R4/medicationrequest.html)) beschreibt die Verordnung einer Medikation durch medizinisches Personal.
 1. **Medikationsverabreichung**([MedicationAdministration](http://hl7.org/fhir/R4/medicationadministration.html)) beschreibt ein aktuelles Verabreichungsereignis einer Medikation durch medizinisches Personal.
 
+Wie diese Ressourcen von der Aufnahme bis zur Entlassung zusammenspielen und wann welche verwendet wird, zeigt die Seite [Medikationsprozess](medication-process.md).
+
 #### Angabe der Einheit „Packung"
 
 Für Medikationsangaben, die sich nachweislich über die PZN auf ganze Packungen beziehen, wird die Einheit für die Instanz von `Medication` wie folgt angegeben:

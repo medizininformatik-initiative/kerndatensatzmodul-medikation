@@ -2406,6 +2406,28 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
             }]
           },
           "generation" : "markdown"
+        },
+        {
+          "extension" : [{
+            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
+            "valueUrl" : "medication-process.html"
+          }],
+          "nameUrl" : "medication-process.html",
+          "title" : "Medication Process",
+          "_title" : {
+            "extension" : [{
+              "extension" : [{
+                "url" : "lang",
+                "valueCode" : "de"
+              },
+              {
+                "url" : "content",
+                "valueString" : "Medikationsprozess"
+              }],
+              "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+            }]
+          },
+          "generation" : "markdown"
         }]
       },
       {

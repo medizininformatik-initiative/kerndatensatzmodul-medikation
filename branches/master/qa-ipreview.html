@@ -488,7 +488,7 @@ Konformität<b class="caret"> </b>          </a>
 .  
           Package de.medizininformatikinitiative.kerndatensatz.medikation#2027.0.0-ballot basiert auf           <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>
 .
-          Erstellt           <span title="Tue, Dec 8, 2026 13:52+0000">2026-12-08</span>
+          Erstellt           <span title="Tue, Dec 8, 2026 14:33+0000">2026-12-08</span>
 
                     <br/>
 
@@ -1851,6 +1851,25 @@ Die offizielle und abgenommene Version des Informationsmodells für das Modul Me
       </tr>
       <tr>
         <td>
+          <a href="de/medication-process.html">web</a>
+        </td>
+        <td>
+          <a href="https://ig.fhir.de/igs/medication/index.html">ig.fhir.de</a>
+        </td>
+        <td>
+          <em>Stationärer Aufenthalt, das Antibiotikum</em>
+ — die neue Therapie wird mit einem           <a href="StructureDefinition-mii-pr-medikation-medication-request.html">MedicationRequest</a>
+ verordnet, dessen           <code class="language-plaintext highlighter-rouge">dosageInstruction</code>
+ das Schema als Uhrzeiten trägt (          <code class="language-plaintext highlighter-rouge">timing.repeat.timeOfDay</code>
+ 06:00, 14:00, 22:00), eines der Timing-Schemata des           <a href="https://ig.fhir.de/igs/medication/index.html">Medication IG DE</a>
+, auf dem das Dosierungsprofil des Moduls aufbaut. Dieser Leitfaden kombiniert ein Stundenintervall wie „alle 8 Stunden“ nicht mit Uhrzeiten: eine Dosierung nennt entweder das Intervall oder die Uhrzeiten. Jede tatsächlich gegebene Dosis ist eine           <a href="StructureDefinition-mii-pr-medikation-medication-administration.html">MedicationAdministration</a>
+ mit eigenem Zeitpunkt; im Beispiel verweisen beide Verabreichungen über           <code class="language-plaintext highlighter-rouge">request</code>
+ auf die Verordnung. Das Statement auf der Arbeitsliste fasst die Medikation zusammen und verweist im Beispiel über           <code class="language-plaintext highlighter-rouge">basedOn</code>
+ auf die Verordnung. Die Verordnung sieht drei Gaben am Tag vor; Verabreichungen dokumentieren die Gaben um 14:03 und 22:10 Uhr. Ob die geplante Gabe um 06:00 Uhr erfolgte, ist unbekannt: weder die Verordnung noch das Statement belegt, dass eine Dosis gegeben wurde.
+        </td>
+      </tr>
+      <tr>
+        <td>
           <a href="de/metadata.html">web</a>
         </td>
         <td>
@@ -2235,7 +2254,7 @@ Conformance<b class="caret"> </b>          </a>
 .  
           Package de.medizininformatikinitiative.kerndatensatz.medikation#2027.0.0-ballot based on           <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>
 .
-          Generated           <span title="Tue, Dec 8, 2026 13:52+0000">2026-12-08</span>
+          Generated           <span title="Tue, Dec 8, 2026 14:33+0000">2026-12-08</span>
 
                     <br/>
 
@@ -3442,6 +3461,25 @@ The official, approved version of the information model for the Medikation modul
       </tr>
       <tr>
         <td>
+          <a href="en/medication-process.html">web</a>
+        </td>
+        <td>
+          <a href="https://ig.fhir.de/igs/medication/index.html">ig.fhir.de</a>
+        </td>
+        <td>
+          <em>Inpatient stay, the antibiotic</em>
+ — the new therapy is ordered with a           <a href="StructureDefinition-mii-pr-medikation-medication-request.html">MedicationRequest</a>
+ whose           <code class="language-plaintext highlighter-rouge">dosageInstruction</code>
+ carries the schedule as clock times (          <code class="language-plaintext highlighter-rouge">timing.repeat.timeOfDay</code>
+ 06:00, 14:00, 22:00), one of the timing schemes of the           <a href="https://ig.fhir.de/igs/medication/index.html">Medication IG DE</a>
+ on which the module's dosage profile builds. That IG does not combine an hourly interval such as "every 8 hours" with clock times: a dosage gives either the interval or the clock times. Each dose actually given is a           <a href="StructureDefinition-mii-pr-medikation-medication-administration.html">MedicationAdministration</a>
+ with its own time; in the example both administrations point to the order through           <code class="language-plaintext highlighter-rouge">request</code>
+. The statement on the working list summarizes the regimen and, in the example, points to the order through           <code class="language-plaintext highlighter-rouge">basedOn</code>
+. The order schedules three doses a day; administrations document the doses at 14:03 and 22:10. Whether the scheduled 06:00 dose was given is unknown: neither the order nor the statement shows that a dose was given.
+        </td>
+      </tr>
+      <tr>
+        <td>
           <a href="en/metadata.html">web</a>
         </td>
         <td>
@@ -3715,6 +3753,30 @@ IG_Medikation_KDS_Kombinationspackungen.png          <br/>
         <td>
 Medikation_v2.0.png          <br/>
           <img src="Medikation_v2.0.png" alt="Medikation_v2.0.png" width="600px" height="auto"/>
+        </td>
+      </tr>
+      <tr>
+        <td>
+medication-order-change-de.svg          <br/>
+          <img src="medication-order-change-de.svg" alt="medication-order-change-de.svg" width="600px" height="auto"/>
+        </td>
+      </tr>
+      <tr>
+        <td>
+medication-order-change-en.svg          <br/>
+          <img src="medication-order-change-en.svg" alt="medication-order-change-en.svg" width="600px" height="auto"/>
+        </td>
+      </tr>
+      <tr>
+        <td>
+medication-process-de.svg          <br/>
+          <img src="medication-process-de.svg" alt="medication-process-de.svg" width="600px" height="auto"/>
+        </td>
+      </tr>
+      <tr>
+        <td>
+medication-process-en.svg          <br/>
+          <img src="medication-process-en.svg" alt="medication-process-en.svg" width="600px" height="auto"/>
         </td>
       </tr>
       <tr>
