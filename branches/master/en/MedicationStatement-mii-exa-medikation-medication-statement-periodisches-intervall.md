@@ -24,7 +24,7 @@ Security Label: [test health data (Details: ActReason code HTEST = 'test health 
 
 **effective**: 2020-05-27 17:57:00+0100
 
-> **dosage****timing**: at dinner, Once per 1 day**route**: Oral use
+> **dosage****timing**: Evening, 3 per 1 week**route**: Oral use
 
 ### DoseAndRates
 
@@ -65,11 +65,11 @@ Security Label: [test health data (Details: ActReason code HTEST = 'test health 
   "dosage" : [{
     "timing" : {
       "repeat" : {
-        "frequency" : 1,
+        "frequency" : 3,
         "period" : 1,
-        "periodUnit" : "d",
+        "periodUnit" : "wk",
         "dayOfWeek" : ["mon", "wed", "fri"],
-        "when" : ["CV"]
+        "when" : ["EVE"]
       }
     },
     "route" : {

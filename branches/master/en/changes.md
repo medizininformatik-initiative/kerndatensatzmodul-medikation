@@ -24,6 +24,7 @@ Changes from the ballot reconciliation of 2027.0.0-ballot:
 Further changes:
 
 * `Added`: [Medication Process](medication-process.md) — a new guidance page that follows one hospital stay from admission to discharge and shows when to use List, MedicationStatement, MedicationRequest and MedicationAdministration and how they reference each other. Two figures (the stay as swimlanes, and an order change via `priorPrescription`) and a "which resource for what" table; the draw.io source is in `input/images-source/`.
+* `Fixed`: example MedicationStatements [Marcumar](MedicationStatement-mii-exa-medikation-medication-statement-periodisches-intervall.md), [Concor](MedicationStatement-mii-exa-medikation-medication-statement-concor.md), [Zopiclon](MedicationStatement-mii-exa-medikation-medication-statement-zopiclon.md) — dosages now follow the timing schemes of the Medication IG DE. The weekday example uses `periodUnit` `wk` with `frequency` = days × times of day (Mon/Wed/Fri in the evening); the four-slot examples (1-0-0-0, 0-0-0-1) give only the times of day with a dose instead of separate dosages with dose 0.
 
 **Version 2027.0.0-ballot** — 2026-09-11
 

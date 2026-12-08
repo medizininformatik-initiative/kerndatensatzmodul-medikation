@@ -391,6 +391,11 @@ hospital stay from admission to discharge and shows when to use List, Medication
 MedicationRequest and MedicationAdministration and how they reference each other. Two
 figures (the stay as swimlanes, and an order change via <code class="language-plaintext highlighter-rouge">priorPrescription</code>) and a
 "which resource for what" table; the draw.io source is in <code class="language-plaintext highlighter-rouge">input/images-source/</code>.</li>
+  <li><code class="language-plaintext highlighter-rouge">Fixed</code>: example MedicationStatements <a href="MedicationStatement-mii-exa-medikation-medication-statement-periodisches-intervall.html">Marcumar</a>, <a href="MedicationStatement-mii-exa-medikation-medication-statement-concor.html">Concor</a>, <a href="MedicationStatement-mii-exa-medikation-medication-statement-zopiclon.html">Zopiclon</a> — dosages now follow the
+timing schemes of the Medication IG DE. The weekday example uses <code class="language-plaintext highlighter-rouge">periodUnit</code> <code class="language-plaintext highlighter-rouge">wk</code> with
+<code class="language-plaintext highlighter-rouge">frequency</code> = days × times of day (Mon/Wed/Fri in the evening); the four-slot examples
+(1-0-0-0, 0-0-0-1) give only the times of day with a dose instead of separate dosages with
+dose 0.</li>
 </ul>
 
 <p><strong>Version 2027.0.0-ballot</strong> — 2026-09-11</p>
@@ -491,7 +496,7 @@ rc1 and rc2 failed in the release tooling, rc3 predates the corrections above.</
 
           IG © 2019+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.netzwerk-universitaetsmedizin.de">NUM-DIZ</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.medikation#2027.0.0-ballot based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
-          Generated <span title="Tue, Dec 8, 2026 14:33+0000">2026-12-08</span>
+          Generated <span title="Tue, Dec 8, 2026 14:51+0000">2026-12-08</span>
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
             <!-- Branding override for the fhir2.base.template footer fragment.

@@ -1,9 +1,9 @@
 MII_IG_Medikation : Validation Results
 =========================================
 
-err = 1, warn = 393, info = 2053
+err = 1, warn = 387, info = 2035
 IG Publisher Version: 2.3.2 Out of date - current version is 3.0.9
-Generated Tue Dec 08 14:38:31 UTC 2026. FHIR version 4.0.1 for de.medizininformatikinitiative.kerndatensatz.medikation#2027.0.0-ballot (canonical = https://www.medizininformatik-initiative.de/fhir/core/modul-medikation)
+Generated Tue Dec 08 14:57:02 UTC 2026. FHIR version 4.0.1 for de.medizininformatikinitiative.kerndatensatz.medikation#2027.0.0-ballot (canonical = https://www.medizininformatik-initiative.de/fhir/core/modul-medikation)
  Build Errors : 0 / 29 / 0
  /home/runner/work/kerndatensatzmodul-medikation/kerndatensatzmodul-medikation/fsh-generated/resources/CapabilityStatement-mii-cps-medikation-capabilitystatement : 0 / 2 / 140
  /home/runner/work/kerndatensatzmodul-medikation/kerndatensatzmodul-medikation/fsh-generated/resources/CodeSystem-mii-cs-medikation-pzn-sales-status-code : 0 / 3 / 19
@@ -28,13 +28,13 @@ Generated Tue Dec 08 14:38:31 UTC 2026. FHIR version 4.0.1 for de.medizininforma
  /home/runner/work/kerndatensatzmodul-medikation/kerndatensatzmodul-medikation/fsh-generated/resources/MedicationRequest-mii-exa-medikation-medication-request-caelyx : 0 / 0 / 7
  /home/runner/work/kerndatensatzmodul-medikation/kerndatensatzmodul-medikation/fsh-generated/resources/MedicationStatement-mii-exa-medikation-medication-statement : 0 / 0 / 7
  /home/runner/work/kerndatensatzmodul-medikation/kerndatensatzmodul-medikation/fsh-generated/resources/MedicationStatement-mii-exa-medikation-medication-statement-caelyx : 0 / 0 / 7
- /home/runner/work/kerndatensatzmodul-medikation/kerndatensatzmodul-medikation/fsh-generated/resources/MedicationStatement-mii-exa-medikation-medication-statement-concor : 0 / 4 / 14
+ /home/runner/work/kerndatensatzmodul-medikation/kerndatensatzmodul-medikation/fsh-generated/resources/MedicationStatement-mii-exa-medikation-medication-statement-concor : 0 / 1 / 5
  /home/runner/work/kerndatensatzmodul-medikation/kerndatensatzmodul-medikation/fsh-generated/resources/MedicationStatement-mii-exa-medikation-medication-statement-hct : 0 / 1 / 5
  /home/runner/work/kerndatensatzmodul-medikation/kerndatensatzmodul-medikation/fsh-generated/resources/MedicationStatement-mii-exa-medikation-medication-statement-ibuprofen : 0 / 1 / 6
  /home/runner/work/kerndatensatzmodul-medikation/kerndatensatzmodul-medikation/fsh-generated/resources/MedicationStatement-mii-exa-medikation-medication-statement-intravenous-use : 0 / 0 / 7
  /home/runner/work/kerndatensatzmodul-medikation/kerndatensatzmodul-medikation/fsh-generated/resources/MedicationStatement-mii-exa-medikation-medication-statement-offset : 0 / 0 / 7
  /home/runner/work/kerndatensatzmodul-medikation/kerndatensatzmodul-medikation/fsh-generated/resources/MedicationStatement-mii-exa-medikation-medication-statement-periodisches-intervall : 0 / 0 / 7
- /home/runner/work/kerndatensatzmodul-medikation/kerndatensatzmodul-medikation/fsh-generated/resources/MedicationStatement-mii-exa-medikation-medication-statement-zopiclon : 0 / 4 / 14
+ /home/runner/work/kerndatensatzmodul-medikation/kerndatensatzmodul-medikation/fsh-generated/resources/MedicationStatement-mii-exa-medikation-medication-statement-zopiclon : 0 / 1 / 5
  /home/runner/work/kerndatensatzmodul-medikation/kerndatensatzmodul-medikation/fsh-generated/resources/Patient-mii-exa-medikation-patient : 0 / 1 / 1
  /home/runner/work/kerndatensatzmodul-medikation/kerndatensatzmodul-medikation/fsh-generated/resources/Procedure-mii-exa-medikation-procedure-thiotepa : 0 / 0 / 1
  /home/runner/work/kerndatensatzmodul-medikation/kerndatensatzmodul-medikation/fsh-generated/resources/StructureDefinition-mii-ex-medikation-wirkstoffrelation : 0 / 2 / 44
@@ -500,18 +500,6 @@ INFORMATION: MedicationStatement/mii-exa-medikation-medication-statement-concor:
 INFORMATION: MedicationStatement/mii-exa-medikation-medication-statement-concor: MedicationStatement.dosage[0].doseAndRate[0].dose.ofType(Quantity): Reference to experimental CodeSystem http://unitsofmeasure.org|
 INFORMATION: MedicationStatement/mii-exa-medikation-medication-statement-concor: MedicationStatement.dosage[0].doseAndRate[0].dose.ofType(Quantity): Reference to experimental ValueSet http://ig.fhir.de/igs/medication/ValueSet/EDQMUnitOfPresentation|1.0.7
 WARNING: MedicationStatement/mii-exa-medikation-medication-statement-concor: MedicationStatement.dosage[0].doseAndRate[0].dose.ofType(Quantity).code: Unknown Code '1' in the CodeSystem 'http://unitsofmeasure.org' version '' - note that the code system is labeled as a fragment, so the code may be valid in some other fragment
-INFORMATION: MedicationStatement/mii-exa-medikation-medication-statement-concor: MedicationStatement.dosage[1].timing.repeat.periodUnit: Reference to experimental CodeSystem http://unitsofmeasure.org|
-INFORMATION: MedicationStatement/mii-exa-medikation-medication-statement-concor: MedicationStatement.dosage[1].doseAndRate[0].dose.ofType(Quantity): Reference to experimental CodeSystem http://unitsofmeasure.org|
-INFORMATION: MedicationStatement/mii-exa-medikation-medication-statement-concor: MedicationStatement.dosage[1].doseAndRate[0].dose.ofType(Quantity): Reference to experimental ValueSet http://ig.fhir.de/igs/medication/ValueSet/EDQMUnitOfPresentation|1.0.7
-WARNING: MedicationStatement/mii-exa-medikation-medication-statement-concor: MedicationStatement.dosage[1].doseAndRate[0].dose.ofType(Quantity).code: Unknown Code '1' in the CodeSystem 'http://unitsofmeasure.org' version '' - note that the code system is labeled as a fragment, so the code may be valid in some other fragment
-INFORMATION: MedicationStatement/mii-exa-medikation-medication-statement-concor: MedicationStatement.dosage[2].timing.repeat.periodUnit: Reference to experimental CodeSystem http://unitsofmeasure.org|
-INFORMATION: MedicationStatement/mii-exa-medikation-medication-statement-concor: MedicationStatement.dosage[2].doseAndRate[0].dose.ofType(Quantity): Reference to experimental CodeSystem http://unitsofmeasure.org|
-INFORMATION: MedicationStatement/mii-exa-medikation-medication-statement-concor: MedicationStatement.dosage[2].doseAndRate[0].dose.ofType(Quantity): Reference to experimental ValueSet http://ig.fhir.de/igs/medication/ValueSet/EDQMUnitOfPresentation|1.0.7
-WARNING: MedicationStatement/mii-exa-medikation-medication-statement-concor: MedicationStatement.dosage[2].doseAndRate[0].dose.ofType(Quantity).code: Unknown Code '1' in the CodeSystem 'http://unitsofmeasure.org' version '' - note that the code system is labeled as a fragment, so the code may be valid in some other fragment
-INFORMATION: MedicationStatement/mii-exa-medikation-medication-statement-concor: MedicationStatement.dosage[3].timing.repeat.periodUnit: Reference to experimental CodeSystem http://unitsofmeasure.org|
-INFORMATION: MedicationStatement/mii-exa-medikation-medication-statement-concor: MedicationStatement.dosage[3].doseAndRate[0].dose.ofType(Quantity): Reference to experimental CodeSystem http://unitsofmeasure.org|
-INFORMATION: MedicationStatement/mii-exa-medikation-medication-statement-concor: MedicationStatement.dosage[3].doseAndRate[0].dose.ofType(Quantity): Reference to experimental ValueSet http://ig.fhir.de/igs/medication/ValueSet/EDQMUnitOfPresentation|1.0.7
-WARNING: MedicationStatement/mii-exa-medikation-medication-statement-concor: MedicationStatement.dosage[3].doseAndRate[0].dose.ofType(Quantity).code: Unknown Code '1' in the CodeSystem 'http://unitsofmeasure.org' version '' - note that the code system is labeled as a fragment, so the code may be valid in some other fragment
 == fsh-generated/resources/MedicationStatement-mii-exa-medikation-medication-statement-hct.json ==
 INFORMATION: MedicationStatement/mii-exa-medikation-medication-statement-hct: MedicationStatement.dosage[0].timing.repeat.periodUnit: Reference to experimental CodeSystem http://unitsofmeasure.org|
 INFORMATION: MedicationStatement/mii-exa-medikation-medication-statement-hct: MedicationStatement.dosage[0].doseAndRate[0].dose.ofType(Quantity): Reference to experimental CodeSystem http://unitsofmeasure.org|
@@ -546,18 +534,6 @@ INFORMATION: MedicationStatement/mii-exa-medikation-medication-statement-zopiclo
 INFORMATION: MedicationStatement/mii-exa-medikation-medication-statement-zopiclon: MedicationStatement.dosage[0].doseAndRate[0].dose.ofType(Quantity): Reference to experimental CodeSystem http://unitsofmeasure.org|
 INFORMATION: MedicationStatement/mii-exa-medikation-medication-statement-zopiclon: MedicationStatement.dosage[0].doseAndRate[0].dose.ofType(Quantity): Reference to experimental ValueSet http://ig.fhir.de/igs/medication/ValueSet/EDQMUnitOfPresentation|1.0.7
 WARNING: MedicationStatement/mii-exa-medikation-medication-statement-zopiclon: MedicationStatement.dosage[0].doseAndRate[0].dose.ofType(Quantity).code: Unknown Code '1' in the CodeSystem 'http://unitsofmeasure.org' version '' - note that the code system is labeled as a fragment, so the code may be valid in some other fragment
-INFORMATION: MedicationStatement/mii-exa-medikation-medication-statement-zopiclon: MedicationStatement.dosage[1].timing.repeat.periodUnit: Reference to experimental CodeSystem http://unitsofmeasure.org|
-INFORMATION: MedicationStatement/mii-exa-medikation-medication-statement-zopiclon: MedicationStatement.dosage[1].doseAndRate[0].dose.ofType(Quantity): Reference to experimental CodeSystem http://unitsofmeasure.org|
-INFORMATION: MedicationStatement/mii-exa-medikation-medication-statement-zopiclon: MedicationStatement.dosage[1].doseAndRate[0].dose.ofType(Quantity): Reference to experimental ValueSet http://ig.fhir.de/igs/medication/ValueSet/EDQMUnitOfPresentation|1.0.7
-WARNING: MedicationStatement/mii-exa-medikation-medication-statement-zopiclon: MedicationStatement.dosage[1].doseAndRate[0].dose.ofType(Quantity).code: Unknown Code '1' in the CodeSystem 'http://unitsofmeasure.org' version '' - note that the code system is labeled as a fragment, so the code may be valid in some other fragment
-INFORMATION: MedicationStatement/mii-exa-medikation-medication-statement-zopiclon: MedicationStatement.dosage[2].timing.repeat.periodUnit: Reference to experimental CodeSystem http://unitsofmeasure.org|
-INFORMATION: MedicationStatement/mii-exa-medikation-medication-statement-zopiclon: MedicationStatement.dosage[2].doseAndRate[0].dose.ofType(Quantity): Reference to experimental CodeSystem http://unitsofmeasure.org|
-INFORMATION: MedicationStatement/mii-exa-medikation-medication-statement-zopiclon: MedicationStatement.dosage[2].doseAndRate[0].dose.ofType(Quantity): Reference to experimental ValueSet http://ig.fhir.de/igs/medication/ValueSet/EDQMUnitOfPresentation|1.0.7
-WARNING: MedicationStatement/mii-exa-medikation-medication-statement-zopiclon: MedicationStatement.dosage[2].doseAndRate[0].dose.ofType(Quantity).code: Unknown Code '1' in the CodeSystem 'http://unitsofmeasure.org' version '' - note that the code system is labeled as a fragment, so the code may be valid in some other fragment
-INFORMATION: MedicationStatement/mii-exa-medikation-medication-statement-zopiclon: MedicationStatement.dosage[3].timing.repeat.periodUnit: Reference to experimental CodeSystem http://unitsofmeasure.org|
-INFORMATION: MedicationStatement/mii-exa-medikation-medication-statement-zopiclon: MedicationStatement.dosage[3].doseAndRate[0].dose.ofType(Quantity): Reference to experimental CodeSystem http://unitsofmeasure.org|
-INFORMATION: MedicationStatement/mii-exa-medikation-medication-statement-zopiclon: MedicationStatement.dosage[3].doseAndRate[0].dose.ofType(Quantity): Reference to experimental ValueSet http://ig.fhir.de/igs/medication/ValueSet/EDQMUnitOfPresentation|1.0.7
-WARNING: MedicationStatement/mii-exa-medikation-medication-statement-zopiclon: MedicationStatement.dosage[3].doseAndRate[0].dose.ofType(Quantity).code: Unknown Code '1' in the CodeSystem 'http://unitsofmeasure.org' version '' - note that the code system is labeled as a fragment, so the code may be valid in some other fragment
 == fsh-generated/resources/Patient-mii-exa-medikation-patient.json ==
 WARNING: Patient/mii-exa-medikation-patient: Patient.identifier[0].system: No definition could be found for URL value 'https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/sid/patient'
 == fsh-generated/resources/Procedure-mii-exa-medikation-procedure-thiotepa.json ==
@@ -2510,7 +2486,7 @@ INFORMATION: ValueSet/mii-vs-medikation-unii: ValueSet.extension[14]: This eleme
 INFORMATION: ValueSet/mii-vs-medikation-unii: ValueSet.extension[15]: This element does not match any known slice defined in the profile http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-computablevalueset|2.0.0 (this may not be a problem, but you should check that it's not intended to match a slice)
 WARNING: Resource: The resource ValueSet/mii-vs-medikation-unii should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/fhir-tools-ig/CodeSystem-ig-parameters.html#ig-parameters-auto-oid-root)
 WARNING: ValueSet.where(id = 'mii-vs-medikation-unii'): Error from http://127.0.0.1:8090/fhir: Error: A definition for CodeSystem 'http://fdasis.nlm.nih.gov' version '20250702' could not be found, so the value set cannot be expanded. Valid versions: 20260226
-Information: X-Request-Id: 0676d126-f886-4add-b67a-47b2041361e1
+Information: X-Request-Id: 872bed9e-80e0-4e27-afde-904ecf4043a2
 == fsh-generated/resources/ValueSet-mii-vs-medikation-wirkstofftyp.json ==
 INFORMATION: ValueSet.compose.include[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/wirkstofftyp to 2027.0.0-ballot
 INFORMATION: ValueSet.meta.profile[0]: Pinned the version of http://hl7.org/fhir/StructureDefinition/shareablevalueset to 4.0.2
