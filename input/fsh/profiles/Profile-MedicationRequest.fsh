@@ -89,6 +89,7 @@ Description: "Dieses Profil beschreibt die Verordnung einer Medikation."
 * medicationCodeableConcept.coding[atcClassDe] ^patternCoding.system = "http://fhir.de/CodeSystem/bfarm/atc"
 * medicationCodeableConcept.coding[atcClassDe] ^mustSupport = true
 * medicationCodeableConcept.coding[atcClassDe].system 1.. MS
+* medicationCodeableConcept.coding[atcClassDe].version 1.. MS
 * medicationCodeableConcept.coding[atcClassDe].code 1.. MS
 * insert AddAtcWhoCodingTranslation(medicationCodeableConcept.coding[atcClassEn])
 * medicationCodeableConcept.coding[atcClassEn] ^sliceName = "atcClassEn"
@@ -97,6 +98,7 @@ Description: "Dieses Profil beschreibt die Verordnung einer Medikation."
 * medicationCodeableConcept.coding[atcClassEn] ^patternCoding.system = "http://www.whocc.no/atc"
 * medicationCodeableConcept.coding[atcClassEn] ^mustSupport = true
 * medicationCodeableConcept.coding[atcClassEn].system 1.. MS
+* medicationCodeableConcept.coding[atcClassEn].version 1.. MS
 * medicationCodeableConcept.coding[atcClassEn].code 1.. MS
 * insert AddUniiCodingTranslation(medicationCodeableConcept.coding[UNII])
 * medicationCodeableConcept.coding[UNII] ^sliceName = "UNII"

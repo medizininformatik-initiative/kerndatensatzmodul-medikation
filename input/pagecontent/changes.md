@@ -50,6 +50,12 @@ Changes from the ballot reconciliation of 2027.0.0-ballot:
 
 Further changes:
 
+* `Changed`: [MII PR Medikation MedicationRequest](StructureDefinition-mii-pr-medikation-medication-request.html), [MII PR Medikation MedicationStatement](StructureDefinition-mii-pr-medikation-medication-statement.html), [MII PR Medikation MedicationAdministration](StructureDefinition-mii-pr-medikation-medication-administration.html) — **breaking:**
+  an ATC coding in `medicationCodeableConcept` (`atcClassDe`, `atcClassEn`) must carry
+  `version` (`0..1` → `1..1`, Must Support), as the Medication profile already requires for
+  `Medication.code`. ATC codes change between annual versions, so a code without its version
+  is ambiguous. ATC codings without `version` become invalid
+  ([#55](https://github.com/medizininformatik-initiative/kerndatensatzmodul-medikation/issues/55)).
 * `Added`: [Medication Process](medication-process.html) — a new guidance page that follows one
   hospital stay from admission to discharge and shows when to use List, MedicationStatement,
   MedicationRequest and MedicationAdministration and how they reference each other. Two
