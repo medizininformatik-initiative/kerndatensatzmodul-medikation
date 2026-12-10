@@ -46,26 +46,26 @@ Usage: #example
 * code.coding[+] = $cs-atc-who|2023#A12AA20 "calcium (different salts in combination)"
 * form = $standardterms#10222000 "Effervescent tablet"
 * ingredient[0].id = "ing_1"
-* ingredient[=].extension.url = "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/wirkstofftyp"
-* ingredient[=].extension.valueCoding = $cs-wirkstofftyp#PIN
+* ingredient[=].extension.url = "http://fhir.de/StructureDefinition/WirkstofftypEX"
+* ingredient[=].extension.valueCoding = $cs-wirkstofftyp-de#PIN
 * ingredient[=].itemCodeableConcept.coding[0] = $fdasis#472LWJ3Y9N "CALCIUM LACTATE GLUCONATE"
-* ingredient[=].itemCodeableConcept.coding[+] = $cas#11116-97-5 "Calcium lactate gluconate"
+* ingredient[=].itemCodeableConcept.coding[+] = $cas#11116-97-5
 * ingredient[=].itemCodeableConcept.coding[+] = $sct-no-ver#422232005 "Calcium lactate gluconate (substance)"
 * ingredient[=].strength.numerator = 2945.15 'mg' "milligram"
 * ingredient[=].strength.denominator = 1 '1' "Effervescent tablet"
 * insert PQTranslation(ingredient[=].strength.denominator, 1, Effervescent tablet, http://standardterms.edqm.eu, 10222000)
 * ingredient[+].id = "ing_2"
-* ingredient[=].extension.url = "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/wirkstofftyp"
-* ingredient[=].extension.valueCoding = $cs-wirkstofftyp#PIN
+* ingredient[=].extension.url = "http://fhir.de/StructureDefinition/WirkstofftypEX"
+* ingredient[=].extension.valueCoding = $cs-wirkstofftyp-de#PIN
 * ingredient[=].itemCodeableConcept.coding[0] = $fdasis#H0G9379FGK "CALCIUM CARBONATE"
-* ingredient[=].itemCodeableConcept.coding[+] = $cas#471-34-1 "Calcium carbonate"
+* ingredient[=].itemCodeableConcept.coding[+] = $cas#471-34-1
 * ingredient[=].itemCodeableConcept.coding[+] = $sct-no-ver#387307005 "Calcium carbonate (substance)"
 * ingredient[=].strength.numerator = 300 'mg' "milligram"
 * ingredient[=].strength.denominator = 1 '1' "Effervescent tablet"
 * insert PQTranslation(ingredient[=].strength.denominator, 1, Effervescent tablet, http://standardterms.edqm.eu, 10222000)
 * ingredient[+].id = "ing_3"
-* ingredient[=].extension[0].url = "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/wirkstofftyp"
-* ingredient[=].extension[=].valueCoding = $cs-wirkstofftyp#IN
+* ingredient[=].extension[0].url = "http://fhir.de/StructureDefinition/WirkstofftypEX"
+* ingredient[=].extension[=].valueCoding = $cs-wirkstofftyp-de#IN
 * ingredient[=].extension[+].extension.url = "ingredientUri"
 * ingredient[=].extension[=].extension.valueUri = "#ing_1"
 * ingredient[=].extension[=].url = "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/wirkstoffrelation"
@@ -73,7 +73,7 @@ Usage: #example
 * ingredient[=].extension[=].extension.valueUri = "#ing_2"
 * ingredient[=].extension[=].url = "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/wirkstoffrelation"
 * ingredient[=].itemCodeableConcept.coding[0] = $fdasis#2M83C4R6ZB "CALCIUM CATION"
-* ingredient[=].itemCodeableConcept.coding[+] = $cas#14127-61-8 "Calcium cation"
+* ingredient[=].itemCodeableConcept.coding[+] = $cas#14127-61-8
 * ingredient[=].itemCodeableConcept.coding[+] = $sct-no-ver#5540006 "Calcium (substance)"
 * ingredient[=].strength.numerator = 500.54 'mg' "milligram"
 * ingredient[=].strength.denominator = 1 '1' "Effervescent tablet"
@@ -126,8 +126,8 @@ InstanceOf: mii-pr-medikation-medication
 Usage: #example
 * insert TestDataLabel
 * insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/Medication)
-* ingredient.extension.url = "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/wirkstofftyp"
-* ingredient.extension.valueCoding = $cs-wirkstofftyp#IN "ingredient"
+* ingredient.extension.url = "http://fhir.de/StructureDefinition/WirkstofftypEX"
+* ingredient.extension.valueCoding = $cs-wirkstofftyp-de#IN "ingredient"
 * ingredient.itemCodeableConcept.coding[0] = $fdasis#905Z5W3GKH "THIOTEPA"
 * ingredient.itemCodeableConcept.coding[+] = $cs-ask#07962 "Thiotepa"
 * ingredient.itemCodeableConcept.coding[+] = $cas#52-24-4
@@ -260,13 +260,14 @@ Usage: #example
 // Dosis aus dem in DIESER Instanz referenzierten Produkt: Marcumar 3 mg Tabletten,
 // eine Tablette je Einnahme. DosageDE#DosageStructuredRequiresBoth verlangt beides.
 * dosage.doseAndRate.doseQuantity = 3 'mg' "Milligramm"
+// Wochentagsschema nach Medication IG DE: period 1 wk, frequency = Anzahl Tage x Tageszeiten.
 * dosage.timing.repeat.dayOfWeek[0] = #mon
 * dosage.timing.repeat.dayOfWeek[+] = #wed
 * dosage.timing.repeat.dayOfWeek[+] = #fri
-* dosage.timing.repeat.frequency = 1
+* dosage.timing.repeat.frequency = 3
 * dosage.timing.repeat.period = 1
-* dosage.timing.repeat.periodUnit = #d
-* dosage.timing.repeat.when = #CV
+* dosage.timing.repeat.periodUnit = #wk
+* dosage.timing.repeat.when = #EVE
 * effectiveDateTime = "2020-05-27T17:57:00+01:00"
 * medicationCodeableConcept = $cs-pzn#05541338 "Marcumar 3mg 98 Tbl. N3"
 * status = #active
@@ -394,26 +395,12 @@ Usage: #example
 * medicationCodeableConcept.text = "Concor 2,5mg"
 * subject = Reference(Patient/mii-exa-medikation-patient)
 * effectivePeriod.start = "2022-02-02T12:22:00+00:00"
-* dosage[0].timing.repeat.frequency = 1
-* dosage[=].timing.repeat.period = 1
-* dosage[=].timing.repeat.periodUnit = #d
-* dosage[=].timing.repeat.when = #MORN
-* dosage[=].doseAndRate.doseQuantity = 1 '1' "Tablette"
-* dosage[+].timing.repeat.frequency = 1
-* dosage[=].timing.repeat.period = 1
-* dosage[=].timing.repeat.periodUnit = #d
-* dosage[=].timing.repeat.when = #NOON
-* dosage[=].doseAndRate.doseQuantity = 0 '1' "Tablette"
-* dosage[+].timing.repeat.frequency = 1
-* dosage[=].timing.repeat.period = 1
-* dosage[=].timing.repeat.periodUnit = #d
-* dosage[=].timing.repeat.when = #EVE
-* dosage[=].doseAndRate.doseQuantity = 0 '1' "Tablette"
-* dosage[+].timing.repeat.frequency = 1
-* dosage[=].timing.repeat.period = 1
-* dosage[=].timing.repeat.periodUnit = #d
-* dosage[=].timing.repeat.when = #NIGHT
-* dosage[=].doseAndRate.doseQuantity = 0 '1' "Tablette"
+// 4-Schema nach Medication IG DE: nur Tageszeiten mit Dosis > 0 werden angegeben.
+* dosage.timing.repeat.frequency = 1
+* dosage.timing.repeat.period = 1
+* dosage.timing.repeat.periodUnit = #d
+* dosage.timing.repeat.when = #MORN
+* dosage.doseAndRate.doseQuantity = 1 '1' "Tablette"
 
 Instance: mii-exa-medikation-medication-statement-hct
 InstanceOf: mii-pr-medikation-medication-statement
@@ -460,26 +447,12 @@ Usage: #example
 * medicationCodeableConcept.text = "Zopiclon 3,75mg"
 * subject = Reference(Patient/mii-exa-medikation-patient)
 * effectivePeriod.start = "2022-02-02T12:22:00+00:00"
-* dosage[0].timing.repeat.frequency = 1
-* dosage[=].timing.repeat.period = 1
-* dosage[=].timing.repeat.periodUnit = #d
-* dosage[=].timing.repeat.when = #MORN
-* dosage[=].doseAndRate.doseQuantity = 0 '1' "Tablette"
-* dosage[+].timing.repeat.frequency = 1
-* dosage[=].timing.repeat.period = 1
-* dosage[=].timing.repeat.periodUnit = #d
-* dosage[=].timing.repeat.when = #NOON
-* dosage[=].doseAndRate.doseQuantity = 0 '1' "Tablette"
-* dosage[+].timing.repeat.frequency = 1
-* dosage[=].timing.repeat.period = 1
-* dosage[=].timing.repeat.periodUnit = #d
-* dosage[=].timing.repeat.when = #EVE
-* dosage[=].doseAndRate.doseQuantity = 0 '1' "Tablette"
-* dosage[+].timing.repeat.frequency = 1
-* dosage[=].timing.repeat.period = 1
-* dosage[=].timing.repeat.periodUnit = #d
-* dosage[=].timing.repeat.when = #NIGHT
-* dosage[=].doseAndRate.doseQuantity = 1 '1' "Tablette"
+// 4-Schema nach Medication IG DE: nur Tageszeiten mit Dosis > 0 werden angegeben.
+* dosage.timing.repeat.frequency = 1
+* dosage.timing.repeat.period = 1
+* dosage.timing.repeat.periodUnit = #d
+* dosage.timing.repeat.when = #NIGHT
+* dosage.doseAndRate.doseQuantity = 1 '1' "Tablette"
 
 Instance: mii-exa-medikation-list-admission
 InstanceOf: mii-pr-medikation-medikationsliste

@@ -9,6 +9,7 @@ Dieser Abschnitt bündelt die fachlichen Hinweise zur Umsetzung und Nutzung des 
 * **[Anleitung für Implementierende](implementer-guidance.html)** — Kontext im Gesamtprojekt, Bezüge zu den Modulen Person, Fall, Prozedur und Diagnose sowie die berücksichtigten Referenzspezifikationen.
 * **[Datensätze und Beschreibungen](logical-models.html)** — die Datenelemente des Moduls als logisches Modell, mit Erklärung je Element.
 * **[UML-Diagramme](uml-diagrams.html)** — das Informationsmodell als UML-Klassendiagramm.
+* **[Medikationsprozess](medication-process.html)** — welche Medikationsressource wann zum Einsatz kommt, von der Aufnahme bis zur Entlassung.
 * **[Terminologien](code-systems.html)** — Wirkstoffe, Arzneimittelprodukte, Darreichungsformen und die Liste der externen Code-Systeme.
 * **[Anleitung für Forschende](researcher-guidance.html)** — für Forschende, die Moduldaten nutzen.
 
