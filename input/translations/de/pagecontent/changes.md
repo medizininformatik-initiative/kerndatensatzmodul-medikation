@@ -49,6 +49,12 @@
 
 Weitere Änderungen:
 
+* `Changed`: [MII PR Medikation MedicationRequest](StructureDefinition-mii-pr-medikation-medication-request.html), [MII PR Medikation MedicationStatement](StructureDefinition-mii-pr-medikation-medication-statement.html), [MII PR Medikation MedicationAdministration](StructureDefinition-mii-pr-medikation-medication-administration.html) — **breaking:**
+  eine ATC-Kodierung in `medicationCodeableConcept` (`atcClassDe`, `atcClassEn`) muss
+  `version` tragen (`0..1` → `1..1`, Must Support), wie es das Medication-Profil für
+  `Medication.code` bereits verlangt. ATC-Codes ändern sich zwischen den Jahresversionen, ein
+  Code ohne Version ist daher mehrdeutig. ATC-Kodierungen ohne `version` werden ungültig
+  ([#55](https://github.com/medizininformatik-initiative/kerndatensatzmodul-medikation/issues/55)).
 * `Added`: [Medikationsprozess](medication-process.html) — eine neue Anleitungsseite, die einen
   Krankenhausaufenthalt von der Aufnahme bis zur Entlassung verfolgt und zeigt, wann List,
   MedicationStatement, MedicationRequest und MedicationAdministration verwendet werden und wie
