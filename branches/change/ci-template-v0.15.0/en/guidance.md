@@ -12,6 +12,7 @@ This section collects the domain guidance on implementing and using the **Medika
 * **[Guidance for Implementers](implementer-guidance.md)** — context within the overall project, relations to the Person, Encounter, Procedure and Condition modules, and the reference specifications taken into account.
 * **[Datasets and descriptions](logical-models.md)** — the module's data elements as a logical model, with a description per element.
 * **[UML diagrams](uml-diagrams.md)** — the information model as a UML class diagram.
+* **[Medication process](medication-process.md)** — which medication resource to use when, from admission to discharge.
 * **[Terminologies](code-systems.md)** — active ingredients, medicinal products, dose forms and the list of external code systems.
 * **[Guidance for Researchers](researcher-guidance.md)** — for scientists using module data.
 

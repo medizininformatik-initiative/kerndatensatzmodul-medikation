@@ -14,7 +14,7 @@
 
 Profile: [MII PR Medikation Medication](StructureDefinition-mii-pr-medikation-medication.md) version: 2027.0.0-ballot
 
-Security Label: [test health data (Details: ActReason code HTEST = 'test health data')](http://terminology.hl7.org/7.3.0/CodeSystem-v3-ActReason.html)
+Security Label: [test health data (Details: ActReason code HTEST = 'test health data')](http://terminology.hl7.org/7.5.0/CodeSystem-v3-ActReason.html)
 
 **code**: Calcium-Sandoz® Forte 500mg, 20 Brausetbl. N1
 
@@ -22,15 +22,15 @@ Security Label: [test health data (Details: ActReason code HTEST = 'test health 
 
 > **ingredient**
 > **id**ing_1
-**MII EX Medikation Wirkstofftyp**: [MII CS Medikation Wirkstofftyp: PIN](CodeSystem-mii-cs-medikation-wirkstofftyp.md#mii-cs-medikation-wirkstofftyp-PIN) (precise ingredient)**item**: CALCIUM LACTATE GLUCONATE**strength**: 2945.15 milligram (Details: UCUM codemg = 'mg')/1 Effervescent tablet (Details: UCUM code1 = '1')
+**ExtensionWirkstofftyp**: [CodeSystem - Wirkstofftypen: PIN](https://simplifier.net/resolve?scope=de.basisprofil.r4@1.6.0&canonical=http://fhir.de/CodeSystem/WirkstofftypCS#WirkstofftypCS-PIN) (precise ingredient)**item**: CALCIUM LACTATE GLUCONATE**strength**: 2945.15 milligram (Details: UCUM codemg = 'mg')/1 Effervescent tablet (Details: UCUM code1 = '1')
 
 > **ingredient**
 > **id**ing_2
-**MII EX Medikation Wirkstofftyp**: [MII CS Medikation Wirkstofftyp: PIN](CodeSystem-mii-cs-medikation-wirkstofftyp.md#mii-cs-medikation-wirkstofftyp-PIN) (precise ingredient)**item**: CALCIUM CARBONATE**strength**: 300 milligram (Details: UCUM codemg = 'mg')/1 Effervescent tablet (Details: UCUM code1 = '1')
+**ExtensionWirkstofftyp**: [CodeSystem - Wirkstofftypen: PIN](https://simplifier.net/resolve?scope=de.basisprofil.r4@1.6.0&canonical=http://fhir.de/CodeSystem/WirkstofftypCS#WirkstofftypCS-PIN) (precise ingredient)**item**: CALCIUM CARBONATE**strength**: 300 milligram (Details: UCUM codemg = 'mg')/1 Effervescent tablet (Details: UCUM code1 = '1')
 
 > **ingredient**
 > **id**ing_3
-**MII EX Medikation Wirkstofftyp**: [MII CS Medikation Wirkstofftyp: IN](CodeSystem-mii-cs-medikation-wirkstofftyp.md#mii-cs-medikation-wirkstofftyp-IN) (ingredient)
+**ExtensionWirkstofftyp**: [CodeSystem - Wirkstofftypen: IN](https://simplifier.net/resolve?scope=de.basisprofil.r4@1.6.0&canonical=http://fhir.de/CodeSystem/WirkstofftypCS#WirkstofftypCS-IN) (ingredient)
 > **MII EX Medikation Wirkstoffrelation**
 * ingredientUri: #ing_1
 
@@ -84,9 +84,9 @@ Security Label: [test health data (Details: ActReason code HTEST = 'test health 
   "ingredient" : [{
     "id" : "ing_1",
     "extension" : [{
-      "url" : "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/wirkstofftyp",
+      "url" : "http://fhir.de/StructureDefinition/WirkstofftypEX",
       "valueCoding" : {
-        "system" : "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/wirkstofftyp",
+        "system" : "http://fhir.de/CodeSystem/WirkstofftypCS",
         "code" : "PIN"
       }
     }],
@@ -98,8 +98,7 @@ Security Label: [test health data (Details: ActReason code HTEST = 'test health 
       },
       {
         "system" : "http://terminology.hl7.org/CodeSystem/CAS",
-        "code" : "11116-97-5",
-        "display" : "Calcium lactate gluconate"
+        "code" : "11116-97-5"
       },
       {
         "system" : "http://snomed.info/sct",
@@ -134,9 +133,9 @@ Security Label: [test health data (Details: ActReason code HTEST = 'test health 
   {
     "id" : "ing_2",
     "extension" : [{
-      "url" : "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/wirkstofftyp",
+      "url" : "http://fhir.de/StructureDefinition/WirkstofftypEX",
       "valueCoding" : {
-        "system" : "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/wirkstofftyp",
+        "system" : "http://fhir.de/CodeSystem/WirkstofftypCS",
         "code" : "PIN"
       }
     }],
@@ -148,8 +147,7 @@ Security Label: [test health data (Details: ActReason code HTEST = 'test health 
       },
       {
         "system" : "http://terminology.hl7.org/CodeSystem/CAS",
-        "code" : "471-34-1",
-        "display" : "Calcium carbonate"
+        "code" : "471-34-1"
       },
       {
         "system" : "http://snomed.info/sct",
@@ -184,9 +182,9 @@ Security Label: [test health data (Details: ActReason code HTEST = 'test health 
   {
     "id" : "ing_3",
     "extension" : [{
-      "url" : "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/wirkstofftyp",
+      "url" : "http://fhir.de/StructureDefinition/WirkstofftypEX",
       "valueCoding" : {
-        "system" : "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/wirkstofftyp",
+        "system" : "http://fhir.de/CodeSystem/WirkstofftypCS",
         "code" : "IN"
       }
     },
@@ -212,8 +210,7 @@ Security Label: [test health data (Details: ActReason code HTEST = 'test health 
       },
       {
         "system" : "http://terminology.hl7.org/CodeSystem/CAS",
-        "code" : "14127-61-8",
-        "display" : "Calcium cation"
+        "code" : "14127-61-8"
       },
       {
         "system" : "http://snomed.info/sct",

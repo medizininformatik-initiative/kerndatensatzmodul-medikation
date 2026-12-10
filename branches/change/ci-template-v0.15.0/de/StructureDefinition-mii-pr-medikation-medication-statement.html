@@ -187,6 +187,7 @@
       <!-- Nur-Link-Eintrag: die Seite "Logische Modelle" (Begründung im Quell-Menü) -->
       <li><a href="logical-models.html">Datensätze und Beschreibungen</a></li>
       <li><a href="uml-diagrams.html">UML-Diagramme</a></li>
+      <li><a href="medication-process.html">Medikationsprozess</a></li>
     </ul>
   </li>
   <li class="dropdown">
@@ -418,6 +419,20 @@ MII PR Medikation MedicationStatement
 <p>Das verabreichte Medikament soll entweder über eine Referenz auf ein <em>Medication</em>-Objekt, über eine Pharmazentralnummer oder über einen ATC-Code erfolgen. Eine Kodierung des Medikaments über den Unique Ingredient Identifier (UNII) ist nur für Medikamente zu erwägen, bei denen weder PZN noch ATC-Code verfügbar ist, beispielsweise bei Studienmedikamenten oder bestimmten Präparate für den Einsatz in der Onkologie oder bei seltenen Erkrankungen. Hierbei ist zu beachten, dass der UNII nur einen Wirkstoff - kein Medikament - kodiert. Bei Kombipräparaten ist daher nur eine Modellierung über eine <em>Medication</em> möglich.</p>
 
 <p>Dosierungsangaben sollen gemäß dem <a href="https://ig.fhir.de/igs/medication/StructureDefinition-DosageDE.html">Dosage-Profil aus dem Medication IG DE</a> erfolgen. Weitere Informationen zur Dokumentation von Dosierungen finden sich im <a href="https://ig.fhir.de/igs/medication/index.html">Medication IG DE (STU1)</a>.</p>
+
+<h3 id="pausierung-einer-medikation">Pausierung einer Medikation</h3>
+
+<p>Als Best Practice SOLL die Pausierung einer Medikation mit mehreren MedicationStatement-Ressourcen abgebildet werden, anstatt eine bestehende zu überschreiben. Damit wird der Hinweis aus dem <a href="https://gematik.github.io/spec-ISiK-Basismodul/main-stufe-6/ISiK-Medikation/en/StructureDefinition-ISiKMedikationsInformation.html">ISiK-Profil ISiKMedikationsInformation der ISiK-Stufe 6 (6.0.0)</a> übernommen:</p>
+
+<ul>
+  <li><strong>Aktueller Status:</strong> <code class="language-plaintext highlighter-rouge">status</code> bildet stets den momentanen Zustand der Medikation ab und ist systemweit durchsuchbar.</li>
+  <li><strong>Effiziente REST-Abfragen:</strong> In Kombination mit dem Zeitraum lässt sich die zu einem Zeitpunkt aktive Medikation über eine Suche nach <code class="language-plaintext highlighter-rouge">status</code> finden. Würde nur die Dosierung einer bestehenden Ressource geändert, müssten alle Ressourcen abgerufen und ausgewertet werden.</li>
+  <li><strong>Erhalt der Verlaufsinformation:</strong> Ein <code class="language-plaintext highlighter-rouge">statusReason</code> (z. B. „pausiert wegen Nebenwirkungen") ginge bei einer Aktualisierung der bestehenden Ressource zur Fortsetzung verloren; getrennte Ressourcen erhalten ihn.</li>
+</ul>
+
+<div class="ig-highlight ig-highlight-blue">
+  <p><strong>Offene Frage — Rückmeldungen erwünscht.</strong> ISiK legt nicht fest, welchen <code class="language-plaintext highlighter-rouge">status</code> die erste MedicationStatement trägt. Während der Pause ist sie <code class="language-plaintext highlighter-rouge">on-hold</code> oder <code class="language-plaintext highlighter-rouge">stopped</code>. Eine aktuelle Implementierung setzt die erste Ressource wieder auf <code class="language-plaintext highlighter-rouge">active</code>, sobald die Fortsetzung in einer neuen MedicationStatement mit Status <code class="language-plaintext highlighter-rouge">active</code> dokumentiert ist: <code class="language-plaintext highlighter-rouge">effectivePeriod.start</code> und <code class="language-plaintext highlighter-rouge">effectivePeriod.end</code> zeigen, dass dieser Abschnitt abgeschlossen ist, während der Status zeigt, dass die Medikation selbst fortgesetzt wird. Rückmeldungen zu diesem Vorgehen sind willkommen.</p>
+</div>
 
 
 </div>
@@ -1427,7 +1442,7 @@ Modifier extensions SHALL NOT change the meaning of any elements on Resource or 
 <td style="" class="hierarchy xhtCellBorder0">1..1</td>
 <td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/datatypes.html#code">code</a></td>
 <td style="" class="hierarchy xhtCellBorder0">Coded form of the unit</td></tr>
-<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // e4600d3f-21f7-4a6c-9227-3d510871983f
+<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // eb550c5f-dea5-40be-ba0c-9c0b48d89644
 document.getElementById('cbmii-pr-medikation-medication-statementK-binding').checked = 'false' != localStorage.getItem('ht-table-states-binding');
 filterDesc(document.getElementById('mii-pr-medikation-medication-statementK'), 'binding', document.getElementById('cbmii-pr-medikation-medication-statementK-binding').checked, document.getElementById('ppmii-pr-medikation-medication-statementK'));
 document.getElementById('cbmii-pr-medikation-medication-statementK-constraint').checked = 'false' != localStorage.getItem('ht-table-states-constraint');
@@ -3154,7 +3169,7 @@ implies
 <td style="" class="hierarchy xhtCellBorder0">1..<span class="xhtPieceDeEmphasized">1</span></td>
 <td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/datatypes.html#code" class="xhtPieceDeEmphasized">code</a></td>
 <td style="" class="hierarchy xhtCellBorder0"><span class="xhtPieceDeEmphasized">Coded form of the unit</span></td></tr>
-<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // e4600d3f-21f7-4a6c-9227-3d510871983f
+<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // eb550c5f-dea5-40be-ba0c-9c0b48d89644
 document.getElementById('cbmii-pr-medikation-medication-statementD-binding').checked = 'false' != localStorage.getItem('ht-table-states-binding');
 filterDesc(document.getElementById('mii-pr-medikation-medication-statementD'), 'binding', document.getElementById('cbmii-pr-medikation-medication-statementD-binding').checked, document.getElementById('ppmii-pr-medikation-medication-statementD'));
 document.getElementById('cbmii-pr-medikation-medication-statementD-constraint').checked = 'false' != localStorage.getItem('ht-table-states-constraint');
@@ -4835,7 +4850,7 @@ Modifier extensions SHALL NOT change the meaning of any elements on Resource or 
 <td style="" class="hierarchy xhtCellBorder0">0..1</td>
 <td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/datatypes.html#SimpleQuantity" title="Quantity">SimpleQuantity(4.0.1)</a></td>
 <td style="" class="hierarchy xhtCellBorder0">Upper limit on medication per lifetime of the patient<br class="constraint"/><span class="constraint">Constraints: </span><span title="The comparator is not used on a SimpleQuantity" class="xhtPieceBold constraint">sqty-1</span></td></tr>
-<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // e4600d3f-21f7-4a6c-9227-3d510871983f
+<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // eb550c5f-dea5-40be-ba0c-9c0b48d89644
 document.getElementById('cbmii-pr-medikation-medication-statementS-binding').checked = 'false' != localStorage.getItem('ht-table-states-binding');
 filterDesc(document.getElementById('mii-pr-medikation-medication-statementS'), 'binding', document.getElementById('cbmii-pr-medikation-medication-statementS-binding').checked, document.getElementById('ppmii-pr-medikation-medication-statementS'));
 document.getElementById('cbmii-pr-medikation-medication-statementS-constraint').checked = 'false' != localStorage.getItem('ht-table-states-constraint');
@@ -7323,7 +7338,7 @@ Modifier extensions SHALL NOT change the meaning of any elements on Resource or 
 <td style="" class="hierarchy xhtCellBorder0">1..1</td>
 <td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/datatypes.html#code">code</a></td>
 <td style="" class="hierarchy xhtCellBorder0">Coded form of the unit</td></tr>
-<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // e4600d3f-21f7-4a6c-9227-3d510871983f
+<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // eb550c5f-dea5-40be-ba0c-9c0b48d89644
 document.getElementById('cbmii-pr-medikation-medication-statementKA-binding').checked = 'false' != localStorage.getItem('ht-table-states-binding');
 filterDesc(document.getElementById('mii-pr-medikation-medication-statementKA'), 'binding', document.getElementById('cbmii-pr-medikation-medication-statementKA-binding').checked, document.getElementById('ppmii-pr-medikation-medication-statementKA'));
 document.getElementById('cbmii-pr-medikation-medication-statementKA-constraint').checked = 'false' != localStorage.getItem('ht-table-states-constraint');
@@ -9049,7 +9064,7 @@ implies
 <td style="" class="hierarchy xhtCellBorder0">1..<span class="xhtPieceDeEmphasized">1</span></td>
 <td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/datatypes.html#code" class="xhtPieceDeEmphasized">code</a></td>
 <td style="" class="hierarchy xhtCellBorder0"><span class="xhtPieceDeEmphasized">Coded form of the unit</span></td></tr>
-<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // e4600d3f-21f7-4a6c-9227-3d510871983f
+<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // eb550c5f-dea5-40be-ba0c-9c0b48d89644
 document.getElementById('cbmii-pr-medikation-medication-statementDA-binding').checked = 'false' != localStorage.getItem('ht-table-states-binding');
 filterDesc(document.getElementById('mii-pr-medikation-medication-statementDA'), 'binding', document.getElementById('cbmii-pr-medikation-medication-statementDA-binding').checked, document.getElementById('ppmii-pr-medikation-medication-statementDA'));
 document.getElementById('cbmii-pr-medikation-medication-statementDA-constraint').checked = 'false' != localStorage.getItem('ht-table-states-constraint');
@@ -10727,7 +10742,7 @@ Modifier extensions SHALL NOT change the meaning of any elements on Resource or 
 <td style="" class="hierarchy xhtCellBorder0">0..1</td>
 <td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/datatypes.html#SimpleQuantity" title="Quantity">SimpleQuantity(4.0.1)</a></td>
 <td style="" class="hierarchy xhtCellBorder0">Upper limit on medication per lifetime of the patient<br class="constraint"/><span class="constraint">Constraints: </span><span title="The comparator is not used on a SimpleQuantity" class="xhtPieceBold constraint">sqty-1</span></td></tr>
-<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // e4600d3f-21f7-4a6c-9227-3d510871983f
+<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // eb550c5f-dea5-40be-ba0c-9c0b48d89644
 document.getElementById('cbmii-pr-medikation-medication-statementSA-binding').checked = 'false' != localStorage.getItem('ht-table-states-binding');
 filterDesc(document.getElementById('mii-pr-medikation-medication-statementSA'), 'binding', document.getElementById('cbmii-pr-medikation-medication-statementSA-binding').checked, document.getElementById('ppmii-pr-medikation-medication-statementSA'));
 document.getElementById('cbmii-pr-medikation-medication-statementSA-constraint').checked = 'false' != localStorage.getItem('ht-table-states-constraint');
@@ -12290,7 +12305,7 @@ Summary
 
           IG © 2019+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.netzwerk-universitaetsmedizin.de">NUM-DIZ</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.medikation#2027.0.0-ballot basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
-          Erstellt <span title="Mon, Nov 30, 2026 08:54+0000">2026-11-30</span>
+          Erstellt <span title="Thu, Dec 10, 2026 10:50+0000">2026-12-10</span>
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
             <!-- Branding override for the fhir2.base.template footer fragment.

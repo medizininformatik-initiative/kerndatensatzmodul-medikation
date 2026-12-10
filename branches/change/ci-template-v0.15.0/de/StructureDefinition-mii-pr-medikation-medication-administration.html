@@ -187,6 +187,7 @@
       <!-- Nur-Link-Eintrag: die Seite "Logische Modelle" (Begründung im Quell-Menü) -->
       <li><a href="logical-models.html">Datensätze und Beschreibungen</a></li>
       <li><a href="uml-diagrams.html">UML-Diagramme</a></li>
+      <li><a href="medication-process.html">Medikationsprozess</a></li>
     </ul>
   </li>
   <li class="dropdown">
@@ -414,6 +415,28 @@ MII PR Medikation MedicationAdministration
 <p>Diese MedicationAdministration-Ressource wird verwendet, um Medikamentenverabreichungen, einschließlich der Selbstverabreichung von oralen Medikamenten, Injektionen, intravenösen Gaben usw. zu erfassen.</p>
 
 <p>Das verabreichte Medikament soll entweder über eine Referenz auf ein <em>Medication</em>-Objekt, über eine Pharmazentralnummer oder über einen ATC-Code erfolgen. Eine Kodierung des Medikaments über den Unique Ingredient Identifier (UNII) ist nur für Medikamente zu erwägen, bei denen weder PZN noch ATC-Code verfügbar ist, beispielsweise bei Studienmedikamenten oder bestimmten Präparate für den Einsatz in der Onkologie oder bei seltenen Erkrankungen. Hierbei ist zu beachten, dass der UNII nur einen Wirkstoff - kein Medikament - kodiert. Bei Kombipräparaten ist daher nur eine Modellierung über eine <em>Medication</em> möglich.</p>
+
+<h3 id="dosiseinheit">Dosiseinheit</h3>
+
+<p>Seit Version 2027.0.0 ist <code class="language-plaintext highlighter-rouge">MedicationAdministration.dosage.dose</code> (<em>required</em>) an das ValueSet <a href="https://ig.fhir.de/igs/medication/ValueSet-DosageDoseQuantityDE.html">DosageDoseQuantityDE</a> aus dem Medication IG DE gebunden: UCUM-Einheiten, die Dosiereinheiten des BMP (KBV) und EDQM Units of Presentation. MedicationRequest und MedicationStatement verwenden diese Bindung bereits über das <a href="https://ig.fhir.de/igs/medication/StructureDefinition-DosageDE.html">DosageDE-Profil</a>; eine Verabreichung wird damit in denselben Einheiten kodiert wie die zugehörige Verordnung oder Medikationsinformation. <code class="language-plaintext highlighter-rouge">DosageDE</code> selbst kann hier nicht verwendet werden, weil <code class="language-plaintext highlighter-rouge">MedicationAdministration.dosage</code> in FHIR R4 ein eigenes Backbone-Element und kein <code class="language-plaintext highlighter-rouge">Dosage</code> ist. Dosisangaben in Einheiten außerhalb dieses ValueSets sind nicht mehr gültig.</p>
+
+<h3 id="zeitpunkt-der-verabreichung">Zeitpunkt der Verabreichung</h3>
+
+<p>Als Best Practice SOLL <code class="language-plaintext highlighter-rouge">MedicationAdministration.effective[x]</code> (<code class="language-plaintext highlighter-rouge">effectiveDateTime</code> oder <code class="language-plaintext highlighter-rouge">effectivePeriod</code>) sekundengenau angegeben werden. Damit folgt das Profil dem <a href="https://gematik.github.io/spec-ISiK-Basismodul/main-stufe-6/ISiK-Medikation/en/StructureDefinition-ISiKMedikationsVerabreichung.html">ISiK-Profil MedikationsVerabreichung der ISiK-Stufe 6 (6.0.0)</a>, das eine Verabreichung mit sekundengenauem Zeitpunkt abbildet und gröbere Angaben (nur Jahr, Monat oder Tag) an MedicationStatement verweist. Anders als ISiK erzwingt dieses Profil die Genauigkeit nicht: Daten aus retrospektiven Quellen, in denen nur das Datum einer Verabreichung bekannt ist, bleiben gültig. Das MedicationStatement-Profil bleibt unverändert und erlaubt weiterhin gröbere Angaben, etwa einen Zeitraum über mehrere Tage.</p>
+
+<h3 id="pausierung-einer-medikation">Pausierung einer Medikation</h3>
+
+<p>Als Best Practice SOLL die Pausierung einer Medikation mit mehreren MedicationAdministration-Ressourcen abgebildet werden, anstatt eine bestehende zu überschreiben. Damit wird der Hinweis aus dem <a href="https://gematik.github.io/spec-ISiK-Basismodul/main-stufe-6/ISiK-Medikation/en/StructureDefinition-ISiKMedikationsVerabreichung.html">ISiK-Profil ISiKMedikationsVerabreichung der ISiK-Stufe 6 (6.0.0)</a> übernommen:</p>
+
+<ul>
+  <li><strong>Aktueller Status:</strong> <code class="language-plaintext highlighter-rouge">status</code> bildet stets den momentanen Zustand der Medikation ab und ist systemweit durchsuchbar.</li>
+  <li><strong>Effiziente REST-Abfragen:</strong> In Kombination mit dem Zeitraum lässt sich die zu einem Zeitpunkt aktive Medikation über eine Suche nach <code class="language-plaintext highlighter-rouge">status</code> finden. Würde nur die Dosierung einer bestehenden Ressource geändert, müssten alle Ressourcen abgerufen und ausgewertet werden.</li>
+  <li><strong>Erhalt der Verlaufsinformation:</strong> Ein <code class="language-plaintext highlighter-rouge">statusReason</code> (z. B. „pausiert wegen Nebenwirkungen") ginge bei einer Aktualisierung der bestehenden Ressource zur Fortsetzung verloren; getrennte Ressourcen erhalten ihn.</li>
+</ul>
+
+<div class="ig-highlight ig-highlight-blue">
+  <p><strong>Offene Frage — Rückmeldungen erwünscht.</strong> ISiK legt nicht fest, welchen <code class="language-plaintext highlighter-rouge">status</code> die erste MedicationAdministration trägt. Während der Pause ist sie <code class="language-plaintext highlighter-rouge">on-hold</code> oder <code class="language-plaintext highlighter-rouge">stopped</code>. Eine aktuelle Implementierung setzt die erste Ressource wieder auf <code class="language-plaintext highlighter-rouge">in-progress</code> (<code class="language-plaintext highlighter-rouge">in-progress</code> entspricht bei MedicationAdministration dem Status <code class="language-plaintext highlighter-rouge">active</code>), sobald die Fortsetzung in einer neuen MedicationAdministration mit Status <code class="language-plaintext highlighter-rouge">in-progress</code> dokumentiert ist: <code class="language-plaintext highlighter-rouge">effectivePeriod.start</code> und <code class="language-plaintext highlighter-rouge">effectivePeriod.end</code> zeigen, dass dieser Abschnitt abgeschlossen ist, während der Status zeigt, dass die Medikation selbst fortgesetzt wird. Rückmeldungen zu diesem Vorgehen sind willkommen.</p>
+</div>
 
 
 </div>
@@ -813,7 +836,7 @@ Modifier extensions SHALL NOT change the meaning of any elements on Resource or 
 <td style="" class="hierarchy xhtCellBorder0"><span aria-hidden="true" style="padding-left: 3px; padding-right: 3px; color: white; background-color: #B60000" title="This element must be supported">S</span><span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only"> This element must be supported. </span><a href="http://hl7.org/fhir/R4/conformance-rules.html#constraints" title="This element has or is affected by constraints ( sqty-1 )" class="xhtConstraintStyle">C</a></td>
 <td style="" class="hierarchy xhtCellBorder0">0..1</td>
 <td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/datatypes.html#SimpleQuantity" title="Quantity">SimpleQuantity(4.0.1)</a></td>
-<td style="" class="hierarchy xhtCellBorder0">Dosis<br class="constraint"/><span class="constraint">Constraints: </span><span title="The comparator is not used on a SimpleQuantity" class="xhtPieceBold constraint">sqty-1</span></td></tr>
+<td style="" class="hierarchy xhtCellBorder0">Dosis<br class="binding"/><span class="xhtPieceBold binding">Binding: </span><a href="http://ig.fhir.de/igs/medication/1.0.7/ValueSet-DosageDoseQuantityDE.html" title="http://ig.fhir.de/igs/medication/ValueSet/DosageDoseQuantityDE" class="binding">Dosage DoseQuantity ValueSet</a><span class="binding"> (</span><a href="http://hl7.org/fhir/R4/terminologies.html#required" title="To be conformant, the concept in this element SHALL be from the specified value set." class="binding">required</a><span class="binding">)</span><br class="constraint"/><span class="constraint">Constraints: </span><span title="The comparator is not used on a SimpleQuantity" class="xhtPieceBold constraint">sqty-1</span></td></tr>
 <tr fhir="generated-heirarchy" id="k-asea" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck0110.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_primitive.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Primitive Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">MedicationAdministration.dosage.dose.</span><a no-external="true" href="StructureDefinition-mii-pr-medikation-medication-administration-definitions.html#MedicationAdministration.dosage.dose.value" title="The value of the measured amount. The value includes an implicit precision in the presentation of the value." data-no-external="true">value</a><a name="k-MedicationAdministration.dosage.dose.value"> </a></td>
 <td style="" class="hierarchy xhtCellBorder0"><span aria-hidden="true" style="padding-left: 3px; padding-right: 3px; color: white; background-color: #B60000" title="This element must be supported">S</span><span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only"> This element must be supported. </span><span aria-hidden="true" style="padding-left: 3px; padding-right: 3px; color: black; background-color: white" title="This element is included in summaries">Σ</span><span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only"> This element is included in summaries. </span></td>
 <td style="" class="hierarchy xhtCellBorder0">1..1</td>
@@ -939,7 +962,7 @@ Modifier extensions SHALL NOT change the meaning of any elements on Resource or 
 <td style="" class="hierarchy xhtCellBorder0">1..1</td>
 <td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/datatypes.html#code">code</a></td>
 <td style="" class="hierarchy xhtCellBorder0">Coded form of the unit</td></tr>
-<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // e4600d3f-21f7-4a6c-9227-3d510871983f
+<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // eb550c5f-dea5-40be-ba0c-9c0b48d89644
 document.getElementById('cbmii-pr-medikation-medication-administrationK-binding').checked = 'false' != localStorage.getItem('ht-table-states-binding');
 filterDesc(document.getElementById('mii-pr-medikation-medication-administrationK'), 'binding', document.getElementById('cbmii-pr-medikation-medication-administrationK-binding').checked, document.getElementById('ppmii-pr-medikation-medication-administrationK'));
 document.getElementById('cbmii-pr-medikation-medication-administrationK-constraint').checked = 'false' != localStorage.getItem('ht-table-states-constraint');
@@ -1186,6 +1209,22 @@ filterDesc(document.getElementById('mii-pr-medikation-medication-administrationK
 
       </div>
     </td>
+  </tr>
+  <tr>
+    <td>MedicationAdministration.​dosage.dose</td>
+    <td>Base</td>
+    <td>
+      <a href="http://hl7.org/fhir/R4/terminologies.html#Enumeration[required]">required</a>
+    </td>
+    <td>
+      <a href="http://ig.fhir.de/igs/medication/1.0.7/ValueSet-DosageDoseQuantityDE.html">Dosage DoseQuantity ValueSet</a>
+      <button data-clipboard-text="http://ig.fhir.de/igs/medication/ValueSet/DosageDoseQuantityDE" title="Click to copy URL" class="btn-copy" aria-label="copy"></button>
+    </td>
+    <td title="Version is not explicitly stated, which means it is fixed to 1.0.7, the version found through the package references">&#x1F4E6;1.0.7</td>
+    <td>
+      <a href="http://ig.fhir.de/igs/medication/1.0.7">Medication IG DE v1.0</a>
+    </td>
+    <td></td>
   </tr>
   <tr>
     <td>MedicationAdministration.​dosage.rate[x]:rateRatio.​numerator.comparator</td>
@@ -1642,7 +1681,7 @@ filterDesc(document.getElementById('mii-pr-medikation-medication-administrationK
 <td style="" class="hierarchy xhtCellBorder0"><span aria-hidden="true" style="padding-left: 3px; padding-right: 3px; color: white; background-color: #B60000" title="This element must be supported">S</span><span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only"> This element must be supported. </span></td>
 <td style="" class="hierarchy xhtCellBorder0"><span class="xhtPieceDeEmphasized">0</span><span class="xhtPieceDeEmphasized">..</span><span class="xhtPieceDeEmphasized">1</span></td>
 <td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/datatypes.html#SimpleQuantity" title="Quantity" class="xhtPieceDeEmphasized">SimpleQuantity(4.0.1)</a></td>
-<td style="" class="hierarchy xhtCellBorder0">Dosis<br/>Other Changes: <a style="background-color: black; color: white; border-radius: 3px; padding: 0px 3px; text-decoration: none" href="StructureDefinition-mii-pr-medikation-medication-administration-definitions.html#MedicationAdministration.dosage.dose" title="This profile changes the documentation of this element, which is not shown in this table. See the full definition for details">documentation</a></td></tr>
+<td style="" class="hierarchy xhtCellBorder0">Dosis<br class="binding"/><span class="xhtPieceBold binding">Binding: </span><a href="http://ig.fhir.de/igs/medication/1.0.7/ValueSet-DosageDoseQuantityDE.html" title="http://ig.fhir.de/igs/medication/ValueSet/DosageDoseQuantityDE" class="binding">Dosage DoseQuantity ValueSet</a><span class="binding"> (</span><a href="http://hl7.org/fhir/R4/terminologies.html#required" title="To be conformant, the concept in this element SHALL be from the specified value set." class="binding">required</a><span class="binding">)</span><br/>Other Changes: <a style="background-color: black; color: white; border-radius: 3px; padding: 0px 3px; text-decoration: none" href="StructureDefinition-mii-pr-medikation-medication-administration-definitions.html#MedicationAdministration.dosage.dose" title="This profile changes the documentation of this element, which is not shown in this table. See the full definition for details">documentation</a></td></tr>
 <tr fhir="generated-heirarchy" id="apda" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck0110.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_element.gif" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Element" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">MedicationAdministration.dosage.dose.</span><a no-external="true" href="StructureDefinition-mii-pr-medikation-medication-administration-definitions.html#MedicationAdministration.dosage.dose.value" data-no-external="true">value</a><a name="MedicationAdministration.dosage.dose.value"> </a></td>
 <td style="" class="hierarchy xhtCellBorder0"><span aria-hidden="true" style="padding-left: 3px; padding-right: 3px; color: white; background-color: #B60000" title="This element must be supported">S</span><span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only"> This element must be supported. </span><span aria-hidden="true" style="padding-left: 3px; padding-right: 3px; color: black; background-color: white" title="This element is included in summaries" class="xhtPieceDeEmphasized">Σ</span><span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only"> This element is included in summaries. </span></td>
 <td style="" class="hierarchy xhtCellBorder0">1..<span class="xhtPieceDeEmphasized">1</span></td>
@@ -1748,7 +1787,7 @@ filterDesc(document.getElementById('mii-pr-medikation-medication-administrationK
 <td style="" class="hierarchy xhtCellBorder0">1..<span class="xhtPieceDeEmphasized">1</span></td>
 <td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/datatypes.html#code" class="xhtPieceDeEmphasized">code</a></td>
 <td style="" class="hierarchy xhtCellBorder0"><span class="xhtPieceDeEmphasized">Coded form of the unit</span></td></tr>
-<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // e4600d3f-21f7-4a6c-9227-3d510871983f
+<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // eb550c5f-dea5-40be-ba0c-9c0b48d89644
 document.getElementById('cbmii-pr-medikation-medication-administrationD-binding').checked = 'false' != localStorage.getItem('ht-table-states-binding');
 filterDesc(document.getElementById('mii-pr-medikation-medication-administrationD'), 'binding', document.getElementById('cbmii-pr-medikation-medication-administrationD-binding').checked, document.getElementById('ppmii-pr-medikation-medication-administrationD'));
 document.getElementById('cbmii-pr-medikation-medication-administrationD-constraint').checked = 'false' != localStorage.getItem('ht-table-states-constraint');
@@ -1843,6 +1882,22 @@ filterDesc(document.getElementById('mii-pr-medikation-medication-administrationD
 
       </div>
     </td>
+  </tr>
+  <tr>
+    <td>MedicationAdministration.​dosage.dose</td>
+    <td>Base</td>
+    <td>
+      <a href="http://hl7.org/fhir/R4/terminologies.html#Enumeration[required]">required</a>
+    </td>
+    <td>
+      <a href="http://ig.fhir.de/igs/medication/1.0.7/ValueSet-DosageDoseQuantityDE.html" class="unchangedStyle">Dosage DoseQuantity ValueSet</a>
+      <button data-clipboard-text="http://ig.fhir.de/igs/medication/ValueSet/DosageDoseQuantityDE" title="Click to copy URL" class="btn-copy" aria-label="copy"></button>
+    </td>
+    <td title="Version is not explicitly stated, which means it is fixed to 1.0.7, the version found through the package references">&#x1F4E6;1.0.7</td>
+    <td>
+      <a href="http://ig.fhir.de/igs/medication/1.0.7">Medication IG DE v1.0</a>
+    </td>
+    <td></td>
   </tr>
 </table>
 
@@ -2512,7 +2567,7 @@ Modifier extensions SHALL NOT change the meaning of any elements on Resource or 
 <td style="" class="hierarchy xhtCellBorder0"><span aria-hidden="true" style="padding-left: 3px; padding-right: 3px; color: white; background-color: #B60000" title="This element must be supported">S</span><span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only"> This element must be supported. </span><a href="http://hl7.org/fhir/R4/conformance-rules.html#constraints" title="This element has or is affected by constraints ( sqty-1 )" class="xhtConstraintStyle">C</a></td>
 <td style="" class="hierarchy xhtCellBorder0">0..1</td>
 <td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/datatypes.html#SimpleQuantity" title="Quantity">SimpleQuantity(4.0.1)</a></td>
-<td style="" class="hierarchy xhtCellBorder0">Dosis<br class="constraint"/><span class="constraint">Constraints: </span><span title="The comparator is not used on a SimpleQuantity" class="xhtPieceBold constraint">sqty-1</span></td></tr>
+<td style="" class="hierarchy xhtCellBorder0">Dosis<br class="binding"/><span class="xhtPieceBold binding">Binding: </span><a href="http://ig.fhir.de/igs/medication/1.0.7/ValueSet-DosageDoseQuantityDE.html" title="http://ig.fhir.de/igs/medication/ValueSet/DosageDoseQuantityDE" class="binding">Dosage DoseQuantity ValueSet</a><span class="binding"> (</span><a href="http://hl7.org/fhir/R4/terminologies.html#required" title="To be conformant, the concept in this element SHALL be from the specified value set." class="binding">required</a><span class="binding">)</span><br class="constraint"/><span class="constraint">Constraints: </span><span title="The comparator is not used on a SimpleQuantity" class="xhtPieceBold constraint">sqty-1</span></td></tr>
 <tr fhir="generated-heirarchy" id="s-a25.ha" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck1110.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_primitive.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Primitive Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">MedicationAdministration.dosage.dose.</span><a no-external="true" href="StructureDefinition-mii-pr-medikation-medication-administration-definitions.html#MedicationAdministration.dosage.dose.id" title="Unique id for the element within a resource (for internal references). This may be any string value that does not contain spaces." data-no-external="true">id</a><a name="s-MedicationAdministration.dosage.dose.id"> </a></td>
 <td style="" class="hierarchy xhtCellBorder0"><span aria-hidden="true" style="padding-left: 3px; padding-right: 3px; color: black; background-color: white" title="No extension or id">NE</span><span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only"> No extension or id. </span></td>
 <td style="" class="hierarchy xhtCellBorder0">0..1</td>
@@ -2693,7 +2748,7 @@ Modifier extensions SHALL NOT change the meaning of any elements on Resource or 
 <td style="" class="hierarchy xhtCellBorder0">0..*</td>
 <td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/references.html">Reference</a>(<a href="http://hl7.org/fhir/R4/provenance.html">Provenance</a>)</td>
 <td style="" class="hierarchy xhtCellBorder0">A list of events of interest in the lifecycle<br/></td></tr>
-<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // e4600d3f-21f7-4a6c-9227-3d510871983f
+<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // eb550c5f-dea5-40be-ba0c-9c0b48d89644
 document.getElementById('cbmii-pr-medikation-medication-administrationS-binding').checked = 'false' != localStorage.getItem('ht-table-states-binding');
 filterDesc(document.getElementById('mii-pr-medikation-medication-administrationS'), 'binding', document.getElementById('cbmii-pr-medikation-medication-administrationS-binding').checked, document.getElementById('ppmii-pr-medikation-medication-administrationS'));
 document.getElementById('cbmii-pr-medikation-medication-administrationS-constraint').checked = 'false' != localStorage.getItem('ht-table-states-constraint');
@@ -3091,6 +3146,22 @@ filterDesc(document.getElementById('mii-pr-medikation-medication-administrationS
     </td>
   </tr>
   <tr>
+    <td>MedicationAdministration.​dosage.dose</td>
+    <td>Base</td>
+    <td>
+      <a href="http://hl7.org/fhir/R4/terminologies.html#Enumeration[required]">required</a>
+    </td>
+    <td>
+      <a href="http://ig.fhir.de/igs/medication/1.0.7/ValueSet-DosageDoseQuantityDE.html">Dosage DoseQuantity ValueSet</a>
+      <button data-clipboard-text="http://ig.fhir.de/igs/medication/ValueSet/DosageDoseQuantityDE" title="Click to copy URL" class="btn-copy" aria-label="copy"></button>
+    </td>
+    <td title="Version is not explicitly stated, which means it is fixed to 1.0.7, the version found through the package references">&#x1F4E6;1.0.7</td>
+    <td>
+      <a href="http://ig.fhir.de/igs/medication/1.0.7">Medication IG DE v1.0</a>
+    </td>
+    <td></td>
+  </tr>
+  <tr>
     <td>MedicationAdministration.​dosage.rate[x]:rateRatio.​numerator.comparator</td>
     <td>Base</td>
     <td>
@@ -3413,7 +3484,7 @@ filterDesc(document.getElementById('mii-pr-medikation-medication-administrationS
         "<a href="StructureDefinition-mii-pr-medikation-medication-administration.html#MedicationAdministration.dosage.route.text" title="A human language representation of the concept as seen/selected/uttered by the user who entered the data and/or which represents the intended meaning of the user" class="dict"><span style="text-decoration: underline">text</span></a>" : "&lt;<span style="color: darkgreen"><a href="http://hl7.org/fhir/R4/datatypes.html#string">string</a></span>&gt;", <span style="color: Gray">//</span> <span style="color: brown" title="ele-1: All FHIR elements must have a @value or children"><b>C?</b></span> <span style="color: navy; opacity: 0.8">Plain text representation of the concept</span>
       },
       "<a href="StructureDefinition-mii-pr-medikation-medication-administration.html#MedicationAdministration.dosage.method" title="A coded value indicating the method by which the medication is intended to be or was introduced into or on the body.  This attribute will most often NOT be populated.  It is most commonly used for injections.  For example, Slow Push, Deep IV" class="dict"><span style="text-decoration: underline">method</span></a>" : {<span style="color: darkgreen"><a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept">CodeableConcept</a></span>}, <span style="color: Gray">//</span> <span style="color: brown" title="ele-1: All FHIR elements must have a @value or children"><b>C?</b></span> <span style="color: navy; opacity: 0.8"><a href="http://hl7.org/fhir/R4/null.html" style="color: navy">How drug was administered</a></span>
-      "<a href="StructureDefinition-mii-pr-medikation-medication-administration.html#MedicationAdministration.dosage.dose" title="Menge des Medikaments pro Dosis (this element must be supported)" class="dict"><span style="text-decoration: underline">dose</span></a>" : { <span style="color: Gray">//</span> <span style="color: brown" title="ele-1: All FHIR elements must have a @value or children; sqty-1: The comparator is not used on a SimpleQuantity"><b>C?</b></span> <span style="color: navy; opacity: 0.8">Dosis</span>
+      "<a href="StructureDefinition-mii-pr-medikation-medication-administration.html#MedicationAdministration.dosage.dose" title="Menge des Medikaments pro Dosis (this element must be supported)" class="dict"><span style="text-decoration: underline">dose</span></a>" : { <span style="color: Gray">//</span> <span style="color: brown" title="ele-1: All FHIR elements must have a @value or children; sqty-1: The comparator is not used on a SimpleQuantity"><b>C?</b></span> <span style="color: navy; opacity: 0.8"><a href="http://hl7.org/fhir/R4/null.html" style="color: navy">Dosis</a></span>
         "extension": [
         ],
         "<a href="StructureDefinition-mii-pr-medikation-medication-administration.html#MedicationAdministration.dosage.dose.value" title="The value of the measured amount. The value includes an implicit precision in the presentation of the value (this element must be supported)" class="dict"><span style="text-decoration: underline">value</span></a>" : &lt;<span style="color: darkgreen"><a href="http://hl7.org/fhir/R4/datatypes.html#decimal">decimal</a></span>&gt;, <span style="color: Gray">//</span> <span style="color: brown" title="ele-1: All FHIR elements must have a @value or children"><b>C?</b></span> <span style="color: brown" title="This element is required"><b>R!</b></span> <span style="color: navy; opacity: 0.8">Numerical value (with implicit precision)</span>
@@ -3847,7 +3918,7 @@ Modifier extensions SHALL NOT change the meaning of any elements on Resource or 
 <td style="" class="hierarchy xhtCellBorder0"><span aria-hidden="true" style="padding-left: 3px; padding-right: 3px; color: white; background-color: #B60000" title="This element must be supported">S</span><span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only"> This element must be supported. </span><a href="http://hl7.org/fhir/R4/conformance-rules.html#constraints" title="This element has or is affected by constraints ( sqty-1 )" class="xhtConstraintStyle">C</a></td>
 <td style="" class="hierarchy xhtCellBorder0">0..1</td>
 <td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/datatypes.html#SimpleQuantity" title="Quantity">SimpleQuantity(4.0.1)</a></td>
-<td style="" class="hierarchy xhtCellBorder0">Dosis<br class="constraint"/><span class="constraint">Constraints: </span><span title="The comparator is not used on a SimpleQuantity" class="xhtPieceBold constraint">sqty-1</span></td></tr>
+<td style="" class="hierarchy xhtCellBorder0">Dosis<br class="binding"/><span class="xhtPieceBold binding">Binding: </span><a href="http://ig.fhir.de/igs/medication/1.0.7/ValueSet-DosageDoseQuantityDE.html" title="http://ig.fhir.de/igs/medication/ValueSet/DosageDoseQuantityDE" class="binding">Dosage DoseQuantity ValueSet</a><span class="binding"> (</span><a href="http://hl7.org/fhir/R4/terminologies.html#required" title="To be conformant, the concept in this element SHALL be from the specified value set." class="binding">required</a><span class="binding">)</span><br class="constraint"/><span class="constraint">Constraints: </span><span title="The comparator is not used on a SimpleQuantity" class="xhtPieceBold constraint">sqty-1</span></td></tr>
 <tr fhir="generated-heirarchy" id="ka-asea" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck0110.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_primitive.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Primitive Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">MedicationAdministration.dosage.dose.</span><a no-external="true" href="StructureDefinition-mii-pr-medikation-medication-administration-definitions.html#MedicationAdministration.dosage.dose.value" title="The value of the measured amount. The value includes an implicit precision in the presentation of the value." data-no-external="true">value</a><a name="ka-MedicationAdministration.dosage.dose.value"> </a></td>
 <td style="" class="hierarchy xhtCellBorder0"><span aria-hidden="true" style="padding-left: 3px; padding-right: 3px; color: white; background-color: #B60000" title="This element must be supported">S</span><span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only"> This element must be supported. </span><span aria-hidden="true" style="padding-left: 3px; padding-right: 3px; color: black; background-color: white" title="This element is included in summaries">Σ</span><span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only"> This element is included in summaries. </span></td>
 <td style="" class="hierarchy xhtCellBorder0">1..1</td>
@@ -3973,7 +4044,7 @@ Modifier extensions SHALL NOT change the meaning of any elements on Resource or 
 <td style="" class="hierarchy xhtCellBorder0">1..1</td>
 <td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/datatypes.html#code">code</a></td>
 <td style="" class="hierarchy xhtCellBorder0">Coded form of the unit</td></tr>
-<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // e4600d3f-21f7-4a6c-9227-3d510871983f
+<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // eb550c5f-dea5-40be-ba0c-9c0b48d89644
 document.getElementById('cbmii-pr-medikation-medication-administrationKA-binding').checked = 'false' != localStorage.getItem('ht-table-states-binding');
 filterDesc(document.getElementById('mii-pr-medikation-medication-administrationKA'), 'binding', document.getElementById('cbmii-pr-medikation-medication-administrationKA-binding').checked, document.getElementById('ppmii-pr-medikation-medication-administrationKA'));
 document.getElementById('cbmii-pr-medikation-medication-administrationKA-constraint').checked = 'false' != localStorage.getItem('ht-table-states-constraint');
@@ -4219,6 +4290,22 @@ filterDesc(document.getElementById('mii-pr-medikation-medication-administrationK
 
       </div>
     </td>
+  </tr>
+  <tr>
+    <td>MedicationAdministration.​dosage.dose</td>
+    <td>Base</td>
+    <td>
+      <a href="http://hl7.org/fhir/R4/terminologies.html#Enumeration[required]">required</a>
+    </td>
+    <td>
+      <a href="http://ig.fhir.de/igs/medication/1.0.7/ValueSet-DosageDoseQuantityDE.html">Dosage DoseQuantity ValueSet</a>
+      <button data-clipboard-text="http://ig.fhir.de/igs/medication/ValueSet/DosageDoseQuantityDE" title="Click to copy URL" class="btn-copy" aria-label="copy"></button>
+    </td>
+    <td title="Version is not explicitly stated, which means it is fixed to 1.0.7, the version found through the package references">&#x1F4E6;1.0.7</td>
+    <td>
+      <a href="http://ig.fhir.de/igs/medication/1.0.7">Medication IG DE v1.0</a>
+    </td>
+    <td></td>
   </tr>
   <tr>
     <td>MedicationAdministration.​dosage.rate[x]:rateRatio.​numerator.comparator</td>
@@ -4675,7 +4762,7 @@ filterDesc(document.getElementById('mii-pr-medikation-medication-administrationK
 <td style="" class="hierarchy xhtCellBorder0"><span aria-hidden="true" style="padding-left: 3px; padding-right: 3px; color: white; background-color: #B60000" title="This element must be supported">S</span><span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only"> This element must be supported. </span></td>
 <td style="" class="hierarchy xhtCellBorder0"><span class="xhtPieceDeEmphasized">0</span><span class="xhtPieceDeEmphasized">..</span><span class="xhtPieceDeEmphasized">1</span></td>
 <td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/datatypes.html#SimpleQuantity" title="Quantity" class="xhtPieceDeEmphasized">SimpleQuantity(4.0.1)</a></td>
-<td style="" class="hierarchy xhtCellBorder0">Dosis<br/>Other Changes: <a style="background-color: black; color: white; border-radius: 3px; padding: 0px 3px; text-decoration: none" href="StructureDefinition-mii-pr-medikation-medication-administration-definitions.html#MedicationAdministration.dosage.dose" title="This profile changes the documentation of this element, which is not shown in this table. See the full definition for details">documentation</a></td></tr>
+<td style="" class="hierarchy xhtCellBorder0">Dosis<br class="binding"/><span class="xhtPieceBold binding">Binding: </span><a href="http://ig.fhir.de/igs/medication/1.0.7/ValueSet-DosageDoseQuantityDE.html" title="http://ig.fhir.de/igs/medication/ValueSet/DosageDoseQuantityDE" class="binding">Dosage DoseQuantity ValueSet</a><span class="binding"> (</span><a href="http://hl7.org/fhir/R4/terminologies.html#required" title="To be conformant, the concept in this element SHALL be from the specified value set." class="binding">required</a><span class="binding">)</span><br/>Other Changes: <a style="background-color: black; color: white; border-radius: 3px; padding: 0px 3px; text-decoration: none" href="StructureDefinition-mii-pr-medikation-medication-administration-definitions.html#MedicationAdministration.dosage.dose" title="This profile changes the documentation of this element, which is not shown in this table. See the full definition for details">documentation</a></td></tr>
 <tr fhir="generated-heirarchy" id="a-apda" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck0110.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_element.gif" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Element" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">MedicationAdministration.dosage.dose.</span><a no-external="true" href="StructureDefinition-mii-pr-medikation-medication-administration-definitions.html#MedicationAdministration.dosage.dose.value" data-no-external="true">value</a><a name="a-MedicationAdministration.dosage.dose.value"> </a></td>
 <td style="" class="hierarchy xhtCellBorder0"><span aria-hidden="true" style="padding-left: 3px; padding-right: 3px; color: white; background-color: #B60000" title="This element must be supported">S</span><span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only"> This element must be supported. </span><span aria-hidden="true" style="padding-left: 3px; padding-right: 3px; color: black; background-color: white" title="This element is included in summaries" class="xhtPieceDeEmphasized">Σ</span><span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only"> This element is included in summaries. </span></td>
 <td style="" class="hierarchy xhtCellBorder0">1..<span class="xhtPieceDeEmphasized">1</span></td>
@@ -4781,7 +4868,7 @@ filterDesc(document.getElementById('mii-pr-medikation-medication-administrationK
 <td style="" class="hierarchy xhtCellBorder0">1..<span class="xhtPieceDeEmphasized">1</span></td>
 <td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/datatypes.html#code" class="xhtPieceDeEmphasized">code</a></td>
 <td style="" class="hierarchy xhtCellBorder0"><span class="xhtPieceDeEmphasized">Coded form of the unit</span></td></tr>
-<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // e4600d3f-21f7-4a6c-9227-3d510871983f
+<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // eb550c5f-dea5-40be-ba0c-9c0b48d89644
 document.getElementById('cbmii-pr-medikation-medication-administrationDA-binding').checked = 'false' != localStorage.getItem('ht-table-states-binding');
 filterDesc(document.getElementById('mii-pr-medikation-medication-administrationDA'), 'binding', document.getElementById('cbmii-pr-medikation-medication-administrationDA-binding').checked, document.getElementById('ppmii-pr-medikation-medication-administrationDA'));
 document.getElementById('cbmii-pr-medikation-medication-administrationDA-constraint').checked = 'false' != localStorage.getItem('ht-table-states-constraint');
@@ -4873,6 +4960,22 @@ filterDesc(document.getElementById('mii-pr-medikation-medication-administrationD
 
       </div>
     </td>
+  </tr>
+  <tr>
+    <td>MedicationAdministration.​dosage.dose</td>
+    <td>Base</td>
+    <td>
+      <a href="http://hl7.org/fhir/R4/terminologies.html#Enumeration[required]">required</a>
+    </td>
+    <td>
+      <a href="http://ig.fhir.de/igs/medication/1.0.7/ValueSet-DosageDoseQuantityDE.html" class="unchangedStyle">Dosage DoseQuantity ValueSet</a>
+      <button data-clipboard-text="http://ig.fhir.de/igs/medication/ValueSet/DosageDoseQuantityDE" title="Click to copy URL" class="btn-copy" aria-label="copy"></button>
+    </td>
+    <td title="Version is not explicitly stated, which means it is fixed to 1.0.7, the version found through the package references">&#x1F4E6;1.0.7</td>
+    <td>
+      <a href="http://ig.fhir.de/igs/medication/1.0.7">Medication IG DE v1.0</a>
+    </td>
+    <td></td>
   </tr>
 </table>
 
@@ -5542,7 +5645,7 @@ Modifier extensions SHALL NOT change the meaning of any elements on Resource or 
 <td style="" class="hierarchy xhtCellBorder0"><span aria-hidden="true" style="padding-left: 3px; padding-right: 3px; color: white; background-color: #B60000" title="This element must be supported">S</span><span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only"> This element must be supported. </span><a href="http://hl7.org/fhir/R4/conformance-rules.html#constraints" title="This element has or is affected by constraints ( sqty-1 )" class="xhtConstraintStyle">C</a></td>
 <td style="" class="hierarchy xhtCellBorder0">0..1</td>
 <td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/datatypes.html#SimpleQuantity" title="Quantity">SimpleQuantity(4.0.1)</a></td>
-<td style="" class="hierarchy xhtCellBorder0">Dosis<br class="constraint"/><span class="constraint">Constraints: </span><span title="The comparator is not used on a SimpleQuantity" class="xhtPieceBold constraint">sqty-1</span></td></tr>
+<td style="" class="hierarchy xhtCellBorder0">Dosis<br class="binding"/><span class="xhtPieceBold binding">Binding: </span><a href="http://ig.fhir.de/igs/medication/1.0.7/ValueSet-DosageDoseQuantityDE.html" title="http://ig.fhir.de/igs/medication/ValueSet/DosageDoseQuantityDE" class="binding">Dosage DoseQuantity ValueSet</a><span class="binding"> (</span><a href="http://hl7.org/fhir/R4/terminologies.html#required" title="To be conformant, the concept in this element SHALL be from the specified value set." class="binding">required</a><span class="binding">)</span><br class="constraint"/><span class="constraint">Constraints: </span><span title="The comparator is not used on a SimpleQuantity" class="xhtPieceBold constraint">sqty-1</span></td></tr>
 <tr fhir="generated-heirarchy" id="sa-a25.ha" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck1110.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_primitive.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Primitive Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">MedicationAdministration.dosage.dose.</span><a no-external="true" href="StructureDefinition-mii-pr-medikation-medication-administration-definitions.html#MedicationAdministration.dosage.dose.id" title="Unique id for the element within a resource (for internal references). This may be any string value that does not contain spaces." data-no-external="true">id</a><a name="sa-MedicationAdministration.dosage.dose.id"> </a></td>
 <td style="" class="hierarchy xhtCellBorder0"><span aria-hidden="true" style="padding-left: 3px; padding-right: 3px; color: black; background-color: white" title="No extension or id">NE</span><span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only"> No extension or id. </span></td>
 <td style="" class="hierarchy xhtCellBorder0">0..1</td>
@@ -5723,7 +5826,7 @@ Modifier extensions SHALL NOT change the meaning of any elements on Resource or 
 <td style="" class="hierarchy xhtCellBorder0">0..*</td>
 <td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/references.html">Reference</a>(<a href="http://hl7.org/fhir/R4/provenance.html">Provenance</a>)</td>
 <td style="" class="hierarchy xhtCellBorder0">A list of events of interest in the lifecycle<br/></td></tr>
-<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // e4600d3f-21f7-4a6c-9227-3d510871983f
+<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // eb550c5f-dea5-40be-ba0c-9c0b48d89644
 document.getElementById('cbmii-pr-medikation-medication-administrationSA-binding').checked = 'false' != localStorage.getItem('ht-table-states-binding');
 filterDesc(document.getElementById('mii-pr-medikation-medication-administrationSA'), 'binding', document.getElementById('cbmii-pr-medikation-medication-administrationSA-binding').checked, document.getElementById('ppmii-pr-medikation-medication-administrationSA'));
 document.getElementById('cbmii-pr-medikation-medication-administrationSA-constraint').checked = 'false' != localStorage.getItem('ht-table-states-constraint');
@@ -6119,6 +6222,22 @@ filterDesc(document.getElementById('mii-pr-medikation-medication-administrationS
     </td>
   </tr>
   <tr>
+    <td>MedicationAdministration.​dosage.dose</td>
+    <td>Base</td>
+    <td>
+      <a href="http://hl7.org/fhir/R4/terminologies.html#Enumeration[required]">required</a>
+    </td>
+    <td>
+      <a href="http://ig.fhir.de/igs/medication/1.0.7/ValueSet-DosageDoseQuantityDE.html">Dosage DoseQuantity ValueSet</a>
+      <button data-clipboard-text="http://ig.fhir.de/igs/medication/ValueSet/DosageDoseQuantityDE" title="Click to copy URL" class="btn-copy" aria-label="copy"></button>
+    </td>
+    <td title="Version is not explicitly stated, which means it is fixed to 1.0.7, the version found through the package references">&#x1F4E6;1.0.7</td>
+    <td>
+      <a href="http://ig.fhir.de/igs/medication/1.0.7">Medication IG DE v1.0</a>
+    </td>
+    <td></td>
+  </tr>
+  <tr>
     <td>MedicationAdministration.​dosage.rate[x]:rateRatio.​numerator.comparator</td>
     <td>Base</td>
     <td>
@@ -6441,7 +6560,7 @@ filterDesc(document.getElementById('mii-pr-medikation-medication-administrationS
         "<a href="StructureDefinition-mii-pr-medikation-medication-administration.html#MedicationAdministration.dosage.route.text" title="A human language representation of the concept as seen/selected/uttered by the user who entered the data and/or which represents the intended meaning of the user" class="dict"><span style="text-decoration: underline">text</span></a>" : "&lt;<span style="color: darkgreen"><a href="http://hl7.org/fhir/R4/datatypes.html#string">string</a></span>&gt;", <span style="color: Gray">//</span> <span style="color: brown" title="ele-1: All FHIR elements must have a @value or children"><b>C?</b></span> <span style="color: navy; opacity: 0.8">Plain text representation of the concept</span>
       },
       "<a href="StructureDefinition-mii-pr-medikation-medication-administration.html#MedicationAdministration.dosage.method" title="A coded value indicating the method by which the medication is intended to be or was introduced into or on the body.  This attribute will most often NOT be populated.  It is most commonly used for injections.  For example, Slow Push, Deep IV" class="dict"><span style="text-decoration: underline">method</span></a>" : {<span style="color: darkgreen"><a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept">CodeableConcept</a></span>}, <span style="color: Gray">//</span> <span style="color: brown" title="ele-1: All FHIR elements must have a @value or children"><b>C?</b></span> <span style="color: navy; opacity: 0.8"><a href="http://hl7.org/fhir/R4/null.html" style="color: navy">How drug was administered</a></span>
-      "<a href="StructureDefinition-mii-pr-medikation-medication-administration.html#MedicationAdministration.dosage.dose" title="Menge des Medikaments pro Dosis (this element must be supported)" class="dict"><span style="text-decoration: underline">dose</span></a>" : { <span style="color: Gray">//</span> <span style="color: brown" title="ele-1: All FHIR elements must have a @value or children; sqty-1: The comparator is not used on a SimpleQuantity"><b>C?</b></span> <span style="color: navy; opacity: 0.8">Dosis</span>
+      "<a href="StructureDefinition-mii-pr-medikation-medication-administration.html#MedicationAdministration.dosage.dose" title="Menge des Medikaments pro Dosis (this element must be supported)" class="dict"><span style="text-decoration: underline">dose</span></a>" : { <span style="color: Gray">//</span> <span style="color: brown" title="ele-1: All FHIR elements must have a @value or children; sqty-1: The comparator is not used on a SimpleQuantity"><b>C?</b></span> <span style="color: navy; opacity: 0.8"><a href="http://hl7.org/fhir/R4/null.html" style="color: navy">Dosis</a></span>
         "extension": [
         ],
         "<a href="StructureDefinition-mii-pr-medikation-medication-administration.html#MedicationAdministration.dosage.dose.value" title="The value of the measured amount. The value includes an implicit precision in the presentation of the value (this element must be supported)" class="dict"><span style="text-decoration: underline">value</span></a>" : &lt;<span style="color: darkgreen"><a href="http://hl7.org/fhir/R4/datatypes.html#decimal">decimal</a></span>&gt;, <span style="color: Gray">//</span> <span style="color: brown" title="ele-1: All FHIR elements must have a @value or children"><b>C?</b></span> <span style="color: brown" title="This element is required"><b>R!</b></span> <span style="color: navy; opacity: 0.8">Numerical value (with implicit precision)</span>
@@ -6561,7 +6680,7 @@ Summary
 
           IG © 2019+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.netzwerk-universitaetsmedizin.de">NUM-DIZ</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.medikation#2027.0.0-ballot basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
-          Erstellt <span title="Mon, Nov 30, 2026 08:54+0000">2026-11-30</span>
+          Erstellt <span title="Thu, Dec 10, 2026 10:50+0000">2026-12-10</span>
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
             <!-- Branding override for the fhir2.base.template footer fragment.

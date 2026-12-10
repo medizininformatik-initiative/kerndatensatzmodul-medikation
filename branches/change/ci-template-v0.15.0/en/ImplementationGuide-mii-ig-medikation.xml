@@ -160,7 +160,7 @@
     <version value="2.0.0"/>
   </dependsOn>
   <dependsOn id="de_ihe_d_terminology">
-    <uri value="http://fhir.de/packages/de.ihe-d.terminology"/>
+    <uri value="http://fhir.de/packages/de.ihe-d.terminology/ImplementationGuide/de.ihe-d.terminology"/>
     <packageId value="de.ihe-d.terminology"/>
     <version value="3.0.1"/>
   </dependsOn>
@@ -192,12 +192,12 @@
   <dependsOn id="hl7_terminology_r4">
     <uri value="http://terminology.hl7.org/ImplementationGuide/hl7.terminology"/>
     <packageId value="hl7.terminology.r4"/>
-    <version value="7.3.0"/>
+    <version value="7.5.0"/>
   </dependsOn>
   <dependsOn id="hl7_fhir_uv_extensions_r4">
     <uri value="http://hl7.org/fhir/extensions/ImplementationGuide/hl7.fhir.uv.extensions"/>
     <packageId value="hl7.fhir.uv.extensions.r4"/>
-    <version value="5.3.0"/>
+    <version value="5.4.1"/>
   </dependsOn>
   <definition>
     <extension url="http://hl7.org/fhir/tools/StructureDefinition/expansion-parameters">
@@ -688,6 +688,17 @@
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ConceptMap"/>
+      </extension>
+      <reference>
+        <reference value="ConceptMap/mii-cm-medikation-wirkstofftyp"/>
+      </reference>
+      <name value="MII CM Medikation Wirkstofftyp"/>
+      <description value="Abbildung der veralteten MII-Wirkstofftypen auf das CodeSystem WirkstofftypCS der deutschen Basisprofile (de.basisprofil.r4)."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
         <valueString value="CapabilityStatement"/>
       </extension>
       <reference>
@@ -782,7 +793,7 @@
         <reference value="StructureDefinition/mii-pr-medikation-medication"/>
       </reference>
       <name value="MII PR Medikation Medication"/>
-      <description value="Dieses Profil beschreibt die Medikation, die angesetzt, geplant oder verabreicht wird. Es kann sich um ein Fertigarzneimittel oder eine Rezeptur handeln. Auch die Angabe nur des Wirkstoffes ist möglich. Die Angabe mindestens eines Wirkstoffes wird verlangt."/>
+      <description value="Dieses Profil beschreibt die Medikation, die angesetzt, geplant oder verabreicht wird. Es kann sich um ein Fertigarzneimittel oder eine Rezeptur handeln. Auch die Angabe nur des Wirkstoffes ist möglich. Die Medikation MUSS über einen Code oder mindestens einen Bestandteil identifiziert werden; die Angabe des Wirkstoffes SOLL erfolgen."/>
       <exampleBoolean value="false"/>
     </resource>
     <resource>
@@ -1151,6 +1162,11 @@
         <page>
           <nameUrl value="uml-diagrams.html"/>
           <title value="UML Diagrams"/>
+          <generation value="markdown"/>
+        </page>
+        <page>
+          <nameUrl value="medication-process.html"/>
+          <title value="Medication Process"/>
           <generation value="markdown"/>
         </page>
       </page>

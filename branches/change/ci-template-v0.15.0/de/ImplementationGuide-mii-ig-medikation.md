@@ -29,6 +29,7 @@ Dieser IG enthält die folgenden Abhängigkeiten von anderen IGs.
 
 
 
+
 > **Woher die Versionen kommen.** Jedes Paket der Tabelle ist direkt in [`sushi-config.yaml`](https://github.com/medizininformatik-initiative/kerndatensatzmodul-medikation/blob/main/sushi-config.yaml) (`dependencies:`) gepinnt — auch `hl7.terminology.r4` (THO) und `hl7.fhir.uv.extensions.r4`, und diese beiden mit Bedacht: Die [Automatik des IG Publishers](https://build.fhir.org/ig/FHIR/ig-guidance/versions.html#automatic-packages) liest ausschließlich die **eigene** Abhängigkeitsliste dieses Leitfadens; ohne direkten Pin würde jeder Build stillschweigend das jeweils aktuellste THO-/Extensions-Release injizieren — eine allein im MII-Meta-Paket gepinnte Version kann den Build nicht steuern (verifiziert im Publisher-Quellcode des gepinnten Release). Eine wöchentliche Prüfung warnt, wenn diese beiden Pins von den Vorgaben des gepinnten Meta-Pakets abweichen; die von einem konkreten Build verwendeten Versionen stehen in dessen `qa-versions.json`.
 
 ### Globale Profile
@@ -46,14 +47,19 @@ This publication includes IP covered under the following statements.
 * [MII CS Medikation PZN Sales Status Codes](CodeSystem-mii-cs-medikation-pzn-sales-status-code.md): [MII_VS_Medikation_PZN_Sales_Status_Codes](ValueSet-mii-vs-medikation-pzn-sales-status-code.md)
 
 
+* HL7 Deutschland e.V.
+
+* [CodeSystem - Wirkstofftypen](https://simplifier.net/resolve?scope=de.basisprofil.r4@1.6.0&canonical=http://fhir.de/CodeSystem/WirkstofftypCS): [Medication/mii-exa-medikation-medication-calcium](Medication-mii-exa-medikation-medication-calcium.md) and [Medication/mii-exa-medikation-medication-thiotepa](Medication-mii-exa-medikation-medication-thiotepa.md)
+
+
 * ISO maintains the copyright on the country codes, and controls its use carefully. For further details see the ISO 3166 web page: [https://www.iso.org/iso-3166-country-codes.html](https://www.iso.org/iso-3166-country-codes.html)
 
-* [ISO 3166-1 Codes for the representation of names of countries and their subdivisions — Part 1: Country code](http://terminology.hl7.org/6.5.0/CodeSystem-ISO3166Part1.html): [MII_CPS_Medikation_CapabilityStatement](CapabilityStatement-mii-cps-medikation-capabilitystatement.md), [MII_CS_Medikation_PZN_Sales_Status_Codes](CodeSystem-mii-cs-medikation-pzn-sales-status-code.md)... Show 16 more, [MII_CS_Medikation_Wirkstofftyp](CodeSystem-mii-cs-medikation-wirkstofftyp.md), [MII_EX_Medikation_Wirkstoffrelation](StructureDefinition-mii-ex-medikation-wirkstoffrelation.md), [MII_EX_Medikation_Wirkstofftyp](StructureDefinition-mii-ex-medikation-wirkstofftyp.md), [MII_IG_Medikation](index.md), [MII_LM_Medikation](StructureDefinition-mii-lm-medikation.md), [MII_PR_Medikation_Medication](StructureDefinition-mii-pr-medikation-medication.md), [MII_PR_Medikation_MedicationAdministration](StructureDefinition-mii-pr-medikation-medication-administration.md), [MII_PR_Medikation_MedicationRequest](StructureDefinition-mii-pr-medikation-medication-request.md), [MII_PR_Medikation_MedicationStatement](StructureDefinition-mii-pr-medikation-medication-statement.md), [MII_PR_Medikation_Medikationsliste](StructureDefinition-mii-pr-medikation-medikationsliste.md), [MII_VS_Medikation_ASK](ValueSet-mii-vs-medikation-ask.md), [MII_VS_Medikation_ATC](ValueSet-mii-vs-medikation-atc.md), [MII_VS_Medikation_Fallkontext](ValueSet-mii-vs-medikation-fallkontext.md), [MII_VS_Medikation_PZN_Sales_Status_Codes](ValueSet-mii-vs-medikation-pzn-sales-status-code.md), [MII_VS_Medikation_UNII](ValueSet-mii-vs-medikation-unii.md) and [MII_VS_Medikation_Wirkstofftyp](ValueSet-mii-vs-medikation-wirkstofftyp.md)
+* [ISO 3166-1 Codes for the representation of names of countries and their subdivisions — Part 1: Country code](http://terminology.hl7.org/6.5.0/CodeSystem-ISO3166Part1.html): [MII_CM_Medikation_Wirkstofftyp](ConceptMap-mii-cm-medikation-wirkstofftyp.md), [MII_CPS_Medikation_CapabilityStatement](CapabilityStatement-mii-cps-medikation-capabilitystatement.md)... Show 17 more, [MII_CS_Medikation_PZN_Sales_Status_Codes](CodeSystem-mii-cs-medikation-pzn-sales-status-code.md), [MII_CS_Medikation_Wirkstofftyp](CodeSystem-mii-cs-medikation-wirkstofftyp.md), [MII_EX_Medikation_Wirkstoffrelation](StructureDefinition-mii-ex-medikation-wirkstoffrelation.md), [MII_EX_Medikation_Wirkstofftyp](StructureDefinition-mii-ex-medikation-wirkstofftyp.md), [MII_IG_Medikation](index.md), [MII_LM_Medikation](StructureDefinition-mii-lm-medikation.md), [MII_PR_Medikation_Medication](StructureDefinition-mii-pr-medikation-medication.md), [MII_PR_Medikation_MedicationAdministration](StructureDefinition-mii-pr-medikation-medication-administration.md), [MII_PR_Medikation_MedicationRequest](StructureDefinition-mii-pr-medikation-medication-request.md), [MII_PR_Medikation_MedicationStatement](StructureDefinition-mii-pr-medikation-medication-statement.md), [MII_PR_Medikation_Medikationsliste](StructureDefinition-mii-pr-medikation-medikationsliste.md), [MII_VS_Medikation_ASK](ValueSet-mii-vs-medikation-ask.md), [MII_VS_Medikation_ATC](ValueSet-mii-vs-medikation-atc.md), [MII_VS_Medikation_Fallkontext](ValueSet-mii-vs-medikation-fallkontext.md), [MII_VS_Medikation_PZN_Sales_Status_Codes](ValueSet-mii-vs-medikation-pzn-sales-status-code.md), [MII_VS_Medikation_UNII](ValueSet-mii-vs-medikation-unii.md) and [MII_VS_Medikation_Wirkstofftyp](ValueSet-mii-vs-medikation-wirkstofftyp.md)
 
 
 * The UCUM codes, UCUM table (regardless of format), and UCUM Specification are copyright 1999-2009, Regenstrief Institute, Inc. and the Unified Codes for Units of Measures (UCUM) Organization. All rights reserved. [https://ucum.org/trac/wiki/TermsOfUse](https://ucum.org/trac/wiki/TermsOfUse)
 
-* [Unified Code for Units of Measure (UCUM)](http://hl7.org/fhir/uv/xver-r5.r4/0.1.0/CodeSystem-v3-ucum.html): [MII_PR_Medikation_MedicationRequest](StructureDefinition-mii-pr-medikation-medication-request.md), [Medication/mii-exa-medikation-medication-ass-100](Medication-mii-exa-medikation-medication-ass-100.md)... Show 18 more, [Medication/mii-exa-medikation-medication-caelyx](Medication-mii-exa-medikation-medication-caelyx.md), [Medication/mii-exa-medikation-medication-calcium](Medication-mii-exa-medikation-medication-calcium.md), [Medication/mii-exa-medikation-medication-dolomo](Medication-mii-exa-medikation-medication-dolomo.md), [Medication/mii-exa-medikation-medication-dolomo-nacht](Medication-mii-exa-medikation-medication-dolomo-nacht.md), [Medication/mii-exa-medikation-medication-dolomo-tag](Medication-mii-exa-medikation-medication-dolomo-tag.md), [Medication/mii-exa-medikation-medication-glucoseloesung](Medication-mii-exa-medikation-medication-glucoseloesung.md), [Medication/mii-exa-medikation-medication-propofol](Medication-mii-exa-medikation-medication-propofol.md), [Medication/mii-exa-medikation-medication-rezeptur](Medication-mii-exa-medikation-medication-rezeptur.md), [MedicationAdministration/mii-exa-medikation-medication-administration](MedicationAdministration-mii-exa-medikation-medication-administration.md), [MedicationRequest/mii-exa-medikation-medication-request-caelyx](MedicationRequest-mii-exa-medikation-medication-request-caelyx.md), [MedicationStatement/mii-exa-medikation-medication-statement](MedicationStatement-mii-exa-medikation-medication-statement.md), [MedicationStatement/mii-exa-medikation-medication-statement-caelyx](MedicationStatement-mii-exa-medikation-medication-statement-caelyx.md), [MedicationStatement/mii-exa-medikation-medication-statement-concor](MedicationStatement-mii-exa-medikation-medication-statement-concor.md), [MedicationStatement/mii-exa-medikation-medication-statement-ibuprofen](MedicationStatement-mii-exa-medikation-medication-statement-ibuprofen.md), [MedicationStatement/mii-exa-medikation-medication-statement-intravenous-use](MedicationStatement-mii-exa-medikation-medication-statement-intravenous-use.md), [MedicationStatement/mii-exa-medikation-medication-statement-offset](MedicationStatement-mii-exa-medikation-medication-statement-offset.md), [MedicationStatement/mii-exa-medikation-medication-statement-periodisches-intervall](MedicationStatement-mii-exa-medikation-medication-statement-periodisches-intervall.md) and [MedicationStatement/mii-exa-medikation-medication-statement-zopiclon](MedicationStatement-mii-exa-medikation-medication-statement-zopiclon.md)
+* [Unified Code for Units of Measure (UCUM)](http://hl7.org/fhir/uv/xver-r5.r4/0.1.0/CodeSystem-v3-ucum.html): [MII_PR_Medikation_MedicationAdministration](StructureDefinition-mii-pr-medikation-medication-administration.md), [MII_PR_Medikation_MedicationRequest](StructureDefinition-mii-pr-medikation-medication-request.md)... Show 19 more, [Medication/mii-exa-medikation-medication-ass-100](Medication-mii-exa-medikation-medication-ass-100.md), [Medication/mii-exa-medikation-medication-caelyx](Medication-mii-exa-medikation-medication-caelyx.md), [Medication/mii-exa-medikation-medication-calcium](Medication-mii-exa-medikation-medication-calcium.md), [Medication/mii-exa-medikation-medication-dolomo](Medication-mii-exa-medikation-medication-dolomo.md), [Medication/mii-exa-medikation-medication-dolomo-nacht](Medication-mii-exa-medikation-medication-dolomo-nacht.md), [Medication/mii-exa-medikation-medication-dolomo-tag](Medication-mii-exa-medikation-medication-dolomo-tag.md), [Medication/mii-exa-medikation-medication-glucoseloesung](Medication-mii-exa-medikation-medication-glucoseloesung.md), [Medication/mii-exa-medikation-medication-propofol](Medication-mii-exa-medikation-medication-propofol.md), [Medication/mii-exa-medikation-medication-rezeptur](Medication-mii-exa-medikation-medication-rezeptur.md), [MedicationAdministration/mii-exa-medikation-medication-administration](MedicationAdministration-mii-exa-medikation-medication-administration.md), [MedicationRequest/mii-exa-medikation-medication-request-caelyx](MedicationRequest-mii-exa-medikation-medication-request-caelyx.md), [MedicationStatement/mii-exa-medikation-medication-statement](MedicationStatement-mii-exa-medikation-medication-statement.md), [MedicationStatement/mii-exa-medikation-medication-statement-caelyx](MedicationStatement-mii-exa-medikation-medication-statement-caelyx.md), [MedicationStatement/mii-exa-medikation-medication-statement-concor](MedicationStatement-mii-exa-medikation-medication-statement-concor.md), [MedicationStatement/mii-exa-medikation-medication-statement-ibuprofen](MedicationStatement-mii-exa-medikation-medication-statement-ibuprofen.md), [MedicationStatement/mii-exa-medikation-medication-statement-intravenous-use](MedicationStatement-mii-exa-medikation-medication-statement-intravenous-use.md), [MedicationStatement/mii-exa-medikation-medication-statement-offset](MedicationStatement-mii-exa-medikation-medication-statement-offset.md), [MedicationStatement/mii-exa-medikation-medication-statement-periodisches-intervall](MedicationStatement-mii-exa-medikation-medication-statement-periodisches-intervall.md) and [MedicationStatement/mii-exa-medikation-medication-statement-zopiclon](MedicationStatement-mii-exa-medikation-medication-statement-zopiclon.md)
 
 
 * This artifact includes content from Anatomical Therapeutic Chemical (ATC) classification system. ATC codes are copyright World Health Organization (WHO) Collaborating Centre for Drug Statistics Methodology. Terms & Conditions in https://www.whocc.no/use_of_atc_ddd/
@@ -73,9 +79,9 @@ This publication includes IP covered under the following statements.
 
 * This material derives from the HL7 Terminology (THO). THO is copyright ©1989+ Health Level Seven International and is made available under the CC0 designation. For more licensing information see: [https://terminology.hl7.org/license.html](https://terminology.hl7.org/license.html)
 
-* [Example Use Codes for List](http://terminology.hl7.org/7.3.0/CodeSystem-list-example-use-codes.html): [List/mii-exa-medikation-list-admission](List-mii-exa-medikation-list-admission.md), [List/mii-exa-medikation-medikationsliste-aktuelle-therapie](List-mii-exa-medikation-medikationsliste-aktuelle-therapie.md), [List/mii-exa-medikation-medikationsliste-aufnahmemedikation](List-mii-exa-medikation-medikationsliste-aufnahmemedikation.md) and [MII_PR_Medikation_Medikationsliste](StructureDefinition-mii-pr-medikation-medikationsliste.md)
-* [ActCode](http://terminology.hl7.org/7.3.0/CodeSystem-v3-ActCode.html): [Encounter/mii-exa-medikation-einrichtungskontakt](Encounter-mii-exa-medikation-einrichtungskontakt.md)
-* [ActReason](http://terminology.hl7.org/7.3.0/CodeSystem-v3-ActReason.html): [Encounter/mii-exa-medikation-einrichtungskontakt](Encounter-mii-exa-medikation-einrichtungskontakt.md), [List/mii-exa-medikation-list-admission](List-mii-exa-medikation-list-admission.md)... Show 25 more, [List/mii-exa-medikation-medikationsliste-aktuelle-therapie](List-mii-exa-medikation-medikationsliste-aktuelle-therapie.md), [List/mii-exa-medikation-medikationsliste-aufnahmemedikation](List-mii-exa-medikation-medikationsliste-aufnahmemedikation.md), [Medication/mii-exa-medikation-medication-ass-100](Medication-mii-exa-medikation-medication-ass-100.md), [Medication/mii-exa-medikation-medication-caelyx](Medication-mii-exa-medikation-medication-caelyx.md), [Medication/mii-exa-medikation-medication-calcium](Medication-mii-exa-medikation-medication-calcium.md), [Medication/mii-exa-medikation-medication-dolomo](Medication-mii-exa-medikation-medication-dolomo.md), [Medication/mii-exa-medikation-medication-dolomo-nacht](Medication-mii-exa-medikation-medication-dolomo-nacht.md), [Medication/mii-exa-medikation-medication-dolomo-tag](Medication-mii-exa-medikation-medication-dolomo-tag.md), [Medication/mii-exa-medikation-medication-glucoseloesung](Medication-mii-exa-medikation-medication-glucoseloesung.md), [Medication/mii-exa-medikation-medication-propofol](Medication-mii-exa-medikation-medication-propofol.md), [Medication/mii-exa-medikation-medication-rezeptur](Medication-mii-exa-medikation-medication-rezeptur.md), [Medication/mii-exa-medikation-medication-thiotepa](Medication-mii-exa-medikation-medication-thiotepa.md), [MedicationAdministration/mii-exa-medikation-medication-administration](MedicationAdministration-mii-exa-medikation-medication-administration.md), [MedicationRequest/mii-exa-medikation-medication-request-caelyx](MedicationRequest-mii-exa-medikation-medication-request-caelyx.md), [MedicationStatement/mii-exa-medikation-medication-statement](MedicationStatement-mii-exa-medikation-medication-statement.md), [MedicationStatement/mii-exa-medikation-medication-statement-caelyx](MedicationStatement-mii-exa-medikation-medication-statement-caelyx.md), [MedicationStatement/mii-exa-medikation-medication-statement-concor](MedicationStatement-mii-exa-medikation-medication-statement-concor.md), [MedicationStatement/mii-exa-medikation-medication-statement-hct](MedicationStatement-mii-exa-medikation-medication-statement-hct.md), [MedicationStatement/mii-exa-medikation-medication-statement-ibuprofen](MedicationStatement-mii-exa-medikation-medication-statement-ibuprofen.md), [MedicationStatement/mii-exa-medikation-medication-statement-intravenous-use](MedicationStatement-mii-exa-medikation-medication-statement-intravenous-use.md), [MedicationStatement/mii-exa-medikation-medication-statement-offset](MedicationStatement-mii-exa-medikation-medication-statement-offset.md), [MedicationStatement/mii-exa-medikation-medication-statement-periodisches-intervall](MedicationStatement-mii-exa-medikation-medication-statement-periodisches-intervall.md), [MedicationStatement/mii-exa-medikation-medication-statement-zopiclon](MedicationStatement-mii-exa-medikation-medication-statement-zopiclon.md), [Patient/mii-exa-medikation-patient](Patient-mii-exa-medikation-patient.md) and [Procedure/mii-exa-medikation-procedure-thiotepa](Procedure-mii-exa-medikation-procedure-thiotepa.md)
+* [Example Use Codes for List](http://terminology.hl7.org/7.5.0/CodeSystem-list-example-use-codes.html): [List/mii-exa-medikation-list-admission](List-mii-exa-medikation-list-admission.md), [List/mii-exa-medikation-medikationsliste-aktuelle-therapie](List-mii-exa-medikation-medikationsliste-aktuelle-therapie.md), [List/mii-exa-medikation-medikationsliste-aufnahmemedikation](List-mii-exa-medikation-medikationsliste-aufnahmemedikation.md) and [MII_PR_Medikation_Medikationsliste](StructureDefinition-mii-pr-medikation-medikationsliste.md)
+* [ActCode](http://terminology.hl7.org/7.5.0/CodeSystem-v3-ActCode.html): [Encounter/mii-exa-medikation-einrichtungskontakt](Encounter-mii-exa-medikation-einrichtungskontakt.md)
+* [ActReason](http://terminology.hl7.org/7.5.0/CodeSystem-v3-ActReason.html): [Encounter/mii-exa-medikation-einrichtungskontakt](Encounter-mii-exa-medikation-einrichtungskontakt.md), [List/mii-exa-medikation-list-admission](List-mii-exa-medikation-list-admission.md)... Show 25 more, [List/mii-exa-medikation-medikationsliste-aktuelle-therapie](List-mii-exa-medikation-medikationsliste-aktuelle-therapie.md), [List/mii-exa-medikation-medikationsliste-aufnahmemedikation](List-mii-exa-medikation-medikationsliste-aufnahmemedikation.md), [Medication/mii-exa-medikation-medication-ass-100](Medication-mii-exa-medikation-medication-ass-100.md), [Medication/mii-exa-medikation-medication-caelyx](Medication-mii-exa-medikation-medication-caelyx.md), [Medication/mii-exa-medikation-medication-calcium](Medication-mii-exa-medikation-medication-calcium.md), [Medication/mii-exa-medikation-medication-dolomo](Medication-mii-exa-medikation-medication-dolomo.md), [Medication/mii-exa-medikation-medication-dolomo-nacht](Medication-mii-exa-medikation-medication-dolomo-nacht.md), [Medication/mii-exa-medikation-medication-dolomo-tag](Medication-mii-exa-medikation-medication-dolomo-tag.md), [Medication/mii-exa-medikation-medication-glucoseloesung](Medication-mii-exa-medikation-medication-glucoseloesung.md), [Medication/mii-exa-medikation-medication-propofol](Medication-mii-exa-medikation-medication-propofol.md), [Medication/mii-exa-medikation-medication-rezeptur](Medication-mii-exa-medikation-medication-rezeptur.md), [Medication/mii-exa-medikation-medication-thiotepa](Medication-mii-exa-medikation-medication-thiotepa.md), [MedicationAdministration/mii-exa-medikation-medication-administration](MedicationAdministration-mii-exa-medikation-medication-administration.md), [MedicationRequest/mii-exa-medikation-medication-request-caelyx](MedicationRequest-mii-exa-medikation-medication-request-caelyx.md), [MedicationStatement/mii-exa-medikation-medication-statement](MedicationStatement-mii-exa-medikation-medication-statement.md), [MedicationStatement/mii-exa-medikation-medication-statement-caelyx](MedicationStatement-mii-exa-medikation-medication-statement-caelyx.md), [MedicationStatement/mii-exa-medikation-medication-statement-concor](MedicationStatement-mii-exa-medikation-medication-statement-concor.md), [MedicationStatement/mii-exa-medikation-medication-statement-hct](MedicationStatement-mii-exa-medikation-medication-statement-hct.md), [MedicationStatement/mii-exa-medikation-medication-statement-ibuprofen](MedicationStatement-mii-exa-medikation-medication-statement-ibuprofen.md), [MedicationStatement/mii-exa-medikation-medication-statement-intravenous-use](MedicationStatement-mii-exa-medikation-medication-statement-intravenous-use.md), [MedicationStatement/mii-exa-medikation-medication-statement-offset](MedicationStatement-mii-exa-medikation-medication-statement-offset.md), [MedicationStatement/mii-exa-medikation-medication-statement-periodisches-intervall](MedicationStatement-mii-exa-medikation-medication-statement-periodisches-intervall.md), [MedicationStatement/mii-exa-medikation-medication-statement-zopiclon](MedicationStatement-mii-exa-medikation-medication-statement-zopiclon.md), [Patient/mii-exa-medikation-patient](Patient-mii-exa-medikation-patient.md) and [Procedure/mii-exa-medikation-procedure-thiotepa](Procedure-mii-exa-medikation-procedure-thiotepa.md)
 
 
 * Unless otherwise noted, the contents of the FDA website (www.fda.gov) — both text and graphics — are not copyrighted. They are in the public domain and may be republished, reprinted and otherwise used freely by anyone without the need to obtain permission from FDA. Credit to the U.S. Food and Drug Administration as the source is appreciated but not required.
@@ -285,7 +291,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
   },
   {
     "id" : "de_ihe_d_terminology",
-    "uri" : "http://fhir.de/packages/de.ihe-d.terminology",
+    "uri" : "http://fhir.de/packages/de.ihe-d.terminology/ImplementationGuide/de.ihe-d.terminology",
     "packageId" : "de.ihe-d.terminology",
     "version" : "3.0.1"
   },
@@ -323,13 +329,13 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
     "id" : "hl7_terminology_r4",
     "uri" : "http://terminology.hl7.org/ImplementationGuide/hl7.terminology",
     "packageId" : "hl7.terminology.r4",
-    "version" : "7.3.0"
+    "version" : "7.5.0"
   },
   {
     "id" : "hl7_fhir_uv_extensions_r4",
     "uri" : "http://hl7.org/fhir/extensions/ImplementationGuide/hl7.fhir.uv.extensions",
     "packageId" : "hl7.fhir.uv.extensions.r4",
-    "version" : "5.3.0"
+    "version" : "5.4.1"
   }],
   "definition" : {
     "extension" : [{
@@ -1006,6 +1012,22 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
     {
       "extension" : [{
         "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "ConceptMap"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "ConceptMap-mii-cm-medikation-wirkstofftyp.html"
+      }],
+      "reference" : {
+        "reference" : "ConceptMap/mii-cm-medikation-wirkstofftyp"
+      },
+      "name" : "MII CM Medikation Wirkstofftyp",
+      "description" : "Abbildung der veralteten MII-Wirkstofftypen auf das CodeSystem WirkstofftypCS der deutschen Basisprofile (de.basisprofil.r4).",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
         "valueString" : "CapabilityStatement"
       },
       {
@@ -1144,7 +1166,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "StructureDefinition/mii-pr-medikation-medication"
       },
       "name" : "MII PR Medikation Medication",
-      "description" : "Dieses Profil beschreibt die Medikation, die angesetzt, geplant oder verabreicht wird. Es kann sich um ein Fertigarzneimittel oder eine Rezeptur handeln. Auch die Angabe nur des Wirkstoffes ist möglich. Die Angabe mindestens eines Wirkstoffes wird verlangt.",
+      "description" : "Dieses Profil beschreibt die Medikation, die angesetzt, geplant oder verabreicht wird. Es kann sich um ein Fertigarzneimittel oder eine Rezeptur handeln. Auch die Angabe nur des Wirkstoffes ist möglich. Die Medikation MUSS über einen Code oder mindestens einen Bestandteil identifiziert werden; die Angabe des Wirkstoffes SOLL erfolgen.",
       "exampleBoolean" : false
     },
     {
@@ -1752,6 +1774,24 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
               {
                 "url" : "content",
                 "valueString" : "UML-Diagramme"
+              }],
+              "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+            }]
+          },
+          "generation" : "markdown"
+        },
+        {
+          "nameUrl" : "medication-process.html",
+          "title" : "Medication Process",
+          "_title" : {
+            "extension" : [{
+              "extension" : [{
+                "url" : "lang",
+                "valueCode" : "de"
+              },
+              {
+                "url" : "content",
+                "valueString" : "Medikationsprozess"
               }],
               "url" : "http://hl7.org/fhir/StructureDefinition/translation"
             }]

@@ -215,6 +215,7 @@
       <!-- link-only entry: Logical-Models section of the Artifacts Summary (see header note) -->
       <li><a href="logical-models.html">Datasets and Descriptions</a></li>
       <li><a href="uml-diagrams.html">UML Diagrams</a></li>
+      <li><a href="medication-process.html">Medication Process</a></li>
     </ul>
   </li>
   <li class="dropdown">
@@ -335,6 +336,75 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 <h3 id="release-notes">Release notes</h3>
 
+<p><strong>Version 2027.0.0</strong> — unreleased</p>
+
+<!-- From 2027.0.0 on, every bullet starts with a link to the affected artifact(s). -->
+
+<p>Changes from the ballot reconciliation of 2027.0.0-ballot:</p>
+
+<ul>
+  <li><code class="language-plaintext highlighter-rouge">Changed</code>: <a href="StructureDefinition-mii-pr-medikation-medication.html">MII PR Medikation Medication</a> — <code class="language-plaintext highlighter-rouge">Medication.ingredient</code> is optional (<code class="language-plaintext highlighter-rouge">1..*</code> → <code class="language-plaintext highlighter-rouge">0..*</code>), so a finished
+medicinal product coded only by PZN or ATC conforms without a placeholder ingredient.
+The new invariant <code class="language-plaintext highlighter-rouge">mii-med-1</code> requires a <code class="language-plaintext highlighter-rouge">code</code> or at least one <code class="language-plaintext highlighter-rouge">ingredient</code>
+(<a href="https://hl7germany.atlassian.net/browse/HDB-980">HDB-980</a>,
+<a href="https://hl7germany.atlassian.net/browse/HDB-1038">HDB-1038</a>).</li>
+  <li><code class="language-plaintext highlighter-rouge">Changed</code>: <a href="StructureDefinition-mii-pr-medikation-medication-request.html">MII PR Medikation MedicationRequest</a> — <code class="language-plaintext highlighter-rouge">MedicationRequest.doNotPerform</code> is allowed and Must Support
+(<code class="language-plaintext highlighter-rouge">0..0</code> → <code class="language-plaintext highlighter-rouge">0..1</code>), as in ISiK stage 6, so ISiK requests carrying it conform
+(<a href="https://hl7germany.atlassian.net/browse/HDB-984">HDB-984</a>).</li>
+  <li><code class="language-plaintext highlighter-rouge">Changed</code>: <a href="StructureDefinition-mii-pr-medikation-medication.html">MII PR Medikation Medication</a> — <code class="language-plaintext highlighter-rouge">Medication.status</code> is Must Support, with guidance that <code class="language-plaintext highlighter-rouge">inactive</code>
+and <code class="language-plaintext highlighter-rouge">entered-in-error</code> must be evaluated. Unlike ISiK stage 6 it stays optional (<code class="language-plaintext highlighter-rouge">0..1</code>)
+(<a href="https://hl7germany.atlassian.net/browse/HDB-982">HDB-982</a>).</li>
+  <li><code class="language-plaintext highlighter-rouge">Changed</code>: <a href="StructureDefinition-mii-pr-medikation-medication-administration.html">MII PR Medikation MedicationAdministration</a> — <strong>breaking:</strong> <code class="language-plaintext highlighter-rouge">MedicationAdministration.dosage.dose</code> is bound
+(<em>required</em>) to <code class="language-plaintext highlighter-rouge">DosageDoseQuantityDE</code>, the binding MedicationRequest and
+MedicationStatement already use via <code class="language-plaintext highlighter-rouge">DosageDE</code>. Doses in other units become invalid
+(<a href="https://hl7germany.atlassian.net/browse/HDB-967">HDB-967</a>).</li>
+  <li><code class="language-plaintext highlighter-rouge">Deprecated</code>: <a href="StructureDefinition-mii-pr-medikation-medication.html">MII PR Medikation Medication</a>, <a href="StructureDefinition-mii-ex-medikation-wirkstofftyp.html">MII EX Medikation Wirkstofftyp</a> — the ingredient type uses the Basisprofil DE extension
+<code class="language-plaintext highlighter-rouge">WirkstofftypEX</code> (codes from <code class="language-plaintext highlighter-rouge">WirkstofftypCS</code>), as ISiK does. The MII extension, value set and
+code system stay in the guide, are deprecated and will be retired in a later release; the
+invariant <code class="language-plaintext highlighter-rouge">mii-med-2</code> warns when the MII extension is used. The new ConceptMap
+<a href="ConceptMap-mii-cm-medikation-wirkstofftyp.html">MII CM Medikation Wirkstofftyp</a> maps the MII codes to <code class="language-plaintext highlighter-rouge">WirkstofftypCS</code>. Examples updated
+(<a href="https://hl7germany.atlassian.net/browse/HDB-983">HDB-983</a>).</li>
+  <li><code class="language-plaintext highlighter-rouge">Added</code>: <a href="StructureDefinition-mii-pr-medikation-medication-administration.html">MII PR Medikation MedicationAdministration</a> — guidance that <code class="language-plaintext highlighter-rouge">effective[x]</code> SHOULD be given to the second, as best
+practice following ISiK stage 6; coarser values stay valid. MedicationStatement is unchanged
+(<a href="https://hl7germany.atlassian.net/browse/HDB-985">HDB-985</a>).</li>
+  <li><code class="language-plaintext highlighter-rouge">Added</code>: <a href="StructureDefinition-mii-pr-medikation-medication-statement.html">MII PR Medikation MedicationStatement</a>, <a href="StructureDefinition-mii-pr-medikation-medication-administration.html">MII PR Medikation MedicationAdministration</a> — best practice from ISiK stage 6 for pausing a medication: several
+resources instead of overwriting one. The status of the first resource after a
+continuation is an open question with one current implementation described; input welcome
+(<a href="https://hl7germany.atlassian.net/browse/HDB-979">HDB-979</a>).</li>
+  <li><code class="language-plaintext highlighter-rouge">Changed</code>: <a href="StructureDefinition-mii-pr-medikation-medication-request.html">MII PR Medikation MedicationRequest</a>, <a href="StructureDefinition-mii-pr-medikation-medication-statement.html">MII PR Medikation MedicationStatement</a>, <a href="StructureDefinition-mii-pr-medikation-medication-administration.html">MII PR Medikation MedicationAdministration</a> — combination packages: orders, statements and administrations MUST
+reference the component (sub-<code class="language-plaintext highlighter-rouge">Medication</code>), not only the package. A PZN order of a package is
+represented by a package request plus one request per component (<code class="language-plaintext highlighter-rouge">basedOn</code>); see the home page
+(<a href="https://hl7germany.atlassian.net/browse/HDB-986">HDB-986</a>).</li>
+  <li><code class="language-plaintext highlighter-rouge">Changed</code>: <a href="uml-diagrams.html">UML diagrams</a>, <a href="StructureDefinition-mii-lm-medikation.html">MII LM Medikation</a> — the UML class diagram and the
+logical model show <code class="language-plaintext highlighter-rouge">Bestandteil</code> as optional (<code class="language-plaintext highlighter-rouge">1..*</code> → <code class="language-plaintext highlighter-rouge">0..*</code>), in line with the Medication
+profile. The diagram is now rendered from the PlantUML source <code class="language-plaintext highlighter-rouge">Medikation_v2.0.puml</code>, which
+replaces the former StarUML image with the same classes and layout
+(<a href="https://hl7germany.atlassian.net/browse/HDB-980">HDB-980</a>,
+<a href="https://hl7germany.atlassian.net/browse/HDB-1038">HDB-1038</a>).</li>
+</ul>
+
+<p>Further changes:</p>
+
+<ul>
+  <li><code class="language-plaintext highlighter-rouge">Added</code>: <a href="medication-process.html">Medication Process</a> — a new guidance page that follows one
+hospital stay from admission to discharge and shows when to use List, MedicationStatement,
+MedicationRequest and MedicationAdministration and how they reference each other. Two
+figures (the stay as swimlanes, and an order change via <code class="language-plaintext highlighter-rouge">priorPrescription</code>) and a
+"which resource for what" table; the draw.io source is in <code class="language-plaintext highlighter-rouge">input/images-source/</code>.</li>
+  <li><code class="language-plaintext highlighter-rouge">Fixed</code>: example MedicationStatements <a href="MedicationStatement-mii-exa-medikation-medication-statement-periodisches-intervall.html">Marcumar</a>, <a href="MedicationStatement-mii-exa-medikation-medication-statement-concor.html">Concor</a>, <a href="MedicationStatement-mii-exa-medikation-medication-statement-zopiclon.html">Zopiclon</a> — dosages now follow the
+timing schemes of the Medication IG DE. The weekday example uses <code class="language-plaintext highlighter-rouge">periodUnit</code> <code class="language-plaintext highlighter-rouge">wk</code> with
+<code class="language-plaintext highlighter-rouge">frequency</code> = days × times of day (Mon/Wed/Fri in the evening); the four-slot examples
+(1-0-0-0, 0-0-0-1) give only the times of day with a dose instead of separate dosages with
+dose 0.</li>
+  <li><code class="language-plaintext highlighter-rouge">Fixed</code>: <a href="ImplementationGuide-mii-ig-medikation.html">ImplementationGuide</a> — the dependency on
+<code class="language-plaintext highlighter-rouge">de.ihe-d.terminology</code> now carries an <code class="language-plaintext highlighter-rouge">ImplementationGuide</code> uri. The package ships no
+ImplementationGuide resource, so the generated uri was the bare package canonical, which the
+IG Publisher reports as an error (<code class="language-plaintext highlighter-rouge">IG_DEPENDENCY_DIRECT</code>).</li>
+  <li><code class="language-plaintext highlighter-rouge">Changed</code>: <a href="ImplementationGuide-mii-ig-medikation.html">ImplementationGuide</a> — dependencies
+<code class="language-plaintext highlighter-rouge">hl7.terminology.r4</code> 7.3.0 → 7.5.0 and <code class="language-plaintext highlighter-rouge">hl7.fhir.uv.extensions.r4</code> 5.3.0 → 5.4.1, in line with
+the MII meta module. Extensions Pack 5.4.x depends on THO 7.5.0, so both pins move together.</li>
+</ul>
+
 <p><strong>Version 2027.0.0-ballot</strong> — 2026-09-11</p>
 
 <ul>
@@ -433,7 +503,7 @@ rc1 and rc2 failed in the release tooling, rc3 predates the corrections above.</
 
           IG © 2019+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.netzwerk-universitaetsmedizin.de">NUM-DIZ</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.medikation#2027.0.0-ballot based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
-          Generated <span title="Mon, Nov 30, 2026 08:54+0000">2026-11-30</span>
+          Generated <span title="Thu, Dec 10, 2026 10:50+0000">2026-12-10</span>
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
             <!-- Branding override for the fhir2.base.template footer fragment.

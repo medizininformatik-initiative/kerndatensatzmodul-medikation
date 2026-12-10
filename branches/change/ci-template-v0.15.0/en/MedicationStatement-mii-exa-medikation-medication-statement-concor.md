@@ -14,7 +14,7 @@
 
 Profile: [MII PR Medikation MedicationStatement](StructureDefinition-mii-pr-medikation-medication-statement.md) version: 2027.0.0-ballot
 
-Security Label: [test health data (Details: ActReason code HTEST = 'test health data')](http://terminology.hl7.org/7.3.0/CodeSystem-v3-ActReason.html)
+Security Label: [test health data (Details: ActReason code HTEST = 'test health data')](http://terminology.hl7.org/7.5.0/CodeSystem-v3-ActReason.html)
 
 **status**: Intended
 
@@ -32,36 +32,6 @@ Security Label: [test health data (Details: ActReason code HTEST = 'test health 
 | :--- | :--- |
 | - | **Dose[x]** |
 | * | 1 Tablette (Details: UCUM code1 = '1') |
-
-
-> **dosage****timing**: Noon, Once per 1 day
-
-### DoseAndRates
-
-| | |
-| :--- | :--- |
-| - | **Dose[x]** |
-| * | 0 Tablette (Details: UCUM code1 = '1') |
-
-
-> **dosage****timing**: Evening, Once per 1 day
-
-### DoseAndRates
-
-| | |
-| :--- | :--- |
-| - | **Dose[x]** |
-| * | 0 Tablette (Details: UCUM code1 = '1') |
-
-
-> **dosage****timing**: Night, Once per 1 day
-
-### DoseAndRates
-
-| | |
-| :--- | :--- |
-| - | **Dose[x]** |
-| * | 0 Tablette (Details: UCUM code1 = '1') |
 
 
 
@@ -107,60 +77,6 @@ Security Label: [test health data (Details: ActReason code HTEST = 'test health 
     "doseAndRate" : [{
       "doseQuantity" : {
         "value" : 1,
-        "unit" : "Tablette",
-        "system" : "http://unitsofmeasure.org",
-        "code" : "1"
-      }
-    }]
-  },
-  {
-    "timing" : {
-      "repeat" : {
-        "frequency" : 1,
-        "period" : 1,
-        "periodUnit" : "d",
-        "when" : ["NOON"]
-      }
-    },
-    "doseAndRate" : [{
-      "doseQuantity" : {
-        "value" : 0,
-        "unit" : "Tablette",
-        "system" : "http://unitsofmeasure.org",
-        "code" : "1"
-      }
-    }]
-  },
-  {
-    "timing" : {
-      "repeat" : {
-        "frequency" : 1,
-        "period" : 1,
-        "periodUnit" : "d",
-        "when" : ["EVE"]
-      }
-    },
-    "doseAndRate" : [{
-      "doseQuantity" : {
-        "value" : 0,
-        "unit" : "Tablette",
-        "system" : "http://unitsofmeasure.org",
-        "code" : "1"
-      }
-    }]
-  },
-  {
-    "timing" : {
-      "repeat" : {
-        "frequency" : 1,
-        "period" : 1,
-        "periodUnit" : "d",
-        "when" : ["NIGHT"]
-      }
-    },
-    "doseAndRate" : [{
-      "doseQuantity" : {
-        "value" : 0,
         "unit" : "Tablette",
         "system" : "http://unitsofmeasure.org",
         "code" : "1"

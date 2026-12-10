@@ -182,7 +182,7 @@
   },
   {
     "id" : "de_ihe_d_terminology",
-    "uri" : "http://fhir.de/packages/de.ihe-d.terminology",
+    "uri" : "http://fhir.de/packages/de.ihe-d.terminology/ImplementationGuide/de.ihe-d.terminology",
     "packageId" : "de.ihe-d.terminology",
     "version" : "3.0.1"
   },
@@ -220,13 +220,13 @@
     "id" : "hl7_terminology_r4",
     "uri" : "http://terminology.hl7.org/ImplementationGuide/hl7.terminology",
     "packageId" : "hl7.terminology.r4",
-    "version" : "7.3.0"
+    "version" : "7.5.0"
   },
   {
     "id" : "hl7_fhir_uv_extensions_r4",
     "uri" : "http://hl7.org/fhir/extensions/ImplementationGuide/hl7.fhir.uv.extensions",
     "packageId" : "hl7.fhir.uv.extensions.r4",
-    "version" : "5.3.0"
+    "version" : "5.4.1"
   }],
   "definition" : {
     "extension" : [{
@@ -891,6 +891,18 @@
     {
       "extension" : [{
         "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "ConceptMap"
+      }],
+      "reference" : {
+        "reference" : "ConceptMap/mii-cm-medikation-wirkstofftyp"
+      },
+      "name" : "MII CM Medikation Wirkstofftyp",
+      "description" : "Abbildung der veralteten MII-Wirkstofftypen auf das CodeSystem WirkstofftypCS der deutschen Basisprofile (de.basisprofil.r4).",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
         "valueString" : "CapabilityStatement"
       }],
       "reference" : {
@@ -993,7 +1005,7 @@
         "reference" : "StructureDefinition/mii-pr-medikation-medication"
       },
       "name" : "MII PR Medikation Medication",
-      "description" : "Dieses Profil beschreibt die Medikation, die angesetzt, geplant oder verabreicht wird. Es kann sich um ein Fertigarzneimittel oder eine Rezeptur handeln. Auch die Angabe nur des Wirkstoffes ist möglich. Die Angabe mindestens eines Wirkstoffes wird verlangt.",
+      "description" : "Dieses Profil beschreibt die Medikation, die angesetzt, geplant oder verabreicht wird. Es kann sich um ein Fertigarzneimittel oder eine Rezeptur handeln. Auch die Angabe nur des Wirkstoffes ist möglich. Die Medikation MUSS über einen Code oder mindestens einen Bestandteil identifiziert werden; die Angabe des Wirkstoffes SOLL erfolgen.",
       "exampleBoolean" : false
     },
     {
@@ -1395,6 +1407,11 @@
         {
           "nameUrl" : "uml-diagrams.html",
           "title" : "UML-Diagramme",
+          "generation" : "markdown"
+        },
+        {
+          "nameUrl" : "medication-process.html",
+          "title" : "Medikationsprozess",
           "generation" : "markdown"
         }]
       },

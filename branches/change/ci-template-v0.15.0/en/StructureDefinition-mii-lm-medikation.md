@@ -333,7 +333,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-medikation
       "short" : "Bestandteil",
       "definition" : "Aktiver oder nicht-aktiver Inhaltsstoff. Identifiziert einen bestimmten Bestandteil der Medikation.",
       "comment" : "FHIR-Mapping: Medication.ingredient",
-      "min" : 1,
+      "min" : 0,
       "max" : "*",
       "type" : [{
         "code" : "BackboneElement"

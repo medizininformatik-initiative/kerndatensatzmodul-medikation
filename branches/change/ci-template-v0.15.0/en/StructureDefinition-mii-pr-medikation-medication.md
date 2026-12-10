@@ -14,6 +14,20 @@
  
 The profile describes a prepackaged drug or formulation. 
 
+### Identifying the medication
+
+A **Medication** MUST carry a `code` or at least one `ingredient` (invariant `mii-med-1`). The active ingredient SHOULD be given.
+
+Since version 2027.0.0, `Medication.ingredient` is optional (previously `1..*`). This follows the [ISiK Medikament profile of ISiK stage 6 (6.0.0)](https://gematik.github.io/spec-ISiK-Basismodul/main-stufe-6/ISiK-Medikation/en/StructureDefinition-ISiKMedikament.html), which likewise requires only a code or an ingredient (invariant `isik-med-1`, `code.exists() or ingredient.exists()`). A finished medicinal product that an ISiK 6 system codes only by PZN or ATC therefore conforms to this profile as delivered; the earlier workaround of an `ingredient` carrying only a `data-absent-reason` extension is no longer needed. Consumers MUST NOT assume that `ingredient` is present.
+
+### Status
+
+Since version 2027.0.0, `Medication.status` is Must Support. `status` is a modifier element: `inactive` and `entered-in-error` change the meaning of the resource, so receiving systems MUST evaluate it. The [ISiK Medikament profile of ISiK stage 6 (6.0.0)](https://gematik.github.io/spec-ISiK-Basismodul/main-stufe-6/ISiK-Medikation/en/StructureDefinition-ISiKMedikament.html) also requires `status` (`1..1`). This profile deliberately keeps it optional (`0..1`), so that existing MII data without a `status` stays valid; ISiK data conforms either way.
+
+### Ingredient type
+
+Since version 2027.0.0, the ingredient type (`IN`, `PIN`, `MIN`) is recorded with the extension [WirkstofftypEX](https://simplifier.net/packages/de.basisprofil.r4/1.6.0/files/3644264) from the German base profiles, as in [ISiK stage 6](https://gematik.github.io/spec-ISiK-Basismodul/main-stufe-6/ISiK-Medikation/en/StructureDefinition-ISiKMedikament.html); the slice `Medication.ingredient.extension:Wirkstofftyp` now uses it. The MII extension [Wirkstofftyp](StructureDefinition-mii-ex-medikation-wirkstofftyp.md) is deprecated: it is still accepted, but the invariant `mii-med-2` warns when it is used and advises replacing it. Both extensions use the same codes, so data converts by changing the extension URL and the code system (`http://fhir.de/CodeSystem/WirkstofftypCS`); the ConceptMap [MII CM Medikation Wirkstofftyp](ConceptMap-mii-cm-medikation-wirkstofftyp.md) records this one-to-one mapping.
+
 **Usages:**
 
 * Refer to this Profile: [MII PR Medikation MedicationAdministration](StructureDefinition-mii-pr-medikation-medication-administration.md), [MII PR Medikation MedicationRequest](StructureDefinition-mii-pr-medikation-medication-request.md), [MII PR Medikation MedicationStatement](StructureDefinition-mii-pr-medikation-medication-statement.md) and [MII PR Medikation Medication](StructureDefinition-mii-pr-medikation-medication.md)
@@ -235,7 +249,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-medikation
       "value" : "https://www.netzwerk-universitaetsmedizin.de"
     }]
   }],
-  "description" : "Dieses Profil beschreibt die Medikation, die angesetzt, geplant oder verabreicht wird. Es kann sich um ein Fertigarzneimittel oder eine Rezeptur handeln. Auch die Angabe nur des Wirkstoffes ist möglich. Die Angabe mindestens eines Wirkstoffes wird verlangt.",
+  "description" : "Dieses Profil beschreibt die Medikation, die angesetzt, geplant oder verabreicht wird. Es kann sich um ein Fertigarzneimittel oder eine Rezeptur handeln. Auch die Angabe nur des Wirkstoffes ist möglich. Die Medikation MUSS über einen Code oder mindestens einen Bestandteil identifiziert werden; die Angabe des Wirkstoffes SOLL erfolgen.",
   "_description" : {
     "extension" : [{
       "extension" : [{
@@ -281,7 +295,14 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-medikation
     "element" : [{
       "id" : "Medication",
       "path" : "Medication",
-      "comment" : "MI-I Medikation"
+      "comment" : "MI-I Medikation",
+      "constraint" : [{
+        "key" : "mii-med-1",
+        "severity" : "error",
+        "human" : "Medication must carry a code or at least one ingredient",
+        "expression" : "code.exists() or ingredient.exists()",
+        "source" : "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/Medication"
+      }]
     },
     {
       "id" : "Medication.id",
@@ -563,6 +584,39 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-medikation
       "mustSupport" : true
     },
     {
+      "id" : "Medication.status",
+      "path" : "Medication.status",
+      "short" : "Status",
+      "_short" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "en-US"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Status"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "comment" : "Modifier-Element: inactive und entered-in-error ändern die Bedeutung der Ressource und MÜSSEN von empfangenden Systemen ausgewertet werden. Abweichend von ISiK Stufe 6, wo status 1..1 ist, bleibt status optional.",
+      "_comment" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "en-US"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Modifier element: inactive and entered-in-error change the meaning of the resource and MUST be evaluated by receiving systems. Unlike ISiK stage 6, where status is 1..1, status stays optional."
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "mustSupport" : true
+    },
+    {
       "id" : "Medication.form",
       "path" : "Medication.form",
       "short" : "Darreichungsform",
@@ -664,7 +718,13 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-medikation
       "path" : "Medication.ingredient",
       "short" : "Bestandteil",
       "definition" : "Ein Bestandteil des Medikaments",
-      "min" : 1,
+      "constraint" : [{
+        "key" : "mii-med-2",
+        "severity" : "warning",
+        "human" : "The MII extension wirkstofftyp is deprecated and planned for retirement. Replace it with the Basisprofil DE extension http://fhir.de/StructureDefinition/WirkstofftypEX (codes from http://fhir.de/CodeSystem/WirkstofftypCS).",
+        "expression" : "extension.where(url = 'https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/wirkstofftyp').empty()",
+        "source" : "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/Medication"
+      }],
       "mustSupport" : true
     },
     {
@@ -687,7 +747,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-medikation
       "max" : "1",
       "type" : [{
         "code" : "Extension",
-        "profile" : ["https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/wirkstofftyp"]
+        "profile" : ["http://fhir.de/StructureDefinition/WirkstofftypEX"]
       }],
       "mustSupport" : true
     },

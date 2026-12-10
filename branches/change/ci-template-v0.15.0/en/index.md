@@ -58,6 +58,8 @@ Five sub-modules are available for documenting medication, according to their sc
 1. **Medication request**([MedicationRequest](http://hl7.org/fhir/R4/medicationrequest.html)) describes the ordering of a medication by clinical staff.
 1. **Medication administration**([MedicationAdministration](http://hl7.org/fhir/R4/medicationadministration.html)) describes an actual administration event of a medication by clinical staff.
 
+How these resources work together from admission to discharge, and when to use which, is shown on the page [Medication process](medication-process.md).
+
 #### Stating the unit "package"
 
 For medication information that demonstrably refers to whole packages via the PZN, the unit for the `Medication` instance is stated as follows:
@@ -85,6 +87,8 @@ For medication information that demonstrably refers to whole packages via the PZ
 ![](IG_Medikation_KDS_Kombinationspackungen.png)
 
 Combination packages can be represented straightforwardly by nesting `Medication` hierarchically, linking from `Item.reference` to other `Medication` instances. The "upper" `Medication` instance thus serves as the package hierarchy and as a container for the actual medication. It also carries the PZN of the combination package. The actual medication (the "sub-medication") is represented as a complete `Medication` instance — each without a PZN, with complete medication data including ASK and, where applicable, ATC.
+
+**Orders, statements and administrations of combination packages.** A MedicationRequest, MedicationStatement or MedicationAdministration MUST reference the component that is ordered, taken or administered, i.e. the sub-`Medication`; referencing only the "upper" combination-package `Medication` is not sufficient, because dose, dose form and timing differ between the components. If a combination package is ordered by its PZN, the order is represented by several MedicationRequests: one for the package, referencing the "upper" `Medication`, and one per component, referencing the sub-`Medication` and stating how that component is to be taken. The component requests reference the package request via `basedOn`. In hospital information systems a combination package is rarely ordered by its PZN; the component itself is usually the subject of the order or statement.
 
 #### Medication statement
 

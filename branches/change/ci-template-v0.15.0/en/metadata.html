@@ -215,6 +215,7 @@
       <!-- link-only entry: Logical-Models section of the Artifacts Summary (see header note) -->
       <li><a href="logical-models.html">Datasets and Descriptions</a></li>
       <li><a href="uml-diagrams.html">UML Diagrams</a></li>
+      <li><a href="medication-process.html">Medication Process</a></li>
     </ul>
   </li>
   <li class="dropdown">
@@ -456,61 +457,61 @@ and ends up in the generated <code class="language-plaintext highlighter-rouge">
       <td>Enforces the minimum ImplementationGuide metadata set and adds the post-publication metadata needed for distribution, repository inclusion, consumption and implementation.</td>
     </tr>
     <tr>
-      <td><a href="http://hl7.org/fhir/extensions/5.3.0/StructureDefinition-cqf-knowledgeCapability.html">CQF Knowledge Capability</a></td>
+      <td><a href="http://hl7.org/fhir/extensions/5.4.1/StructureDefinition-cqf-knowledgeCapability.html">CQF Knowledge Capability</a></td>
       <td>Artifact lifecycle; artifact conventions</td>
       <td><code class="language-plaintext highlighter-rouge">ImplementationGuide.extension</code> (<code class="language-plaintext highlighter-rouge">shareable</code>, <code class="language-plaintext highlighter-rouge">publishable</code>)</td>
       <td>Declares the knowledge capability of the artifact on resources that have no native <code class="language-plaintext highlighter-rouge">knowledgeCapability</code> element.</td>
     </tr>
     <tr>
-      <td><a href="http://hl7.org/fhir/extensions/5.3.0/StructureDefinition-artifact-purpose.html">Artifact Purpose</a></td>
+      <td><a href="http://hl7.org/fhir/extensions/5.4.1/StructureDefinition-artifact-purpose.html">Artifact Purpose</a></td>
       <td>Publishing; distribution</td>
       <td><code class="language-plaintext highlighter-rouge">ImplementationGuide.extension</code></td>
       <td>States why the artifact is needed and why it was designed as it is.</td>
     </tr>
     <tr>
-      <td><a href="http://hl7.org/fhir/extensions/5.3.0/StructureDefinition-artifact-usage.html">Artifact Usage</a></td>
+      <td><a href="http://hl7.org/fhir/extensions/5.4.1/StructureDefinition-artifact-usage.html">Artifact Usage</a></td>
       <td>Publishing; implementation</td>
       <td><code class="language-plaintext highlighter-rouge">ImplementationGuide.extension</code></td>
       <td>States how the artifact is to be used within the MII core dataset specification.</td>
     </tr>
     <tr>
-      <td><a href="http://hl7.org/fhir/extensions/5.3.0/StructureDefinition-artifact-topic.html">Artifact Topic</a></td>
+      <td><a href="http://hl7.org/fhir/extensions/5.4.1/StructureDefinition-artifact-topic.html">Artifact Topic</a></td>
       <td>Publishing; distribution</td>
       <td><code class="language-plaintext highlighter-rouge">ImplementationGuide.extension</code>, coded with the NCI Thesaurus</td>
       <td>Adds high-level content topics for filtering, searching and grouping.</td>
     </tr>
     <tr>
-      <td><a href="http://hl7.org/fhir/extensions/5.3.0/StructureDefinition-artifact-versionAlgorithm.html">Artifact Version Algorithm</a></td>
+      <td><a href="http://hl7.org/fhir/extensions/5.4.1/StructureDefinition-artifact-versionAlgorithm.html">Artifact Version Algorithm</a></td>
       <td>Artifact conventions; versioning</td>
       <td><code class="language-plaintext highlighter-rouge">ImplementationGuide.extension</code> (<code class="language-plaintext highlighter-rouge">semver</code>)</td>
       <td>Declares how versions are compared to determine which is more current.</td>
     </tr>
     <tr>
-      <td><a href="http://hl7.org/fhir/extensions/5.3.0/StructureDefinition-artifact-versionPolicy.html">Artifact Version Policy</a></td>
+      <td><a href="http://hl7.org/fhir/extensions/5.4.1/StructureDefinition-artifact-versionPolicy.html">Artifact Version Policy</a></td>
       <td>Artifact lifecycle; versioning</td>
       <td><code class="language-plaintext highlighter-rouge">ImplementationGuide.extension</code> (<code class="language-plaintext highlighter-rouge">package</code>)</td>
       <td>Declares that artifact versions are managed with the package version — a release can bump an artifact's version even when its content did not change.</td>
     </tr>
     <tr>
-      <td><a href="http://hl7.org/fhir/extensions/5.3.0/StructureDefinition-package-source.html">Package Source</a></td>
+      <td><a href="http://hl7.org/fhir/extensions/5.4.1/StructureDefinition-package-source.html">Package Source</a></td>
       <td>Version manifest; packaging; distribution</td>
       <td><code class="language-plaintext highlighter-rouge">ImplementationGuide.extension</code> (packageId, version, uri)</td>
       <td>Declares the package in which an artifact is defined, so evaluation environments resolve namespaces and dependencies in the intended scope.</td>
     </tr>
     <tr>
-      <td><a href="http://hl7.org/fhir/extensions/5.3.0/StructureDefinition-resource-approvalDate.html">Resource Approval Date</a></td>
+      <td><a href="http://hl7.org/fhir/extensions/5.4.1/StructureDefinition-resource-approvalDate.html">Resource Approval Date</a></td>
       <td>Artifact lifecycle; publishing; governance</td>
       <td><code class="language-plaintext highlighter-rouge">ImplementationGuide.extension</code> (<code class="language-plaintext highlighter-rouge">2026-09-02</code>)</td>
       <td>Records the date on which the publisher officially approved the content for use.</td>
     </tr>
     <tr>
-      <td><a href="http://hl7.org/fhir/extensions/5.3.0/StructureDefinition-resource-effectivePeriod.html">Resource Effective Period</a></td>
+      <td><a href="http://hl7.org/fhir/extensions/5.4.1/StructureDefinition-resource-effectivePeriod.html">Resource Effective Period</a></td>
       <td>Artifact lifecycle; publishing; implementation</td>
       <td><code class="language-plaintext highlighter-rouge">ImplementationGuide.extension</code> (start <code class="language-plaintext highlighter-rouge">2026</code>)</td>
       <td>Records the period during which the content is planned to be, or has been, effective.</td>
     </tr>
     <tr>
-      <td><a href="http://hl7.org/fhir/extensions/5.3.0/StructureDefinition-artifact-author.html">Artifact Author</a><br /><a href="http://hl7.org/fhir/extensions/5.3.0/StructureDefinition-artifact-editor.html">Artifact Editor</a><br /><a href="http://hl7.org/fhir/extensions/5.3.0/StructureDefinition-artifact-reviewer.html">Artifact Reviewer</a><br /><a href="http://hl7.org/fhir/extensions/5.3.0/StructureDefinition-artifact-endorser.html">Artifact Endorser</a></td>
+      <td><a href="http://hl7.org/fhir/extensions/5.4.1/StructureDefinition-artifact-author.html">Artifact Author</a><br /><a href="http://hl7.org/fhir/extensions/5.4.1/StructureDefinition-artifact-editor.html">Artifact Editor</a><br /><a href="http://hl7.org/fhir/extensions/5.4.1/StructureDefinition-artifact-reviewer.html">Artifact Reviewer</a><br /><a href="http://hl7.org/fhir/extensions/5.4.1/StructureDefinition-artifact-endorser.html">Artifact Endorser</a></td>
       <td>Publishing; governance; provenance</td>
       <td><code class="language-plaintext highlighter-rouge">ImplementationGuide.extension</code></td>
       <td>Records the author, the editor responsible for internal coherence, the reviewers, and the bodies that officially endorse the release. For a KDS module the editor, reviewers and endorsers are the governance bodies of the core-dataset process.</td>
@@ -522,9 +523,9 @@ and ends up in the generated <code class="language-plaintext highlighter-rouge">
 <code class="language-plaintext highlighter-rouge">sushi-config.yaml</code>:</p>
 
 <ul>
-  <li><a href="http://hl7.org/fhir/extensions/5.3.0/StructureDefinition-artifact-relatedArtifact.html">Artifact Related Artifact</a>
+  <li><a href="http://hl7.org/fhir/extensions/5.4.1/StructureDefinition-artifact-relatedArtifact.html">Artifact Related Artifact</a>
 — a literature citation for the module.</li>
-  <li><a href="http://hl7.org/fhir/extensions/5.3.0/StructureDefinition-cqf-expansionParameters.html">CQF Expansion Parameters</a>
+  <li><a href="http://hl7.org/fhir/extensions/5.4.1/StructureDefinition-cqf-expansionParameters.html">CQF Expansion Parameters</a>
 together with a
 <a href="https://hl7.org/fhir/uv/crmi/STU2/en/StructureDefinition-crmi-manifestparameters.html">CRMI Manifest Parameters</a>
 resource and the <code class="language-plaintext highlighter-rouge">path-expansion-params</code> / <code class="language-plaintext highlighter-rouge">pin-manifest</code> parameters.</li>
@@ -823,7 +824,7 @@ metadata.</p>
 
           IG © 2019+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.netzwerk-universitaetsmedizin.de">NUM-DIZ</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.medikation#2027.0.0-ballot based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
-          Generated <span title="Mon, Nov 30, 2026 08:54+0000">2026-11-30</span>
+          Generated <span title="Thu, Dec 10, 2026 10:50+0000">2026-12-10</span>
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
             <!-- Branding override for the fhir2.base.template footer fragment.

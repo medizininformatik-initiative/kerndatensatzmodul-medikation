@@ -110,6 +110,9 @@
     ]
   },
   "usage": {
+    "http://fhir.de/StructureDefinition/WirkstofftypEX": [
+      "Medication.ingredient"
+    ],
     "http://hl7.org/fhir/5.0/StructureDefinition/extension-MedicationRequest.renderedDosageInstruction": [
       "MedicationRequest"
     ],
@@ -119,6 +122,7 @@
     "http://hl7.org/fhir/StructureDefinition/artifact-author": [
       "CapabilityStatement",
       "CodeSystem",
+      "ConceptMap",
       "ImplementationGuide",
       "StructureDefinition",
       "ValueSet"
@@ -126,6 +130,7 @@
     "http://hl7.org/fhir/StructureDefinition/artifact-editor": [
       "CapabilityStatement",
       "CodeSystem",
+      "ConceptMap",
       "ImplementationGuide",
       "StructureDefinition",
       "ValueSet"
@@ -133,6 +138,7 @@
     "http://hl7.org/fhir/StructureDefinition/artifact-endorser": [
       "CapabilityStatement",
       "CodeSystem",
+      "ConceptMap",
       "ImplementationGuide",
       "StructureDefinition",
       "ValueSet"
@@ -143,6 +149,7 @@
     "http://hl7.org/fhir/StructureDefinition/artifact-reviewer": [
       "CapabilityStatement",
       "CodeSystem",
+      "ConceptMap",
       "ImplementationGuide",
       "StructureDefinition",
       "ValueSet"
@@ -150,6 +157,7 @@
     "http://hl7.org/fhir/StructureDefinition/artifact-topic": [
       "CapabilityStatement",
       "CodeSystem",
+      "ConceptMap",
       "ImplementationGuide",
       "StructureDefinition",
       "ValueSet"
@@ -162,6 +170,7 @@
     "http://hl7.org/fhir/StructureDefinition/artifact-versionAlgorithm": [
       "CapabilityStatement",
       "CodeSystem",
+      "ConceptMap",
       "ImplementationGuide",
       "StructureDefinition",
       "ValueSet"
@@ -169,6 +178,7 @@
     "http://hl7.org/fhir/StructureDefinition/artifact-versionPolicy": [
       "CapabilityStatement",
       "CodeSystem",
+      "ConceptMap",
       "ImplementationGuide",
       "StructureDefinition",
       "ValueSet"
@@ -211,6 +221,7 @@
     "http://hl7.org/fhir/StructureDefinition/package-source": [
       "CapabilityStatement.meta",
       "CodeSystem.meta",
+      "ConceptMap.meta",
       "ImplementationGuide",
       "StructureDefinition.meta",
       "ValueSet.meta"
@@ -218,6 +229,7 @@
     "http://hl7.org/fhir/StructureDefinition/resource-approvalDate": [
       "CapabilityStatement",
       "CodeSystem",
+      "ConceptMap",
       "ImplementationGuide",
       "StructureDefinition",
       "ValueSet"
@@ -225,6 +237,7 @@
     "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod": [
       "CapabilityStatement",
       "CodeSystem",
+      "ConceptMap",
       "ImplementationGuide",
       "StructureDefinition",
       "ValueSet"
@@ -238,15 +251,21 @@
       "CodeSystem.name",
       "CodeSystem.publisher",
       "CodeSystem.title",
+      "ConceptMap.description",
+      "ConceptMap.name",
+      "ConceptMap.publisher",
+      "ConceptMap.title",
       "ImplementationGuide.definition.page.page.page.title",
       "ImplementationGuide.definition.page.page.title",
       "ImplementationGuide.definition.page.title",
       "ImplementationGuide.publisher",
       "StructureDefinition.description",
+      "StructureDefinition.differential.element.comment",
       "StructureDefinition.differential.element.definition",
       "StructureDefinition.differential.element.short",
       "StructureDefinition.name",
       "StructureDefinition.publisher",
+      "StructureDefinition.snapshot.element.comment",
       "StructureDefinition.snapshot.element.definition",
       "StructureDefinition.snapshot.element.short",
       "StructureDefinition.title",
@@ -276,12 +295,10 @@
     "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/wirkstoffrelation": [
       "Medication.ingredient"
     ],
-    "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/wirkstofftyp": [
-      "Medication.ingredient"
-    ],
     "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-ex-meta-license-codeable": [
       "CapabilityStatement",
       "CodeSystem",
+      "ConceptMap",
       "StructureDefinition",
       "ValueSet"
     ]

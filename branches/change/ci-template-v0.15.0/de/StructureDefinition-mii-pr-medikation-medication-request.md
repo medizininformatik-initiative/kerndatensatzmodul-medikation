@@ -22,6 +22,10 @@ Das verabreichte Medikament soll entweder über eine Referenz auf ein **Medicati
 
 Dosierungsangaben sollen gemäß dem [Dosage-Profil aus dem Medication IG DE](https://ig.fhir.de/igs/medication/StructureDefinition-DosageDE.html) erfolgen. Weitere Informationen zur Dokumentation von Dosierungen finden sich im [Medication IG DE (STU1)](https://ig.fhir.de/igs/medication/index.html).
 
+### Nicht durchführen
+
+Seit Version 2027.0.0 ist `MedicationRequest.doNotPerform` erlaubt (`0..1`, Must Support; bisher `0..0`). Damit übernimmt das Profil die Festlegung des [ISiK-Profils MedikationsVerordnung der ISiK-Stufe 6 (6.0.0)](https://gematik.github.io/spec-ISiK-Basismodul/main-stufe-6/ISiK-Medikation/en/StructureDefinition-ISiKMedikationsVerordnung.html), das das Element als Must Support kennzeichnet, weil es in der Kernspezifikation ein Modifier-Element ist und die Profile von E-Rezept und ePA seine Angabe nicht verbieten. Verordnungen aus ISiK-6-Systemen, die `doNotPerform` enthalten, sind damit konform zu diesem Profil. `doNotPerform` ist ein Modifier: Der Wert `true` macht die Verordnung zu einer Anordnung, das Medikament NICHT zu geben; empfangende Systeme MÜSSEN den Wert daher auswerten.
+
 **Usages:**
 
 * Examples for this Profil: [MedicationRequest/mii-exa-medikation-medication-request-caelyx](MedicationRequest-mii-exa-medikation-medication-request-caelyx.md)
@@ -549,7 +553,35 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-medik
     {
       "id" : "MedicationRequest.doNotPerform",
       "path" : "MedicationRequest.doNotPerform",
-      "max" : "0"
+      "short" : "Nicht durchführen",
+      "_short" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "en-US"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Do not perform"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "comment" : "Begründung MS: Modifier-Element der Kernspezifikation. Die Angabe ist erlaubt, weil ISiK Stufe 6, E-Rezept und ePA sie nicht verbieten. doNotPerform = true kennzeichnet die Anordnung, das Medikament NICHT zu geben. Empfangende Systeme MÜSSEN den Wert auswerten.",
+      "_comment" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "en-US"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Reason for MS: modifier element of the core specification. It is allowed because ISiK stage 6, e-prescription and ePA do not prohibit it. doNotPerform = true marks an order NOT to give the medication. Receiving systems MUST evaluate the value."
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "mustSupport" : true
     },
     {
       "id" : "MedicationRequest.medication[x]",
