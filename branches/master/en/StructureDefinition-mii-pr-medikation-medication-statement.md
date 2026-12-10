@@ -1100,6 +1100,12 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-medikation
       "mustSupport" : true
     },
     {
+      "id" : "MedicationStatement.medication[x]:medicationCodeableConcept.coding:atcClassDe.version",
+      "path" : "MedicationStatement.medication[x].coding.version",
+      "min" : 1,
+      "mustSupport" : true
+    },
+    {
       "id" : "MedicationStatement.medication[x]:medicationCodeableConcept.coding:atcClassDe.code",
       "path" : "MedicationStatement.medication[x].coding.code",
       "min" : 1,
@@ -1169,6 +1175,12 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-medikation
     {
       "id" : "MedicationStatement.medication[x]:medicationCodeableConcept.coding:atcClassEn.system",
       "path" : "MedicationStatement.medication[x].coding.system",
+      "min" : 1,
+      "mustSupport" : true
+    },
+    {
+      "id" : "MedicationStatement.medication[x]:medicationCodeableConcept.coding:atcClassEn.version",
+      "path" : "MedicationStatement.medication[x].coding.version",
       "min" : 1,
       "mustSupport" : true
     },

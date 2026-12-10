@@ -247,7 +247,7 @@ Unless otherwise noted, the contents of the FDA website (www.fda.gov) — both t
 
           IG &copy; 2019+ NUM-DIZ.  
           Package de.medizininformatikinitiative.kerndatensatz.medikation#2027.0.0-ballot based on FHIR 4.0.1.
-          Generated 2026-12-08
+          Generated 2026-12-10
           
           
             
@@ -275,7 +275,7 @@ Unless otherwise noted, the contents of the FDA website (www.fda.gov) — both t
 
           IG &copy; 2019+ NUM-DIZ.  
           Package de.medizininformatikinitiative.kerndatensatz.medikation#2027.0.0-ballot basiert auf FHIR 4.0.1.
-          Erstellt 2026-12-08
+          Erstellt 2026-12-10
           
           
             
@@ -488,7 +488,7 @@ Konformität<b class="caret"> </b>          </a>
 .  
           Package de.medizininformatikinitiative.kerndatensatz.medikation#2027.0.0-ballot basiert auf           <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>
 .
-          Erstellt           <span title="Tue, Dec 8, 2026 15:48+0000">2026-12-08</span>
+          Erstellt           <span title="Thu, Dec 10, 2026 11:33+0000">2026-12-10</span>
 
                     <br/>
 
@@ -1357,6 +1357,36 @@ erzeugt, die das bisherige StarUML-Bild mit gleichen Klassen und gleichem Layout
 (          <a href="https://hl7germany.atlassian.net/browse/HDB-980">HDB-980</a>
 ,
           <a href="https://hl7germany.atlassian.net/browse/HDB-1038">HDB-1038</a>
+).
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="de/changes.html">web</a>
+        </td>
+        <td>
+          <a href="https://github.com/medizininformatik-initiative/kerndatensatzmodul-medikation/issues/55">github.com</a>
+        </td>
+        <td>
+          <code class="language-plaintext highlighter-rouge">Changed</code>
+:           <a href="StructureDefinition-mii-pr-medikation-medication-request.html">MII PR Medikation MedicationRequest</a>
+,           <a href="StructureDefinition-mii-pr-medikation-medication-statement.html">MII PR Medikation MedicationStatement</a>
+,           <a href="StructureDefinition-mii-pr-medikation-medication-administration.html">MII PR Medikation MedicationAdministration</a>
+ —           <strong>breaking:</strong>
+
+eine ATC-Kodierung in           <code class="language-plaintext highlighter-rouge">medicationCodeableConcept</code>
+ (          <code class="language-plaintext highlighter-rouge">atcClassDe</code>
+,           <code class="language-plaintext highlighter-rouge">atcClassEn</code>
+) muss
+          <code class="language-plaintext highlighter-rouge">version</code>
+ tragen (          <code class="language-plaintext highlighter-rouge">0..1</code>
+ →           <code class="language-plaintext highlighter-rouge">1..1</code>
+, Must Support), wie es das Medication-Profil für
+          <code class="language-plaintext highlighter-rouge">Medication.code</code>
+ bereits verlangt. ATC-Codes ändern sich zwischen den Jahresversionen, ein
+Code ohne Version ist daher mehrdeutig. ATC-Kodierungen ohne           <code class="language-plaintext highlighter-rouge">version</code>
+ werden ungültig
+(          <a href="https://github.com/medizininformatik-initiative/kerndatensatzmodul-medikation/issues/55">#55</a>
 ).
         </td>
       </tr>
@@ -2254,7 +2284,7 @@ Conformance<b class="caret"> </b>          </a>
 .  
           Package de.medizininformatikinitiative.kerndatensatz.medikation#2027.0.0-ballot based on           <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>
 .
-          Generated           <span title="Tue, Dec 8, 2026 15:48+0000">2026-12-08</span>
+          Generated           <span title="Thu, Dec 10, 2026 11:33+0000">2026-12-10</span>
 
                     <br/>
 
@@ -3045,6 +3075,36 @@ replaces the former StarUML image with the same classes and layout
 (          <a href="https://hl7germany.atlassian.net/browse/HDB-980">HDB-980</a>
 ,
           <a href="https://hl7germany.atlassian.net/browse/HDB-1038">HDB-1038</a>
+).
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="en/changes.html">web</a>
+        </td>
+        <td>
+          <a href="https://github.com/medizininformatik-initiative/kerndatensatzmodul-medikation/issues/55">github.com</a>
+        </td>
+        <td>
+          <code class="language-plaintext highlighter-rouge">Changed</code>
+:           <a href="StructureDefinition-mii-pr-medikation-medication-request.html">MII PR Medikation MedicationRequest</a>
+,           <a href="StructureDefinition-mii-pr-medikation-medication-statement.html">MII PR Medikation MedicationStatement</a>
+,           <a href="StructureDefinition-mii-pr-medikation-medication-administration.html">MII PR Medikation MedicationAdministration</a>
+ —           <strong>breaking:</strong>
+
+an ATC coding in           <code class="language-plaintext highlighter-rouge">medicationCodeableConcept</code>
+ (          <code class="language-plaintext highlighter-rouge">atcClassDe</code>
+,           <code class="language-plaintext highlighter-rouge">atcClassEn</code>
+) must carry
+          <code class="language-plaintext highlighter-rouge">version</code>
+ (          <code class="language-plaintext highlighter-rouge">0..1</code>
+ →           <code class="language-plaintext highlighter-rouge">1..1</code>
+, Must Support), as the Medication profile already requires for
+          <code class="language-plaintext highlighter-rouge">Medication.code</code>
+. ATC codes change between annual versions, so a code without its version
+is ambiguous. ATC codings without           <code class="language-plaintext highlighter-rouge">version</code>
+ become invalid
+(          <a href="https://github.com/medizininformatik-initiative/kerndatensatzmodul-medikation/issues/55">#55</a>
 ).
         </td>
       </tr>

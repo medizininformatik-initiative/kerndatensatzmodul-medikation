@@ -386,6 +386,12 @@ replaces the former StarUML image with the same classes and layout
 <p>Further changes:</p>
 
 <ul>
+  <li><code class="language-plaintext highlighter-rouge">Changed</code>: <a href="StructureDefinition-mii-pr-medikation-medication-request.html">MII PR Medikation MedicationRequest</a>, <a href="StructureDefinition-mii-pr-medikation-medication-statement.html">MII PR Medikation MedicationStatement</a>, <a href="StructureDefinition-mii-pr-medikation-medication-administration.html">MII PR Medikation MedicationAdministration</a> — <strong>breaking:</strong>
+an ATC coding in <code class="language-plaintext highlighter-rouge">medicationCodeableConcept</code> (<code class="language-plaintext highlighter-rouge">atcClassDe</code>, <code class="language-plaintext highlighter-rouge">atcClassEn</code>) must carry
+<code class="language-plaintext highlighter-rouge">version</code> (<code class="language-plaintext highlighter-rouge">0..1</code> → <code class="language-plaintext highlighter-rouge">1..1</code>, Must Support), as the Medication profile already requires for
+<code class="language-plaintext highlighter-rouge">Medication.code</code>. ATC codes change between annual versions, so a code without its version
+is ambiguous. ATC codings without <code class="language-plaintext highlighter-rouge">version</code> become invalid
+(<a href="https://github.com/medizininformatik-initiative/kerndatensatzmodul-medikation/issues/55">#55</a>).</li>
   <li><code class="language-plaintext highlighter-rouge">Added</code>: <a href="medication-process.html">Medication Process</a> — a new guidance page that follows one
 hospital stay from admission to discharge and shows when to use List, MedicationStatement,
 MedicationRequest and MedicationAdministration and how they reference each other. Two
@@ -503,7 +509,7 @@ rc1 and rc2 failed in the release tooling, rc3 predates the corrections above.</
 
           IG © 2019+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.netzwerk-universitaetsmedizin.de">NUM-DIZ</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.medikation#2027.0.0-ballot based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
-          Generated <span title="Tue, Dec 8, 2026 15:48+0000">2026-12-08</span>
+          Generated <span title="Thu, Dec 10, 2026 11:33+0000">2026-12-10</span>
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
             <!-- Branding override for the fhir2.base.template footer fragment.

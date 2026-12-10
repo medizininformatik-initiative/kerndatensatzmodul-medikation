@@ -71,8 +71,8 @@ Diese Struktur ist abgeleitet von [MedicationAdministration](http://hl7.org/fhir
 
 ** Summary **
 
-Mandatory: 0 element(26 nested mandatory elements)
- Must-Support: 72 elements
+Mandatory: 0 element(28 nested mandatory elements)
+ Must-Support: 74 elements
 
 **Structures**
 
@@ -114,8 +114,8 @@ Diese Struktur ist abgeleitet von [MedicationAdministration](http://hl7.org/fhir
 
 ** Summary **
 
-Mandatory: 0 element(26 nested mandatory elements)
- Must-Support: 72 elements
+Mandatory: 0 element(28 nested mandatory elements)
+ Must-Support: 74 elements
 
 **Structures**
 
@@ -900,6 +900,12 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-medik
       "mustSupport" : true
     },
     {
+      "id" : "MedicationAdministration.medication[x]:medicationCodeableConcept.coding:atcClassDe.version",
+      "path" : "MedicationAdministration.medication[x].coding.version",
+      "min" : 1,
+      "mustSupport" : true
+    },
+    {
       "id" : "MedicationAdministration.medication[x]:medicationCodeableConcept.coding:atcClassDe.code",
       "path" : "MedicationAdministration.medication[x].coding.code",
       "min" : 1,
@@ -969,6 +975,12 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-medik
     {
       "id" : "MedicationAdministration.medication[x]:medicationCodeableConcept.coding:atcClassEn.system",
       "path" : "MedicationAdministration.medication[x].coding.system",
+      "min" : 1,
+      "mustSupport" : true
+    },
+    {
+      "id" : "MedicationAdministration.medication[x]:medicationCodeableConcept.coding:atcClassEn.version",
+      "path" : "MedicationAdministration.medication[x].coding.version",
       "min" : 1,
       "mustSupport" : true
     },
