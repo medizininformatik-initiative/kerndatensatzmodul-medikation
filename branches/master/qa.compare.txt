@@ -1,7 +1,7 @@
 MII_IG_Medikation : Validation Results
 =========================================
 
-err = 0, warn = 383, info = 2035
+err = 0, warn = 384, info = 2035
 $--
 Generated $--. FHIR version $-- for de.medizininformatikinitiative.kerndatensatz.medikation#$-- (canonical = https://www.medizininformatik-initiative.de/fhir/core/modul-medikation)
  Build Errors : 0 / 28 / 0
@@ -10,7 +10,7 @@ Generated $--. FHIR version $-- for de.medizininformatikinitiative.kerndatensatz
  /home/runner/work/kerndatensatzmodul-medikation/kerndatensatzmodul-medikation/fsh-generated/resources/CodeSystem-mii-cs-medikation-wirkstofftyp : 0 / 3 / 28
  /home/runner/work/kerndatensatzmodul-medikation/kerndatensatzmodul-medikation/fsh-generated/resources/ConceptMap-mii-cm-medikation-wirkstofftyp : 0 / 2 / 8
  /home/runner/work/kerndatensatzmodul-medikation/kerndatensatzmodul-medikation/fsh-generated/resources/Encounter-mii-exa-medikation-einrichtungskontakt : 0 / 0 / 1
- /home/runner/work/kerndatensatzmodul-medikation/kerndatensatzmodul-medikation/fsh-generated/resources/ImplementationGuide-mii-ig-medikation : 0 / 6 / 71
+ /home/runner/work/kerndatensatzmodul-medikation/kerndatensatzmodul-medikation/fsh-generated/resources/ImplementationGuide-mii-ig-medikation : 0 / 7 / 71
  /home/runner/work/kerndatensatzmodul-medikation/kerndatensatzmodul-medikation/fsh-generated/resources/List-mii-exa-medikation-list-admission : 0 / 0 / 2
  /home/runner/work/kerndatensatzmodul-medikation/kerndatensatzmodul-medikation/fsh-generated/resources/List-mii-exa-medikation-medikationsliste-aktuelle-therapie : 0 / 0 / 2
  /home/runner/work/kerndatensatzmodul-medikation/kerndatensatzmodul-medikation/fsh-generated/resources/List-mii-exa-medikation-medikationsliste-aufnahmemedikation : 0 / 0 / 2
@@ -315,6 +315,7 @@ WARNING: ImplementationGuide/mii-ig-medikation: ImplementationGuide.dependsOn[3]
 WARNING: ImplementationGuide/mii-ig-medikation: ImplementationGuide.dependsOn[0]: The ImplementationGuide uses package hl7.fhir.uv.ips#2.0.0 released on 2025-10-03, but the most recent appropriate version is 2.0.1. This reference is getting old and the more recent version should be considered
 WARNING: ImplementationGuide/mii-ig-medikation: ImplementationGuide.dependsOn[2]: The ImplementationGuide uses package de.fhir.medication#1.0.7 released on 2026-06-15, but the most recent appropriate version is 2.0.0. This reference is getting old and the more recent version should be considered
 WARNING: ImplementationGuide/mii-ig-medikation: ImplementationGuide.dependsOn[3]: The canonical URL http://fhir.org/packages/de.basisprofil.r4/ImplementationGuide/de.basisprofil.r4 doesn't point to an actual ImplementationGuide resource
+WARNING: ImplementationGuide/mii-ig-medikation: ImplementationGuide.dependsOn[4]: The ImplementationGuide uses package de.medizininformatikinitiative.kerndatensatz.meta#2027.0.0-ballot released on 2026-09-10, but the most recent appropriate version is 2026.0.0. This reference is getting old and the more recent version should be considered
 INFORMATION: ImplementationGuide/mii-ig-medikation: ImplementationGuide.extension[0]: This element does not match any known slice defined in the profile http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareableimplementationguide|2.0.0 (this may not be a problem, but you should check that it's not intended to match a slice)
 INFORMATION: ImplementationGuide/mii-ig-medikation: ImplementationGuide.extension[4]: This element does not match any known slice defined in the profile http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareableimplementationguide|2.0.0 (this may not be a problem, but you should check that it's not intended to match a slice)
 INFORMATION: ImplementationGuide/mii-ig-medikation: ImplementationGuide.extension[5]: This element does not match any known slice defined in the profile http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareableimplementationguide|2.0.0 (this may not be a problem, but you should check that it's not intended to match a slice)
@@ -2481,7 +2482,7 @@ INFORMATION: ValueSet/mii-vs-medikation-unii: ValueSet.extension[14]: This eleme
 INFORMATION: ValueSet/mii-vs-medikation-unii: ValueSet.extension[15]: This element does not match any known slice defined in the profile http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-computablevalueset|2.0.0 (this may not be a problem, but you should check that it's not intended to match a slice)
 WARNING: Resource: The resource ValueSet/mii-vs-medikation-unii should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/fhir-tools-ig/CodeSystem-ig-parameters.html#ig-parameters-auto-oid-root)
 WARNING: ValueSet.where(id = 'mii-vs-medikation-unii'): Error from http://127.0.0.1:8090/fhir: Error: A definition for CodeSystem 'http://fdasis.nlm.nih.gov' version '20250702' could not be found, so the value set cannot be expanded. Valid versions: 20260226
-Information: X-Request-Id: 77e849ba-657a-4052-881d-3a8b3d6793e6
+Information: X-Request-Id: 009989b2-569e-4e42-a6e1-5c6a6d112235
 == fsh-generated/resources/ValueSet-mii-vs-medikation-wirkstofftyp.json ==
 INFORMATION: ValueSet.compose.include[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/wirkstofftyp to 2027.0.0-ballot
 INFORMATION: ValueSet.meta.profile[0]: Pinned the version of http://hl7.org/fhir/StructureDefinition/shareablevalueset to 4.0.2
