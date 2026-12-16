@@ -1,13 +1,12 @@
 <!-- markdownlint-disable MD041 -->
 <!-- Source: kerndatensatz-basis input/pagecontent/examples.md.
      German mirror: input/translations/de/pagecontent/examples.md. -->
-This page lists the example instances of the **MII IG Medikation** module. The
-template ships the synthetic example
-[Max Mustermann-Testpatient](Patient-mii-exa-medikation-patient.html).
+The **MII IG Medikation** module contains example instances for its profiles. They
+refer to the synthetic patient
+[Max Mustermann](Patient-mii-exa-medikation-patient.html).
 
 {:.bg-warning}
 **Synthetic data only** — never use real or realistic-looking patient data in
 examples.
 
-> [TODO: Add meaningful example instances for your profiles.]
-{: .ig-highlight .ig-highlight-grey}
+All example instances are listed on the [Artifacts](artifacts.html) page.

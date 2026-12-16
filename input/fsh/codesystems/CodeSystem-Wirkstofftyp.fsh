@@ -12,7 +12,7 @@ Description: "Codes zur Differenzierung von Wirkstoffen zwischen genauer Substan
 * insert CRMIKnowledgeCapabilitiesCodeSystem
 * insert CRMIVersionPolicyStrict
 * insert CRMIPackageSourceDefinitionalResource
-* insert CRMIApprovalDate(2026-09-09)
+* insert CRMIApprovalDate(2026-12-08)
 * insert CRMIResourceEffectivePeriod
 * insert CRMIArtifactContributors
 * insert CRMIArtifactTopic(http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl, C459)

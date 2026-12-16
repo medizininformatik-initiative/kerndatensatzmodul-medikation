@@ -12,7 +12,7 @@ Description: "Enthaelt Unique Ingredient Identifier (UNII-Codes)"
 * insert CRMIResourceEffectivePeriod
 * insert CRMIArtifactTopic(http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl, C459)
 * insert CRMIArtifactContributors
-* insert CRMIApprovalDate(2026-09-09)
+* insert CRMIApprovalDate(2026-12-08)
 * ^meta.profile = "http://hl7.org/fhir/StructureDefinition/shareablevalueset"
 * ^copyright = "U.S. Food and Drug Administration (FDA)"
 * insert PR_CS_VS_Version
@@ -21,4 +21,4 @@ Description: "Enthaelt Unique Ingredient Identifier (UNII-Codes)"
 * ^status = #active
 * ^experimental = false
 * ^date = "2025-11-05"
-* include codes from system $unii|20250702
+* include codes from system $unii|20260226

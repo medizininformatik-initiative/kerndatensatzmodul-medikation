@@ -30,7 +30,7 @@ Description: "This code system contains the sales status codes (catalog #116) fo
 * insert CRMIKnowledgeCapabilitiesCodeSystem
 * insert CRMIVersionPolicyStrict
 * insert CRMIPackageSourceDefinitionalResource
-* insert CRMIApprovalDate(2026-09-09)
+* insert CRMIApprovalDate(2026-12-08)
 * insert CRMIResourceEffectivePeriod
 * insert CRMIArtifactContributors
 * insert CRMIArtifactTopic(http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl, C459)
@@ -64,7 +64,7 @@ Description: "Alle Verkaufsstatus-Codes des CodeSystems MII CS Medikation PZN Sa
 * insert CRMIResourceEffectivePeriod
 * insert CRMIArtifactTopic(http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl, C459)
 * insert CRMIArtifactContributors
-* insert CRMIApprovalDate(2026-09-09)
+* insert CRMIApprovalDate(2026-12-08)
 * ^meta.profile = "http://hl7.org/fhir/StructureDefinition/shareablevalueset"
 * ^url = "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/ValueSet/mii-vs-medikation-pzn-sales-status-code"
 * ^status = #active

@@ -13,7 +13,7 @@ The **MII IG Medikation** module follows the KDS calendar-versioning (CalVer)
 scheme in a SemVer-compatible numeric form:
 
 * format **`YYYY.MINOR.PATCH[-label]`** — the current version is
-  `2027.0.0-ballot`;
+  `2027.0.0`;
 * **`YYYY`** — the year in which the guide applies and is intended to be used;
   it takes the place of the major version;
 * **`MINOR`** — incremented for non-breaking additions and refinements;
@@ -73,16 +73,3 @@ passed through `sushi-config.yaml` (the commented block there explains the
 setup and its two prerequisites: a publication history at the canonical, and
 a loadable previous package). Absent, it defaults to `{last}`; the value
 `n/a` is the documented way to switch the comparison off.
-
-**The demonstration below** (this template repository's preview only) shows
-the same kind of report before any formal publication exists: the build
-compares itself against the previous `dev` preview using the FHIR validator's
-`-compare` command and publishes the result at `comparison-demo/index.html`.
-The repository variable `ENABLE_VERSION_COMPARISON=false` switches the whole
-feature off — the publisher's comparison in every build workflow and this
-demonstration alike; a created module never renders the demonstration.
-
-> [TODO: If your module has a versioning policy of its own beyond the KDS scheme
-> — for example a support window for older versions, or a deprecation policy for
-> profiles — describe it here. Delete this prompt afterwards.]
-{: .ig-highlight .ig-highlight-grey}
