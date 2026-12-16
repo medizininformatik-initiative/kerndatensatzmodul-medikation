@@ -12,7 +12,7 @@ Description: "Liste einzelner Medikationen z.B. zur Dokumentation der Aufnahme- 
 * insert CRMIVersionPolicyStrict
 * insert CRMIPackageSourceDefinitionalResource
 * insert CRMIArtifactUsageProfile
-* insert CRMIApprovalDate(2026-09-09)
+* insert CRMIApprovalDate(2026-12-08)
 * insert CRMIResourceEffectivePeriod
 * insert CRMIArtifactTopic(http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl, C459)
 * insert CRMIArtifactContributors
@@ -120,7 +120,7 @@ Description: "Codes zur Differenzierung des Kontextes in dem eine Medikationslis
 * insert CRMIResourceEffectivePeriod
 * insert CRMIArtifactTopic(http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl, C459)
 * insert CRMIArtifactContributors
-* insert CRMIApprovalDate(2026-09-09)
+* insert CRMIApprovalDate(2026-12-08)
 * ^url = "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/ValueSet/fallkontext"
 * ^meta.profile = "http://hl7.org/fhir/StructureDefinition/shareablevalueset"
 * insert PR_CS_VS_Version

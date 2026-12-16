@@ -15,6 +15,10 @@ Das vorliegende Projekt beschreibt die FHIR-Spezifikation des Basismoduls 'Medik
 - **Aktuelle Veröffentlichung**: https://medizininformatik-initiative.github.io/kerndatensatzmodul-medikation/
 - **Entwicklungsstand (`master`)**: https://medizininformatik-initiative.github.io/kerndatensatzmodul-medikation/branches/master/
 
+#### Release
+
+- **Release 2027.0.0**: https://medizininformatik-initiative.github.io/kerndatensatzmodul-medikation/2027.0.0/
+
 #### Ballot-Release
 
 - **Release 2027.0.0-ballot**: https://medizininformatik-initiative.github.io/kerndatensatzmodul-medikation/2027.0.0-ballot/

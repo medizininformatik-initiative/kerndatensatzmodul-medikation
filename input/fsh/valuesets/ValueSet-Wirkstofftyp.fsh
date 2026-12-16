@@ -12,7 +12,7 @@ Description: "Codes zur Differenzierung von Wirkstoffen zwischen genauer Substan
 * insert CRMIResourceEffectivePeriod
 * insert CRMIArtifactTopic(http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl, C459)
 * insert CRMIArtifactContributors
-* insert CRMIApprovalDate(2026-09-09)
+* insert CRMIApprovalDate(2026-12-08)
 * ^meta.profile = "http://hl7.org/fhir/StructureDefinition/shareablevalueset"
 * ^url = "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/ValueSet/wirkstofftyp"
 * insert Translation(^name, en-US, MII_VS_Medikation_IngredientType)

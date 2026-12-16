@@ -20,24 +20,24 @@
 // ─────────────────────────────────────────────────────────────────────────────
 
 // ── SNOMED CT ────────────────────────────────────────────────────────────────
-// $sct pins the SNOMED CT International release bound to this MII CalVer line;
+// $sct pins the SNOMED CT edition and release bound to this MII CalVer line;
 // $sct-no-ver is the plain system URI for instance-level codings.
 //
-// The MII binds each CalVer release to ONE SNOMED CT International release so
+// The MII binds each CalVer release to ONE SNOMED CT release so
 // that ValueSet expansions are reproducible — MII meta wiki, "Terminology
 // Version Policy" (https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Terminology-Version-Policy):
 //
-//   MII release (CalVer) | SNOMED CT International release | version string
+//   MII release (CalVer) | based on International release | version string
 //   v2025.*              | 2024-07-01 | http://snomed.info/sct/900000000000207008/version/20240701
 //   v2026.*              | 2025-07-01 | http://snomed.info/sct/900000000000207008/version/20250701
+//   v2027.*              | 2026-10-01 | http://snomed.info/sct/11000274103/version/20261115 (German Edition)
 //
-// The value below is the verified v2026.* pin (this template's dependencies are
-// pinned to the 2026 line). When your module moves to a later CalVer line, look
+// The value below is the v2027.* pin. When the module moves to a later CalVer line, look
 // the release up in that wiki table and update BOTH this alias and
 // input/resources/Parameters-expansion-manifest.json — do not guess.
 // Note the policy applies to ValueSet expansion; MII profiles do not currently
 // require Coding.version for SNOMED CT in instance data.
-Alias: $sct = http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20250701
+Alias: $sct = http://snomed.info/sct|http://snomed.info/sct/11000274103/version/20261115
 Alias: $sct-no-ver = http://snomed.info/sct
 
 // ── Further code systems used across MII modules ─────────────────────────────

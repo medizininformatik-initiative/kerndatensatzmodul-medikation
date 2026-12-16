@@ -3,7 +3,9 @@
 
 ### Release notes
 
-**Version 2027.0.0** — unreleased
+**Version 2027.0.0** — 2026-12-16
+
+Final release, approved on 2026-12-08.
 
 <!-- From 2027.0.0 on, every bullet starts with a link to the affected artifact(s). -->
 
@@ -73,6 +75,14 @@ Further changes:
 * `Changed`: [ImplementationGuide](ImplementationGuide-mii-ig-medikation.html) — dependencies
   `hl7.terminology.r4` 7.3.0 → 7.5.0 and `hl7.fhir.uv.extensions.r4` 5.3.0 → 5.4.1, in line with
   the MII meta module. Extensions Pack 5.4.x depends on THO 7.5.0, so both pins move together.
+* `Changed`: [ImplementationGuide](ImplementationGuide-mii-ig-medikation.html) — dependencies
+  `de.medizininformatikinitiative.kerndatensatz.meta` 2027.0.0-ballot → 2027.0.0 and
+  `hl7.fhir.uv.crmi` 2.0.0 → 3.0.0-ballot, the version the MII meta module uses.
+* `Changed`: [Manifest parameters](Parameters-mii-param-medikation-manifest.html) — SNOMED CT expansions use
+  the German Edition `http://snomed.info/sct/11000274103/version/20261115` instead of the International
+  Edition 2025-07-01, as the MII
+  [Terminology Version Policy](https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Terminology-Version-Policy)
+  sets for 2027.
 
 **Version 2027.0.0-ballot** — 2026-09-11
 

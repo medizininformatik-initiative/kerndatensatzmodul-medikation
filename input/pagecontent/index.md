@@ -9,8 +9,8 @@ The Medikation module carries the data elements for documenting medication order
 
 | Publication |               |
 |-------------|---------------|
-| Date        | 2026-09-02    |
-| Version     | 2027.0.0-ballot (CalVer `YYYY.n.n`) |
+| Date        | 2026-12-16    |
+| Version     | 2027.0.0 (CalVer `YYYY.n.n`) |
 | Status      | active        |
 | Realm       | DE            |
 

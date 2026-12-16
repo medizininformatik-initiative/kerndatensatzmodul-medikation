@@ -13,7 +13,7 @@ RuleSet: Profile (profile)
 
 RuleSet: SupportProfile (profile, expectation)
 // This rule set must follow a SupportResource rule set, and applies to that resource.
-* rest.resource[=].supportedProfile[+] = "{profile}|2027.0.0-ballot"
+* rest.resource[=].supportedProfile[+] = "{profile}|2027.0.0"
 * rest.resource[=].supportedProfile[=].extension[0].url = $exp
 * rest.resource[=].supportedProfile[=].extension[0].valueCode = {expectation}
 
@@ -48,7 +48,7 @@ Usage: #definition
 * insert CRMIVersionPolicyStrictInstance
 * insert CRMIPackageSource
 * insert CRMIArtifactUsageCapabilityStatement
-* insert CRMIApprovalDateInstance(2026-09-09)
+* insert CRMIApprovalDateInstance(2026-12-08)
 * insert CRMIResourceEffectivePeriodInstance
 * insert CRMIArtifactTopicInstance(http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl, C459)
 * insert CRMIArtifactContributorsInstance

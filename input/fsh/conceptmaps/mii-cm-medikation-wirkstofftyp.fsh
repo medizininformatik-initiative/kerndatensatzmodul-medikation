@@ -6,7 +6,7 @@ Description: "Abbildung der veralteten MII-Wirkstofftypen auf das CodeSystem Wir
 // CRMI-Artefakt-Metadaten (Muster: kerndatensatz-basis)
 * insert CRMIVersionPolicyStrictInstance
 * insert CRMIPackageSource
-* insert CRMIApprovalDateInstance(2026-11-11)
+* insert CRMIApprovalDateInstance(2026-12-08)
 * insert CRMIResourceEffectivePeriodInstance
 * insert CRMIArtifactTopicInstance(http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl, C459)
 * insert CRMIArtifactContributorsInstance
