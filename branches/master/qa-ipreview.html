@@ -45,8 +45,7 @@
     <p>
 This fragment is available on       <a href="en/ImplementationGuide-mii-ig-medikation.html">en/ImplementationGuide-mii-ig-medikation.html</a>
     </p>
-    <p>Error parsing IP fragment: unable to parse character reference ' Conditions in https://www.whocc.no/use_of_atc_ddd/'' (last text = '
-' at line 23 column 272</p>
+    <p>Error parsing IP fragment: Invalid literal declaration following text: This artifact includes content from Anatomical Therapeutic Chemical (ATC) classification system. ATC codes are copyright World Health Organization (WHO) Collaborating Centre for Drug Statistics Methodology. Terms </p>
     <h2>Copyright and Registered Trademark Uses</h2>
     <ul>
       <li>
@@ -127,94 +126,6 @@ This fragment is available on       <a href="en/ImplementationGuide-mii-ig-medik
              
                 Creative Commons 0
          (        <a href="en/searchform.html">src</a>
-)
-      </li>
-      <li>
-  // 8e74bad0-f775-4307-a2e6-7f223236ef7d
-if (typeof htColToggle === 'undefined') {
-  window.htColApply = function(k, show) {
-    document.querySelectorAll('[data-col="'+k+'"]').forEach(function(c) { c.style.display = show ? '' : 'none'; });
-    document.querySelectorAll('input[data-col-toggle="'+k+'"]').forEach(function(c) { c.checked = show; });
-  };
-  window.htColToggle = function(cb) {
-    var k = cb.getAttribute('data-col-toggle');
-    try { if (cb.checked) { localStorage.removeItem('ht-col-'+k); } else { localStorage.setItem('ht-col-'+k, 'false'); } } catch (e) { }
-    htColApply(k, cb.checked);
-  };
-}
-document.querySelectorAll('#ctmii-pr-medikation-medication-administrationMo input[data-col-toggle]').forEach(function(cb) {
-  var k = cb.getAttribute('data-col-toggle');
-  var s = null;
-  try { s = localStorage.getItem('ht-col-'+k); } catch (e) { }
-  if (s === 'false') { htColApply(k, false); }
-});
- (        <a href="en/StructureDefinition-mii-pr-medikation-medication-administration-mappings.html">src</a>
-)
-      </li>
-      <li>
-  // 8e74bad0-f775-4307-a2e6-7f223236ef7d
-if (typeof htColToggle === 'undefined') {
-  window.htColApply = function(k, show) {
-    document.querySelectorAll('[data-col="'+k+'"]').forEach(function(c) { c.style.display = show ? '' : 'none'; });
-    document.querySelectorAll('input[data-col-toggle="'+k+'"]').forEach(function(c) { c.checked = show; });
-  };
-  window.htColToggle = function(cb) {
-    var k = cb.getAttribute('data-col-toggle');
-    try { if (cb.checked) { localStorage.removeItem('ht-col-'+k); } else { localStorage.setItem('ht-col-'+k, 'false'); } } catch (e) { }
-    htColApply(k, cb.checked);
-  };
-}
-document.querySelectorAll('#ctmii-pr-medikation-medication-requestMo input[data-col-toggle]').forEach(function(cb) {
-  var k = cb.getAttribute('data-col-toggle');
-  var s = null;
-  try { s = localStorage.getItem('ht-col-'+k); } catch (e) { }
-  if (s === 'false') { htColApply(k, false); }
-});
- (        <a href="en/StructureDefinition-mii-pr-medikation-medication-request-mappings.html">src</a>
-)
-      </li>
-      <li>
-  // 8e74bad0-f775-4307-a2e6-7f223236ef7d
-if (typeof htColToggle === 'undefined') {
-  window.htColApply = function(k, show) {
-    document.querySelectorAll('[data-col="'+k+'"]').forEach(function(c) { c.style.display = show ? '' : 'none'; });
-    document.querySelectorAll('input[data-col-toggle="'+k+'"]').forEach(function(c) { c.checked = show; });
-  };
-  window.htColToggle = function(cb) {
-    var k = cb.getAttribute('data-col-toggle');
-    try { if (cb.checked) { localStorage.removeItem('ht-col-'+k); } else { localStorage.setItem('ht-col-'+k, 'false'); } } catch (e) { }
-    htColApply(k, cb.checked);
-  };
-}
-document.querySelectorAll('#ctmii-pr-medikation-medication-statementMo input[data-col-toggle]').forEach(function(cb) {
-  var k = cb.getAttribute('data-col-toggle');
-  var s = null;
-  try { s = localStorage.getItem('ht-col-'+k); } catch (e) { }
-  if (s === 'false') { htColApply(k, false); }
-});
- (        <a href="en/StructureDefinition-mii-pr-medikation-medication-statement-mappings.html">src</a>
-)
-      </li>
-      <li>
-  // 8e74bad0-f775-4307-a2e6-7f223236ef7d
-if (typeof htColToggle === 'undefined') {
-  window.htColApply = function(k, show) {
-    document.querySelectorAll('[data-col="'+k+'"]').forEach(function(c) { c.style.display = show ? '' : 'none'; });
-    document.querySelectorAll('input[data-col-toggle="'+k+'"]').forEach(function(c) { c.checked = show; });
-  };
-  window.htColToggle = function(cb) {
-    var k = cb.getAttribute('data-col-toggle');
-    try { if (cb.checked) { localStorage.removeItem('ht-col-'+k); } else { localStorage.setItem('ht-col-'+k, 'false'); } } catch (e) { }
-    htColApply(k, cb.checked);
-  };
-}
-document.querySelectorAll('#ctmii-pr-medikation-medicationMo input[data-col-toggle]').forEach(function(cb) {
-  var k = cb.getAttribute('data-col-toggle');
-  var s = null;
-  try { s = localStorage.getItem('ht-col-'+k); } catch (e) { }
-  if (s === 'false') { htColApply(k, false); }
-});
- (        <a href="en/StructureDefinition-mii-pr-medikation-medication-mappings.html">src</a>
 )
       </li>
       <li>
@@ -402,7 +313,7 @@ Konformität<b class="caret"> </b>          </a>
           Package de.medizininformatikinitiative.kerndatensatz.medikation#2027.0.0-ballot basiert auf           <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>
 .
           Erstellt 
-            <span title="2026-12-16 08:50:00 +0000">
+            <span title="2026-12-16 09:11:00 +0000">
     2026-12-16
   </span>
 
@@ -749,7 +660,7 @@ konkreten Build verwendeten Versionen stehen in dessen           <code class="la
         <td>
 ISO maintains the copyright on the country codes, and controls its use carefully. For further details see the ISO 3166 web page:           <a href="https://www.iso.org/iso-3166-country-codes.html">https://www.iso.org/iso-3166-country-codes.html</a>
           <div id="ipp_3" data-fhir="generated">
-             <button onclick="var t = document.getElementById('ipp_3'); var s = document.getElementById('ipp2_3'); if (s.innerHTML != '') { t.innerHTML = s.innerHTML; s.innerHTML = ''; var a = t.querySelector('a, button'); if (a) a.focus(); }" style="cursor: pointer; border: 1px grey solid; background-color: #fcdcb3; padding: 0 3px; margin: 0; color: black; font: inherit" type="button">Show Usage</button>
+             <button data-fhir-target="ipp_3" data-fhir-action="show-usage" data-fhir-source="ipp2_3" style="cursor: pointer; border: 1px grey solid; background-color: #fcdcb3; padding: 0 3px; margin: 0; color: black; font: inherit" type="button">Show Usage</button>
           </div>
           <div style="display: none" id="ipp2_3">
 
@@ -760,7 +671,7 @@ ISO maintains the copyright on the country codes, and controls its use carefully
 :                 <a href="ConceptMap-mii-cm-medikation-wirkstofftyp.html">MII_CM_Medikation_Wirkstofftyp</a>
 ,                 <a href="CapabilityStatement-mii-cps-medikation-capabilitystatement.html">MII_CPS_Medikation_CapabilityStatement</a>
                 <span id="ips_3">
-... <button onclick="var s = document.getElementById('ips_3'); s.innerHTML = document.getElementById('ips2_3').innerHTML; var a = s.querySelector('a'); if (a) a.focus();" style="cursor: pointer; border: 1px grey solid; background-color: #fcdcb3; padding: 0 3px; margin: 0; color: black; font: inherit" type="button">Show 17 more</button>                </span>
+... <button data-fhir-target="ips_3" data-fhir-action="show-more" data-fhir-source="ips2_3" style="cursor: pointer; border: 1px grey solid; background-color: #fcdcb3; padding: 0 3px; margin: 0; color: black; font: inherit" type="button">Show 17 more</button>                </span>
                 <span style="display: none" id="ips2_3">
 , <a href="CodeSystem-mii-cs-medikation-pzn-sales-status-code.html">MII_CS_Medikation_PZN_Sales_Status_Codes</a>, <a href="CodeSystem-mii-cs-medikation-wirkstofftyp.html">MII_CS_Medikation_Wirkstofftyp</a>, <a href="StructureDefinition-mii-ex-medikation-wirkstoffrelation.html">MII_EX_Medikation_Wirkstoffrelation</a>, <a href="StructureDefinition-mii-ex-medikation-wirkstofftyp.html">MII_EX_Medikation_Wirkstofftyp</a>, <a href="index.html">MII_IG_Medikation</a>, <a href="StructureDefinition-mii-lm-medikation.html">MII_LM_Medikation</a>, <a href="StructureDefinition-mii-pr-medikation-medication.html">MII_PR_Medikation_Medication</a>, <a href="StructureDefinition-mii-pr-medikation-medication-administration.html">MII_PR_Medikation_MedicationAdministration</a>, <a href="StructureDefinition-mii-pr-medikation-medication-request.html">MII_PR_Medikation_MedicationRequest</a>, <a href="StructureDefinition-mii-pr-medikation-medication-statement.html">MII_PR_Medikation_MedicationStatement</a>, <a href="StructureDefinition-mii-pr-medikation-medikationsliste.html">MII_PR_Medikation_Medikationsliste</a>, <a href="ValueSet-mii-vs-medikation-ask.html">MII_VS_Medikation_ASK</a>, <a href="ValueSet-mii-vs-medikation-atc.html">MII_VS_Medikation_ATC</a>, <a href="ValueSet-mii-vs-medikation-fallkontext.html">MII_VS_Medikation_Fallkontext</a>, <a href="ValueSet-mii-vs-medikation-pzn-sales-status-code.html">MII_VS_Medikation_PZN_Sales_Status_Codes</a>, <a href="ValueSet-mii-vs-medikation-unii.html">MII_VS_Medikation_UNII</a> and <a href="ValueSet-mii-vs-medikation-wirkstofftyp.html">MII_VS_Medikation_Wirkstofftyp</a>                </span>
               </li>
@@ -782,7 +693,7 @@ ISO maintains the copyright on the country codes, and controls its use carefully
         <td>
 The UCUM codes, UCUM table (regardless of format), and UCUM Specification are copyright 1999-2009, Regenstrief Institute, Inc. and the Unified Codes for Units of Measures (UCUM) Organization. All rights reserved.           <a href="https://ucum.org/trac/wiki/TermsOfUse">https://ucum.org/trac/wiki/TermsOfUse</a>
           <div id="ipp_4" data-fhir="generated">
-             <button onclick="var t = document.getElementById('ipp_4'); var s = document.getElementById('ipp2_4'); if (s.innerHTML != '') { t.innerHTML = s.innerHTML; s.innerHTML = ''; var a = t.querySelector('a, button'); if (a) a.focus(); }" style="cursor: pointer; border: 1px grey solid; background-color: #fcdcb3; padding: 0 3px; margin: 0; color: black; font: inherit" type="button">Show Usage</button>
+             <button data-fhir-target="ipp_4" data-fhir-action="show-usage" data-fhir-source="ipp2_4" style="cursor: pointer; border: 1px grey solid; background-color: #fcdcb3; padding: 0 3px; margin: 0; color: black; font: inherit" type="button">Show Usage</button>
           </div>
           <div style="display: none" id="ipp2_4">
 
@@ -793,7 +704,7 @@ The UCUM codes, UCUM table (regardless of format), and UCUM Specification are co
 :                 <a href="StructureDefinition-mii-pr-medikation-medication-administration.html">MII_PR_Medikation_MedicationAdministration</a>
 ,                 <a href="StructureDefinition-mii-pr-medikation-medication-request.html">MII_PR_Medikation_MedicationRequest</a>
                 <span id="ips_4">
-... <button onclick="var s = document.getElementById('ips_4'); s.innerHTML = document.getElementById('ips2_4').innerHTML; var a = s.querySelector('a'); if (a) a.focus();" style="cursor: pointer; border: 1px grey solid; background-color: #fcdcb3; padding: 0 3px; margin: 0; color: black; font: inherit" type="button">Show 19 more</button>                </span>
+... <button data-fhir-target="ips_4" data-fhir-action="show-more" data-fhir-source="ips2_4" style="cursor: pointer; border: 1px grey solid; background-color: #fcdcb3; padding: 0 3px; margin: 0; color: black; font: inherit" type="button">Show 19 more</button>                </span>
                 <span style="display: none" id="ips2_4">
 , <a href="Medication-mii-exa-medikation-medication-ass-100.html">Medication/mii-exa-medikation-medication-ass-100</a>, <a href="Medication-mii-exa-medikation-medication-caelyx.html">Medication/mii-exa-medikation-medication-caelyx</a>, <a href="Medication-mii-exa-medikation-medication-calcium.html">Medication/mii-exa-medikation-medication-calcium</a>, <a href="Medication-mii-exa-medikation-medication-dolomo.html">Medication/mii-exa-medikation-medication-dolomo</a>, <a href="Medication-mii-exa-medikation-medication-dolomo-nacht.html">Medication/mii-exa-medikation-medication-dolomo-nacht</a>, <a href="Medication-mii-exa-medikation-medication-dolomo-tag.html">Medication/mii-exa-medikation-medication-dolomo-tag</a>, <a href="Medication-mii-exa-medikation-medication-glucoseloesung.html">Medication/mii-exa-medikation-medication-glucoseloesung</a>, <a href="Medication-mii-exa-medikation-medication-propofol.html">Medication/mii-exa-medikation-medication-propofol</a>, <a href="Medication-mii-exa-medikation-medication-rezeptur.html">Medication/mii-exa-medikation-medication-rezeptur</a>, <a href="MedicationAdministration-mii-exa-medikation-medication-administration.html">MedicationAdministration/mii-exa-medikation-medication-administration</a>, <a href="MedicationRequest-mii-exa-medikation-medication-request-caelyx.html">MedicationRequest/mii-exa-medikation-medication-request-caelyx</a>, <a href="MedicationStatement-mii-exa-medikation-medication-statement.html">MedicationStatement/mii-exa-medikation-medication-statement</a>, <a href="MedicationStatement-mii-exa-medikation-medication-statement-caelyx.html">MedicationStatement/mii-exa-medikation-medication-statement-caelyx</a>, <a href="MedicationStatement-mii-exa-medikation-medication-statement-concor.html">MedicationStatement/mii-exa-medikation-medication-statement-concor</a>, <a href="MedicationStatement-mii-exa-medikation-medication-statement-ibuprofen.html">MedicationStatement/mii-exa-medikation-medication-statement-ibuprofen</a>, <a href="MedicationStatement-mii-exa-medikation-medication-statement-intravenous-use.html">MedicationStatement/mii-exa-medikation-medication-statement-intravenous-use</a>, <a href="MedicationStatement-mii-exa-medikation-medication-statement-offset.html">MedicationStatement/mii-exa-medikation-medication-statement-offset</a>, <a href="MedicationStatement-mii-exa-medikation-medication-statement-periodisches-intervall.html">MedicationStatement/mii-exa-medikation-medication-statement-periodisches-intervall</a> and <a href="MedicationStatement-mii-exa-medikation-medication-statement-zopiclon.html">MedicationStatement/mii-exa-medikation-medication-statement-zopiclon</a>                </span>
               </li>
@@ -1581,7 +1492,7 @@ die           <a href="https://de.wikipedia.org/wiki/Pharmazentralnummer">Pharma
         </td>
         <td>
 Standard-Terminologien der           <a href="https://standardterms.edqm.eu/">EDQM (European Directorate for the Quality of Medicines and Health Care)</a>
- „Routes and Methods of Administration” und „Pharmaceutical Dose Forms”.
+ „Routes and Methods of Administration" und „Pharmaceutical Dose Forms".
         </td>
       </tr>
       <tr>
@@ -2219,7 +2130,7 @@ Conformance<b class="caret"> </b>          </a>
           Package de.medizininformatikinitiative.kerndatensatz.medikation#2027.0.0-ballot based on           <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>
 .
           Generated 
-            <span title="2026-12-16 08:50:00 +0000">
+            <span title="2026-12-16 09:11:00 +0000">
     2026-12-16
   </span>
 
@@ -2544,10 +2455,10 @@ directly in
  (THO) and
           <code class="language-plaintext highlighter-rouge">hl7.fhir.uv.extensions.r4</code>
 , and those two deliberately so: the IG
-Publisher’s
+Publisher's
           <a href="https://build.fhir.org/ig/FHIR/ig-guidance/versions.html#automatic-packages">automatic-packages rule</a>
 
-consults only this guide’s           <strong>own</strong>
+consults only this guide's           <strong>own</strong>
  dependency list, so without a direct pin
 every build would silently inject the latest THO/extensions release — a
 version pinned by the MII meta package alone cannot control the build
@@ -3232,7 +3143,7 @@ the           <a href="https://de.wikipedia.org/wiki/Pharmazentralnummer">Pharma
         </td>
         <td>
 the standard terminologies of the           <a href="https://standardterms.edqm.eu/">EDQM (European Directorate for the Quality of Medicines and Health Care)</a>
-, “Routes and Methods of Administration” and “Pharmaceutical Dose Forms”.
+, "Routes and Methods of Administration" and "Pharmaceutical Dose Forms".
         </td>
       </tr>
       <tr>
@@ -3474,7 +3385,7 @@ The official, approved version of the information model for the Medikation modul
  whose           <code class="language-plaintext highlighter-rouge">dosageInstruction</code>
  carries the schedule as clock times (          <code class="language-plaintext highlighter-rouge">timing.repeat.timeOfDay</code>
  06:00, 14:00, 22:00), one of the timing schemes of the           <a href="https://ig.fhir.de/igs/medication/index.html">Medication IG DE</a>
- on which the module’s dosage profile builds. That IG does not combine an hourly interval such as “every 8 hours” with clock times: a dosage gives either the interval or the clock times. Each dose actually given is a           <a href="StructureDefinition-mii-pr-medikation-medication-administration.html">MedicationAdministration</a>
+ on which the module's dosage profile builds. That IG does not combine an hourly interval such as "every 8 hours" with clock times: a dosage gives either the interval or the clock times. Each dose actually given is a           <a href="StructureDefinition-mii-pr-medikation-medication-administration.html">MedicationAdministration</a>
  with its own time; in the example both administrations point to the order through           <code class="language-plaintext highlighter-rouge">request</code>
 . The statement on the working list summarizes the regimen and, in the example, points to the order through           <code class="language-plaintext highlighter-rouge">basedOn</code>
 . The order schedules three doses a day; administrations document the doses at 14:03 and 22:10. Whether the scheduled 06:00 dose was given is unknown: neither the order nor the statement shows that a dose was given.

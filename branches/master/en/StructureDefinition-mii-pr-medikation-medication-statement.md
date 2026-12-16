@@ -18,7 +18,7 @@ As best practice, a pause in a medication SHOULD be represented with several Med
 
 * **Current status:** `status` always reflects the current state of the medication and can be searched across systems.
 * **Efficient REST queries:** in combination with the time period, the medication active at a given time can be found with a search on `status`. If only the dosage were changed in an existing resource, every resource would have to be retrieved and analysed.
-* **History preserved:** a `statusReason` (e.g. “paused because of side effects”) would be lost when the existing resource is updated on continuation; separate resources keep it.
+* **History preserved:** a `statusReason` (e.g. "paused because of side effects") would be lost when the existing resource is updated on continuation; separate resources keep it.
 
 **Open question — input welcome.** ISiK does not say which `status` the first MedicationStatement carries. During the pause it is `on-hold` or `stopped`. One current implementation sets the first resource back to `active` once the continuation is documented in a new, `active` MedicationStatement: its `effectivePeriod.start` and `effectivePeriod.end` show that this part has ended, while the status shows that the medication itself is being continued. Feedback on this pattern is welcome.
 

@@ -383,15 +383,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 <ul id="markdown-toc">
   <li><a href="#introduction" id="markdown-toc-introduction">Introduction</a></li>
   <li><a href="#target-audience" id="markdown-toc-target-audience">Target audience</a></li>
-  <li><a href="#description-of-the-medikation-module" id="markdown-toc-description-of-the-medikation-module">Description of the Medikation module</a>    <ul>
-      <li><a href="#stating-the-unit-package" id="markdown-toc-stating-the-unit-package">Stating the unit “package”</a></li>
-      <li><a href="#combination-packages" id="markdown-toc-combination-packages">Combination packages</a></li>
-      <li><a href="#medication-statement" id="markdown-toc-medication-statement">Medication statement</a></li>
-      <li><a href="#medication-plan" id="markdown-toc-medication-plan">Medication plan</a></li>
-      <li><a href="#changing-the-dose-in-a-medication-statement-or-request" id="markdown-toc-changing-the-dose-in-a-medication-statement-or-request">Changing the dose in a medication statement or request</a></li>
-      <li><a href="#medication-administration" id="markdown-toc-medication-administration">Medication administration</a></li>
-    </ul>
-  </li>
+  <li><a href="#description-of-the-medikation-module" id="markdown-toc-description-of-the-medikation-module">Description of the Medikation module</a></li>
   <li><a href="#contents" id="markdown-toc-contents">Contents</a></li>
   <li><a href="#related-guides" id="markdown-toc-related-guides">Related guides</a></li>
   <li><a href="#imprint" id="markdown-toc-imprint">Imprint</a></li>
@@ -407,7 +399,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 <h3 id="introduction">Introduction</h3>
 
-<p>This specification describes the FHIR representation of the Core Dataset (CDS) module <strong>Medikation</strong> of the Medical Informatics Initiative (MII). It covers the module’s use cases and the associated FHIR profiles, extensions and terminology resources in their normative form. The MII Core Dataset enables the standardized secondary use of routine clinical data for medical research.</p>
+<p>This specification describes the FHIR representation of the Core Dataset (CDS) module <strong>Medikation</strong> of the Medical Informatics Initiative (MII). It covers the module's use cases and the associated FHIR profiles, extensions and terminology resources in their normative form. The MII Core Dataset enables the standardized secondary use of routine clinical data for medical research.</p>
 
 <p>The Medikation module carries the data elements for documenting medication orders and administrations as well as medication plans. It is one of the base modules of the MII Core Dataset.</p>
 
@@ -481,7 +473,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 <p>How these resources work together from admission to discharge, and when to use which, is shown on the page <a href="medication-process.html">Medication process</a>.</p>
 
-<h4 id="stating-the-unit-package">Stating the unit “package”</h4>
+<h4 id="stating-the-unit-package">Stating the unit "package"</h4>
 
 <p>For medication information that demonstrably refers to whole packages via the PZN, the unit for the <code class="language-plaintext highlighter-rouge">Medication</code> instance is stated as follows:</p>
 
@@ -505,15 +497,15 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 <p><img src="IG_Medikation_KDS_Kombinationspackungen.png" alt="Combination packages in the Medikation module" /></p>
 
-<p>Combination packages can be represented straightforwardly by nesting <code class="language-plaintext highlighter-rouge">Medication</code> hierarchically, linking from <code class="language-plaintext highlighter-rouge">Item.reference</code> to other <code class="language-plaintext highlighter-rouge">Medication</code> instances. The “upper” <code class="language-plaintext highlighter-rouge">Medication</code> instance thus serves as the package hierarchy and as a container for the actual medication. It also carries the PZN of the combination package. The actual medication (the “sub-medication”) is represented as a complete <code class="language-plaintext highlighter-rouge">Medication</code> instance — each without a PZN, with complete medication data including ASK and, where applicable, ATC.</p>
+<p>Combination packages can be represented straightforwardly by nesting <code class="language-plaintext highlighter-rouge">Medication</code> hierarchically, linking from <code class="language-plaintext highlighter-rouge">Item.reference</code> to other <code class="language-plaintext highlighter-rouge">Medication</code> instances. The "upper" <code class="language-plaintext highlighter-rouge">Medication</code> instance thus serves as the package hierarchy and as a container for the actual medication. It also carries the PZN of the combination package. The actual medication (the "sub-medication") is represented as a complete <code class="language-plaintext highlighter-rouge">Medication</code> instance — each without a PZN, with complete medication data including ASK and, where applicable, ATC.</p>
 
-<p><strong>Orders, statements and administrations of combination packages.</strong> A MedicationRequest, MedicationStatement or MedicationAdministration MUST reference the component that is ordered, taken or administered, i.e. the sub-<code class="language-plaintext highlighter-rouge">Medication</code>; referencing only the “upper” combination-package <code class="language-plaintext highlighter-rouge">Medication</code> is not sufficient, because dose, dose form and timing differ between the components. If a combination package is ordered by its PZN, the order is represented by several MedicationRequests: one for the package, referencing the “upper” <code class="language-plaintext highlighter-rouge">Medication</code>, and one per component, referencing the sub-<code class="language-plaintext highlighter-rouge">Medication</code> and stating how that component is to be taken. The component requests reference the package request via <code class="language-plaintext highlighter-rouge">basedOn</code>. In hospital information systems a combination package is rarely ordered by its PZN; the component itself is usually the subject of the order or statement.</p>
+<p><strong>Orders, statements and administrations of combination packages.</strong> A MedicationRequest, MedicationStatement or MedicationAdministration MUST reference the component that is ordered, taken or administered, i.e. the sub-<code class="language-plaintext highlighter-rouge">Medication</code>; referencing only the "upper" combination-package <code class="language-plaintext highlighter-rouge">Medication</code> is not sufficient, because dose, dose form and timing differ between the components. If a combination package is ordered by its PZN, the order is represented by several MedicationRequests: one for the package, referencing the "upper" <code class="language-plaintext highlighter-rouge">Medication</code>, and one per component, referencing the sub-<code class="language-plaintext highlighter-rouge">Medication</code> and stating how that component is to be taken. The component requests reference the package request via <code class="language-plaintext highlighter-rouge">basedOn</code>. In hospital information systems a combination package is rarely ordered by its PZN; the component itself is usually the subject of the order or statement.</p>
 
 <h4 id="medication-statement">Medication statement</h4>
 
 <p>For documenting medication events independent of an order or an administration — for example in medication plans, or where patients state their own medication.</p>
 
-<p>A medication administration differs from a medication statement in that it carries fuller information about the administration, based on the actual administration data. A medication statement is therefore usually less specific. It does not prescribe documenting exactly when the medication was administered, only that a report of its intake exists — where information on time, amount or rate, or even the medicinal product itself, may be missing, incomplete or less precise. The information may come from the patient’s memory, from a prescription, or from a medication list.</p>
+<p>A medication administration differs from a medication statement in that it carries fuller information about the administration, based on the actual administration data. A medication statement is therefore usually less specific. It does not prescribe documenting exactly when the medication was administered, only that a report of its intake exists — where information on time, amount or rate, or even the medicinal product itself, may be missing, incomplete or less precise. The information may come from the patient's memory, from a prescription, or from a medication list.</p>
 
 <p>As a minimum, the active ingredient should be retrievable for a medication. At a further stage of expansion the following data elements should also be made available, depending on the source data:</p>
 
@@ -646,7 +638,7 @@ the module-specific <a href="security-and-privacy.html">Security and Privacy</a>
           IG © 2019+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.netzwerk-universitaetsmedizin.de">NUM-DIZ</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.medikation#2027.0.0-ballot based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Generated 
-  <span title="2026-12-16 08:50:00 +0000">
+  <span title="2026-12-16 09:11:00 +0000">
     2026-12-16
   </span>
 

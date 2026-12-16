@@ -23,7 +23,7 @@ Für Wirkstoffe werden als Unique Identifier (Code) vorgeschlagen:
 
 #### Wirkstofftyp
 
-Im Bereich der Wirkstoffe soll die Möglichkeit gegeben werden, bei der Berechnung der Dosisangaben zwischen dem genauen Wirkstoff (der ein Salz, Ester etc. sein kann) und dem reinen Wirkstoff zu unterscheiden, und anzugeben, ob die Berechnung auf dem Derivat (seltener) oder der „reinen”/„allgemeinen (normalisierter)” Substanz (meist) beruht. Aus diesem Grund wurde eine Extension definiert, welche an die Wirkstoffcodierung angehangen werden kann. Diese Extension verweist auf ein ValueSet, welches folgende Codes beinhaltet:
+Im Bereich der Wirkstoffe soll die Möglichkeit gegeben werden, bei der Berechnung der Dosisangaben zwischen dem genauen Wirkstoff (der ein Salz, Ester etc. sein kann) und dem reinen Wirkstoff zu unterscheiden, und anzugeben, ob die Berechnung auf dem Derivat (seltener) oder der „reinen"/„allgemeinen (normalisierter)" Substanz (meist) beruht. Aus diesem Grund wurde eine Extension definiert, welche an die Wirkstoffcodierung angehangen werden kann. Diese Extension verweist auf ein ValueSet, welches folgende Codes beinhaltet:
 
 * IN (ingredient – allgemeiner Wirkstoff),
 * PIN (precise ingredient – genauer Wirkstoff),
@@ -66,10 +66,10 @@ Bei kombinierten Arzneimittelpackungen, d. h. das Arzneimittel besteht aus mehre
 
 Für die Anwendungsart und Darreichungsform sollen genutzt werden:
 
-* Standard-Terminologien der [EDQM (European Directorate for the Quality of Medicines and Health Care)](https://standardterms.edqm.eu/) „Routes and Methods of Administration” und „Pharmaceutical Dose Forms”.
+* Standard-Terminologien der [EDQM (European Directorate for the Quality of Medicines and Health Care)](https://standardterms.edqm.eu/) „Routes and Methods of Administration" und „Pharmaceutical Dose Forms".
 * Alternativ kann die Bezeichnung einer Darreichungsform in Form des IFA-Codes angegeben werden. Vorgaben gemäß KBV Medikationsplan. Schlüsseltabelle: [https://applications.kbv.de/S_BMP_DARREICHUNGSFORM_V1.02.xhtml](https://applications.kbv.de/S_BMP_DARREICHUNGSFORM_V1.02.xhtml)
 
-Bevorzugt sollten hier die Standard-Terminologien der EDQM verwendet werden, da sie zu den ISO-Standards zur „Identification of Medicinal Products” konform sind.
+Bevorzugt sollten hier die Standard-Terminologien der EDQM verwendet werden, da sie zu den ISO-Standards zur „Identification of Medicinal Products" konform sind.
 
 #### Kontext der Anwendung von Medikation
 

@@ -360,16 +360,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
     <p><!-- white space is critical inside of capture --></p>
 <div class="markdown-toc">
 <ul id="markdown-toc">
-  <li><a href="#beschreibung-des-moduls-medikation" id="markdown-toc-beschreibung-des-moduls-medikation">Beschreibung des Moduls „Medikation”</a>    <ul>
-      <li><a href="#angabe-der-einheit-packung" id="markdown-toc-angabe-der-einheit-packung">Angabe der Einheit „Packung”</a></li>
-      <li><a href="#kombinationspackungen" id="markdown-toc-kombinationspackungen">Kombinationspackungen</a></li>
-      <li><a href="#medikationseintrag" id="markdown-toc-medikationseintrag">Medikationseintrag</a></li>
-      <li><a href="#medikationsplan" id="markdown-toc-medikationsplan">Medikationsplan</a></li>
-      <li><a href="#medikationsverordnung-arzneimittelanforderung" id="markdown-toc-medikationsverordnung-arzneimittelanforderung">Medikationsverordnung (Arzneimittelanforderung)</a></li>
-      <li><a href="#änderung-der-dosis-bei-medikationseintrag-und--verordnung" id="markdown-toc-änderung-der-dosis-bei-medikationseintrag-und--verordnung">Änderung der Dosis bei Medikationseintrag und -verordnung</a></li>
-      <li><a href="#medikationsverabreichung" id="markdown-toc-medikationsverabreichung">Medikationsverabreichung</a></li>
-    </ul>
-  </li>
+  <li><a href="#beschreibung-des-moduls-medikation" id="markdown-toc-beschreibung-des-moduls-medikation">Beschreibung des Moduls „Medikation"</a></li>
   <li><a href="#impressum" id="markdown-toc-impressum">Impressum</a></li>
   <li><a href="#ansprechpartner" id="markdown-toc-ansprechpartner">Ansprechpartner</a></li>
   <li><a href="#autoren-in-alphabetischer-reihenfolge" id="markdown-toc-autoren-in-alphabetischer-reihenfolge">Autoren (in alphabetischer Reihenfolge)</a></li>
@@ -410,7 +401,7 @@ Im Folgenden werden die Use Cases des Moduls sowie die dazugehörigen FHIR-Profi
   </tbody>
 </table>
 
-<h3 id="beschreibung-des-moduls-medikation">Beschreibung des Moduls „Medikation”</h3>
+<h3 id="beschreibung-des-moduls-medikation">Beschreibung des Moduls „Medikation"</h3>
 
 <p><img src="7_Abbilding_Medikation_de.jpg" alt="Informationsmodell des Moduls Medikation" /></p>
 
@@ -452,7 +443,7 @@ Im Folgenden werden die Use Cases des Moduls sowie die dazugehörigen FHIR-Profi
 
 <p>Wie diese Ressourcen von der Aufnahme bis zur Entlassung zusammenspielen und wann welche verwendet wird, zeigt die Seite <a href="medication-process.html">Medikationsprozess</a>.</p>
 
-<h4 id="angabe-der-einheit-packung">Angabe der Einheit „Packung”</h4>
+<h4 id="angabe-der-einheit-packung">Angabe der Einheit „Packung"</h4>
 
 <p>Für Medikationsangaben, die sich nachweislich über die PZN auf ganze Packungen beziehen, wird die Einheit für die Instanz von <code class="language-plaintext highlighter-rouge">Medication</code> wie folgt angegeben:</p>
 
@@ -478,9 +469,9 @@ Im Folgenden werden die Use Cases des Moduls sowie die dazugehörigen FHIR-Profi
 
 <p><img src="IG_Medikation_KDS_Kombinationspackungen.png" alt="Kombinationspackungen im Modul Medikation" /></p>
 
-<p>Kombinationspackungen können auf einfache Weise durch eine hierarchische Schachtelung der <code class="language-plaintext highlighter-rouge">Medication</code> über eine Verknüpfung ausgehend von <code class="language-plaintext highlighter-rouge">Item.reference</code> auf andere <code class="language-plaintext highlighter-rouge">Medication</code>-Instanzen dargestellt werden. Damit dient die „obere” <code class="language-plaintext highlighter-rouge">Medication</code>-Instanz als Packungshierarchie und als Container der eigentlichen Medikation. Sie enthält auch die entsprechende PZN der Kombinationspackung. Die eigentliche Medikation („Untermedikation”) wird als vollständige <code class="language-plaintext highlighter-rouge">Medication</code>-Instanz abgebildet — jeweils ohne PZN, mit vollständigen Medikationsdaten mit ASK und ggf. ATC.</p>
+<p>Kombinationspackungen können auf einfache Weise durch eine hierarchische Schachtelung der <code class="language-plaintext highlighter-rouge">Medication</code> über eine Verknüpfung ausgehend von <code class="language-plaintext highlighter-rouge">Item.reference</code> auf andere <code class="language-plaintext highlighter-rouge">Medication</code>-Instanzen dargestellt werden. Damit dient die „obere" <code class="language-plaintext highlighter-rouge">Medication</code>-Instanz als Packungshierarchie und als Container der eigentlichen Medikation. Sie enthält auch die entsprechende PZN der Kombinationspackung. Die eigentliche Medikation („Untermedikation") wird als vollständige <code class="language-plaintext highlighter-rouge">Medication</code>-Instanz abgebildet — jeweils ohne PZN, mit vollständigen Medikationsdaten mit ASK und ggf. ATC.</p>
 
-<p><strong>Verordnung, Medikationseintrag und Verabreichung von Kombinationspackungen.</strong> Eine MedicationRequest, MedicationStatement oder MedicationAdministration MUSS die Komponente referenzieren, die verordnet, eingenommen oder verabreicht wird, also die Untermedikation; ein Verweis nur auf die „obere” <code class="language-plaintext highlighter-rouge">Medication</code> der Kombinationspackung genügt nicht, weil sich Dosis, Darreichungsform und Einnahmezeitpunkt der Komponenten unterscheiden. Wird eine Kombinationspackung über ihre PZN verordnet, wird die Verordnung durch mehrere MedicationRequests abgebildet: eine für die Packung, die auf die „obere” <code class="language-plaintext highlighter-rouge">Medication</code> verweist, und je eine pro Komponente, die auf die Untermedikation verweist und angibt, wie diese Komponente einzunehmen ist. Die Verordnungen der Komponenten verweisen über <code class="language-plaintext highlighter-rouge">basedOn</code> auf die Verordnung der Packung. In Krankenhausinformationssystemen werden Kombinationspackungen kaum über die PZN verordnet; Gegenstand der Verordnung oder des Medikationseintrags ist in der Regel direkt die Komponente.</p>
+<p><strong>Verordnung, Medikationseintrag und Verabreichung von Kombinationspackungen.</strong> Eine MedicationRequest, MedicationStatement oder MedicationAdministration MUSS die Komponente referenzieren, die verordnet, eingenommen oder verabreicht wird, also die Untermedikation; ein Verweis nur auf die „obere" <code class="language-plaintext highlighter-rouge">Medication</code> der Kombinationspackung genügt nicht, weil sich Dosis, Darreichungsform und Einnahmezeitpunkt der Komponenten unterscheiden. Wird eine Kombinationspackung über ihre PZN verordnet, wird die Verordnung durch mehrere MedicationRequests abgebildet: eine für die Packung, die auf die „obere" <code class="language-plaintext highlighter-rouge">Medication</code> verweist, und je eine pro Komponente, die auf die Untermedikation verweist und angibt, wie diese Komponente einzunehmen ist. Die Verordnungen der Komponenten verweisen über <code class="language-plaintext highlighter-rouge">basedOn</code> auf die Verordnung der Packung. In Krankenhausinformationssystemen werden Kombinationspackungen kaum über die PZN verordnet; Gegenstand der Verordnung oder des Medikationseintrags ist in der Regel direkt die Komponente.</p>
 
 <h4 id="medikationseintrag">Medikationseintrag</h4>
 
@@ -538,7 +529,7 @@ Im Folgenden werden die Use Cases des Moduls sowie die dazugehörigen FHIR-Profi
   <li>Buckow, Karoline — TMF – Technologie- und Methodenplattform für die vernetzte medizinische Forschung e. V.</li>
 </ul>
 
-<p>Fragen zu der vorliegenden Publikation können jederzeit unter <a href="https://chat.fhir.org">chat.fhir.org</a> im Stream „german/mi-initiative” gestellt werden.</p>
+<p>Fragen zu der vorliegenden Publikation können jederzeit unter <a href="https://chat.fhir.org">chat.fhir.org</a> im Stream „german/mi-initiative" gestellt werden.</p>
 
 <p>Anmerkungen und Kritik werden in Form von Issues im <a href="https://github.com/medizininformatik-initiative/kerndatensatzmodul-medikation/issues">GitHub-Repository</a> stets gern entgegengenommen.</p>
 
@@ -609,7 +600,7 @@ Im Folgenden werden die Use Cases des Moduls sowie die dazugehörigen FHIR-Profi
           IG © 2019+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.netzwerk-universitaetsmedizin.de">NUM-DIZ</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.medikation#2027.0.0-ballot basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Erstellt 
-  <span title="2026-12-16 08:50:00 +0000">
+  <span title="2026-12-16 09:11:00 +0000">
     2026-12-16
   </span>
 

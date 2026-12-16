@@ -13,7 +13,7 @@ Die vorliegende Spezifikation beschreibt die FHIR-Repräsentation des Kerndatens
 | Status | active |
 | Realm | DE |
 
-### Beschreibung des Moduls „Medikation”
+### Beschreibung des Moduls „Medikation"
 
 ![](7_Abbilding_Medikation_de.jpg)
 
@@ -49,7 +49,7 @@ Entsprechend ihres Anwendungsbereiches stehen fünf Teilmodule für die Dokument
 
 Wie diese Ressourcen von der Aufnahme bis zur Entlassung zusammenspielen und wann welche verwendet wird, zeigt die Seite [Medikationsprozess](medication-process.md).
 
-#### Angabe der Einheit „Packung”
+#### Angabe der Einheit „Packung"
 
 Für Medikationsangaben, die sich nachweislich über die PZN auf ganze Packungen beziehen, wird die Einheit für die Instanz von `Medication` wie folgt angegeben:
 
@@ -77,9 +77,9 @@ Für Medikationsangaben, die sich nachweislich über die PZN auf ganze Packungen
 
 ![](IG_Medikation_KDS_Kombinationspackungen.png)
 
-Kombinationspackungen können auf einfache Weise durch eine hierarchische Schachtelung der `Medication` über eine Verknüpfung ausgehend von `Item.reference` auf andere `Medication`-Instanzen dargestellt werden. Damit dient die „obere” `Medication`-Instanz als Packungshierarchie und als Container der eigentlichen Medikation. Sie enthält auch die entsprechende PZN der Kombinationspackung. Die eigentliche Medikation („Untermedikation”) wird als vollständige `Medication`-Instanz abgebildet — jeweils ohne PZN, mit vollständigen Medikationsdaten mit ASK und ggf. ATC.
+Kombinationspackungen können auf einfache Weise durch eine hierarchische Schachtelung der `Medication` über eine Verknüpfung ausgehend von `Item.reference` auf andere `Medication`-Instanzen dargestellt werden. Damit dient die „obere" `Medication`-Instanz als Packungshierarchie und als Container der eigentlichen Medikation. Sie enthält auch die entsprechende PZN der Kombinationspackung. Die eigentliche Medikation („Untermedikation") wird als vollständige `Medication`-Instanz abgebildet — jeweils ohne PZN, mit vollständigen Medikationsdaten mit ASK und ggf. ATC.
 
-**Verordnung, Medikationseintrag und Verabreichung von Kombinationspackungen.** Eine MedicationRequest, MedicationStatement oder MedicationAdministration MUSS die Komponente referenzieren, die verordnet, eingenommen oder verabreicht wird, also die Untermedikation; ein Verweis nur auf die „obere” `Medication` der Kombinationspackung genügt nicht, weil sich Dosis, Darreichungsform und Einnahmezeitpunkt der Komponenten unterscheiden. Wird eine Kombinationspackung über ihre PZN verordnet, wird die Verordnung durch mehrere MedicationRequests abgebildet: eine für die Packung, die auf die „obere” `Medication` verweist, und je eine pro Komponente, die auf die Untermedikation verweist und angibt, wie diese Komponente einzunehmen ist. Die Verordnungen der Komponenten verweisen über `basedOn` auf die Verordnung der Packung. In Krankenhausinformationssystemen werden Kombinationspackungen kaum über die PZN verordnet; Gegenstand der Verordnung oder des Medikationseintrags ist in der Regel direkt die Komponente.
+**Verordnung, Medikationseintrag und Verabreichung von Kombinationspackungen.** Eine MedicationRequest, MedicationStatement oder MedicationAdministration MUSS die Komponente referenzieren, die verordnet, eingenommen oder verabreicht wird, also die Untermedikation; ein Verweis nur auf die „obere" `Medication` der Kombinationspackung genügt nicht, weil sich Dosis, Darreichungsform und Einnahmezeitpunkt der Komponenten unterscheiden. Wird eine Kombinationspackung über ihre PZN verordnet, wird die Verordnung durch mehrere MedicationRequests abgebildet: eine für die Packung, die auf die „obere" `Medication` verweist, und je eine pro Komponente, die auf die Untermedikation verweist und angibt, wie diese Komponente einzunehmen ist. Die Verordnungen der Komponenten verweisen über `basedOn` auf die Verordnung der Packung. In Krankenhausinformationssystemen werden Kombinationspackungen kaum über die PZN verordnet; Gegenstand der Verordnung oder des Medikationseintrags ist in der Regel direkt die Komponente.
 
 #### Medikationseintrag
 
@@ -131,7 +131,7 @@ Dieser Leitfaden ist im Rahmen der Medizininformatik-Initiative erstellt worden 
 * Saß, Julian — Berlin Institute of Health at Charité (BIH)
 * Buckow, Karoline — TMF – Technologie- und Methodenplattform für die vernetzte medizinische Forschung e. V.
 
-Fragen zu der vorliegenden Publikation können jederzeit unter [chat.fhir.org](https://chat.fhir.org) im Stream „german/mi-initiative” gestellt werden.
+Fragen zu der vorliegenden Publikation können jederzeit unter [chat.fhir.org](https://chat.fhir.org) im Stream „german/mi-initiative" gestellt werden.
 
 Anmerkungen und Kritik werden in Form von Issues im [GitHub-Repository](https://github.com/medizininformatik-initiative/kerndatensatzmodul-medikation/issues) stets gern entgegengenommen.
 
