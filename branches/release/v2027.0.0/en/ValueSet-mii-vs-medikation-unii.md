@@ -98,7 +98,7 @@ No Expansion for this valueset (Unsupported Code System Version)
     "valueContactDetail" : {
       "telecom" : [{
         "system" : "email",
-        "value" : "thomas.debertshaeuser@charite.de"
+        "value" : "julian.sass@charite.de"
       }]
     }
   },

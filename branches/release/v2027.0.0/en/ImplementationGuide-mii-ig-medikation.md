@@ -165,7 +165,7 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
     "valueContactDetail" : {
       "telecom" : [{
         "system" : "email",
-        "value" : "thomas.debertshaeuser@charite.de"
+        "value" : "julian.sass@charite.de"
       }]
     }
   },

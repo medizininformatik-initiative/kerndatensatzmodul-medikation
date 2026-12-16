@@ -96,7 +96,7 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
     "valueContactDetail" : {
       "telecom" : [{
         "system" : "email",
-        "value" : "thomas.debertshaeuser@charite.de"
+        "value" : "julian.sass@charite.de"
       }]
     }
   },

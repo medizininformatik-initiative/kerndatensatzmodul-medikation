@@ -123,7 +123,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-medikation
     "valueContactDetail" : {
       "telecom" : [{
         "system" : "email",
-        "value" : "thomas.debertshaeuser@charite.de"
+        "value" : "julian.sass@charite.de"
       }]
     }
   },
