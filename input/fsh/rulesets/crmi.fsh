@@ -88,7 +88,7 @@ RuleSet: CRMIArtifactContributors
 * ^extension[=].valueContactDetail.name = "Taskforce Core Data Set"
 * ^extension[+].url = "http://hl7.org/fhir/StructureDefinition/artifact-editor"
 * ^extension[=].valueContactDetail.telecom[+].system = #email
-* ^extension[=].valueContactDetail.telecom[=].value = "thomas.debertshaeuser@charite.de"
+* ^extension[=].valueContactDetail.telecom[=].value = "julian.sass@charite.de"
 * ^extension[+].url = "http://hl7.org/fhir/StructureDefinition/artifact-reviewer"
 * ^extension[=].valueContactDetail.name = "Interoperability Working Group"
 * ^extension[=].valueContactDetail.telecom[+].system = #url
@@ -114,7 +114,7 @@ RuleSet: CRMIArtifactContributorsInstance
 * extension[=].valueContactDetail.name = "Taskforce Core Data Set"
 * extension[+].url = "http://hl7.org/fhir/StructureDefinition/artifact-editor"
 * extension[=].valueContactDetail.telecom[+].system = #email
-* extension[=].valueContactDetail.telecom[=].value = "thomas.debertshaeuser@charite.de"
+* extension[=].valueContactDetail.telecom[=].value = "julian.sass@charite.de"
 * extension[+].url = "http://hl7.org/fhir/StructureDefinition/artifact-reviewer"
 * extension[=].valueContactDetail.name = "Interoperability Working Group"
 * extension[=].valueContactDetail.telecom[+].system = #url
