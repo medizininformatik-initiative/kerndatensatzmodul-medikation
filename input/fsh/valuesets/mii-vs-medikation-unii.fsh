@@ -21,4 +21,4 @@ Description: "Enthaelt Unique Ingredient Identifier (UNII-Codes)"
 * ^status = #active
 * ^experimental = false
 * ^date = "2025-11-05"
-* include codes from system $unii|20250702
+* include codes from system $unii|20260226

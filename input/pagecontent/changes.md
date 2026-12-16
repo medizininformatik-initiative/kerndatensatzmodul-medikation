@@ -83,6 +83,8 @@ Further changes:
   Edition 2025-07-01, as the MII
   [Terminology Version Policy](https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Terminology-Version-Policy)
   sets for 2027.
+* `Changed`: [MII VS Medikation UNII](ValueSet-mii-vs-medikation-unii.html) — UNII version 20250702 → 20260226.
+  The MII terminology server no longer provides the previous version, so the ValueSet could not be expanded.
 
 **Version 2027.0.0-ballot** — 2026-09-11
 
