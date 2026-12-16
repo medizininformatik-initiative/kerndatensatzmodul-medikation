@@ -1,19 +1,6 @@
-# MII VS Medikation ATC - MII IG Medikation v2027.0.0-ballot
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII VS Medikation ATC**
+# MII VS Medikation ATC - MII IG Medikation v2027.0.0
 
 ## ValueSet: MII VS Medikation ATC 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/ValueSet/mii-vs-medikation-atc | *Version*:2027.0.0-ballot |
-| Active Stand: 2025-03-19 | *Maschinenlesbarer Name*:MII_VS_Medikation_ATC |
-| **Copyright/Rechtliches**: WHO, BfArM 1994 - 2026 - Die Erstellung erfolgt unter Verwendung der maschinenlesbaren Fassung des Bundesinstituts für Arzneimittel und Medizinprodukte (BfArM). | |
-
- 
-Enthaelt ATC-Codes der Versionen 2018 bis 2026 
 
  **References** 
 
@@ -48,7 +35,7 @@ Enthaelt ATC-Codes der Versionen 2018 bis 2026
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -84,12 +71,6 @@ Enthaelt ATC-Codes der Versionen 2018 bis 2026
     }
   },
   {
-    "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
-    "valuePeriod" : {
-      "start" : "2027"
-    }
-  },
-  {
     "url" : "http://hl7.org/fhir/StructureDefinition/artifact-topic",
     "valueCodeableConcept" : {
       "coding" : [{
@@ -118,7 +99,7 @@ Enthaelt ATC-Codes der Versionen 2018 bis 2026
     "valueContactDetail" : {
       "telecom" : [{
         "system" : "email",
-        "value" : "thomas.debertshaeuser@charite.de"
+        "value" : "julian.sass@charite.de"
       }]
     }
   },
@@ -161,10 +142,6 @@ Enthaelt ATC-Codes der Versionen 2018 bis 2026
         "value" : "https://www.medizininformatik-initiative.de/en/collaboration/national-steering-committee"
       }]
     }
-  },
-  {
-    "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-09"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/artifact-versionAlgorithm",
@@ -183,9 +160,19 @@ Enthaelt ATC-Codes der Versionen 2018 bis 2026
         "display" : "Creative Commons Attribution 4.0 International"
       }]
     }
+  },
+  {
+    "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
+    "valueDate" : "2026-12-08"
+  },
+  {
+    "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
+    "valuePeriod" : {
+      "start" : "2027"
+    }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/ValueSet/mii-vs-medikation-atc",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_VS_Medikation_ATC",
   "title" : "MII VS Medikation ATC",
   "status" : "active",

@@ -1,7 +1,4 @@
-# Code Systems - MII IG Medikation v2027.0.0-ballot
-
-* [**Table of Contents**](toc.md)
-* **Code Systems**
+# Code Systems - MII IG Medikation v2027.0.0
 
 ## Code Systems
 
@@ -32,7 +29,7 @@ For active ingredients it should be possible, when calculating dose information,
 * `PIN` — precise ingredient
 * `MIN` — multiple ingredients, combination code for several active ingredients
 
-See the extensions [Wirkstofftyp](StructureDefinition-mii-ex-medikation-wirkstofftyp.md) and [Wirkstoffrelation](StructureDefinition-mii-ex-medikation-wirkstoffrelation.md).
+Since version 2027.0.0 the profiles use the extension [WirkstofftypEX](https://simplifier.net/packages/de.basisprofil.r4/1.6.0/files/3644264) and the code system [WirkstofftypCS](https://simplifier.net/packages/de.basisprofil.r4/1.6.0/files/3644187) from the German base profiles; the MII extension and code system are deprecated. See the extensions [Wirkstofftyp](StructureDefinition-mii-ex-medikation-wirkstofftyp.md) (deprecated) and [Wirkstoffrelation](StructureDefinition-mii-ex-medikation-wirkstoffrelation.md).
 
 #### Sales status of a PZN
 

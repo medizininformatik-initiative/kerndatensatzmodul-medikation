@@ -1,18 +1,10 @@
-# MII CS Medikation Wirkstofftyp - MII IG Medikation v2027.0.0-ballot
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII CS Medikation Wirkstofftyp**
+# MII CS Medikation Wirkstofftyp - MII IG Medikation v2027.0.0
 
 ## CodeSystem: MII CS Medikation Wirkstofftyp 
 
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/wirkstofftyp | *Version*:2027.0.0-ballot |
-| Active Stand: 2024-11-14 | *Maschinenlesbarer Name*:MII_CS_Medikation_Wirkstofftyp |
+### Hinweis
 
- 
-Codes zur Differenzierung von Wirkstoffen zwischen genauer Substanz (z.B. Salz, Ester etc.), allgemeiner (normalisierter) Substanz und Kombinationscode für mehrere Wirkstoffe. 
+**Veraltet (deprecated) — Stilllegung geplant.** Seit Version 2027.0.0 verwendet das Profil [MII PR Medikation Medication](StructureDefinition-mii-pr-medikation-medication.md) dieses Artefakt nicht mehr. Der Wirkstofftyp wird mit der Extension [WirkstofftypEX](https://simplifier.net/packages/de.basisprofil.r4/1.6.0/files/3644264) und dem CodeSystem [WirkstofftypCS](https://simplifier.net/packages/de.basisprofil.r4/1.6.0/files/3644187) aus den deutschen Basisprofilen (`de.basisprofil.r4` 1.6.0) angegeben. Diese Extension ist aus der ursprünglichen MII-Extension hervorgegangen: Sie hat denselben Kontext (`Medication.ingredient`) und dieselben Codes (`IN`, `PIN`, `MIN`), und ISiK (z. B. [ISiK Medikament, Stufe 6](https://gematik.github.io/spec-ISiK-Basismodul/main-stufe-6/ISiK-Medikation/en/StructureDefinition-ISiKMedikament.html)) sowie weitere deutsche Spezifikationen verwenden sie. Eine gemeinsame Extension vermeidet zwei parallele Artefakte für dasselbe Konzept. Die MII-Extension, das ValueSet und das CodeSystem bleiben für bestehende Daten in diesem Leitfaden und werden in einem späteren Release auf `retired` gesetzt. Daten, die noch die MII-Extension verwenden, lösen die Warnung `mii-med-2` aus. Die ConceptMap [MII CM Medikation Wirkstofftyp](ConceptMap-mii-cm-medikation-wirkstofftyp.md) bildet die MII-Codes auf `WirkstofftypCS` ab.
 
 Dieses CodeSystem wird in der Definition der folgenden ValueSets referenziert:
 
@@ -38,7 +30,7 @@ Dieses CodeSystem wird in der Definition der folgenden ValueSets referenziert:
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -69,16 +61,6 @@ Dieses CodeSystem wird in der Definition der folgenden ValueSets referenziert:
     }
   },
   {
-    "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-09"
-  },
-  {
-    "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
-    "valuePeriod" : {
-      "start" : "2027"
-    }
-  },
-  {
     "url" : "http://hl7.org/fhir/StructureDefinition/artifact-author",
     "valueContactDetail" : {
       "telecom" : [{
@@ -98,7 +80,7 @@ Dieses CodeSystem wird in der Definition der folgenden ValueSets referenziert:
     "valueContactDetail" : {
       "telecom" : [{
         "system" : "email",
-        "value" : "thomas.debertshaeuser@charite.de"
+        "value" : "julian.sass@charite.de"
       }]
     }
   },
@@ -168,9 +150,19 @@ Dieses CodeSystem wird in der Definition der folgenden ValueSets referenziert:
         "display" : "Creative Commons Attribution 4.0 International"
       }]
     }
+  },
+  {
+    "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
+    "valueDate" : "2026-12-08"
+  },
+  {
+    "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
+    "valuePeriod" : {
+      "start" : "2027"
+    }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/wirkstofftyp",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_CS_Medikation_Wirkstofftyp",
   "_name" : {
     "extension" : [{

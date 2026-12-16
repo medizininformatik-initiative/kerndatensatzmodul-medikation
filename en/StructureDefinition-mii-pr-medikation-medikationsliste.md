@@ -1,18 +1,6 @@
-# MII PR Medikation Medikationsliste - MII IG Medikation v2027.0.0-ballot
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII PR Medikation Medikationsliste**
+# MII PR Medikation Medikationsliste - MII IG Medikation v2027.0.0
 
 ## Resource Profile: MII PR Medikation Medikationsliste 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/medikationsliste | *Version*:2027.0.0-ballot |
-| Active as of 2024-11-13 | *Computable Name*:MII_PR_Medikation_Medikationsliste |
-
- 
-List of discrete medications e.g. for documentation of admission or discharge medication. 
 
 ### Content
 
@@ -29,7 +17,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 ### Formal Views of Profile Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 
@@ -51,7 +39,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-medikation
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -87,7 +75,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-medikation
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-09"
+    "valueDate" : "2026-12-08"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
@@ -124,7 +112,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-medikation
     "valueContactDetail" : {
       "telecom" : [{
         "system" : "email",
-        "value" : "thomas.debertshaeuser@charite.de"
+        "value" : "julian.sass@charite.de"
       }]
     }
   },
@@ -187,7 +175,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-medikation
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/medikationsliste",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_PR_Medikation_Medikationsliste",
   "_name" : {
     "extension" : [{

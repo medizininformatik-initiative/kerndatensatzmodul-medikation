@@ -3,10 +3,11 @@
 <!DOCTYPE HTML>
 
 
+
 <html xml:lang="de" xmlns="http://www.w3.org/1999/xhtml" lang="de" dir="ltr">
-  <head>
+  <head><meta http-equiv="Content-Security-Policy" content="script-src &#39;self&#39; https://*.googletagmanager.com https://hl7.org/fhir/history-cm.js https://hl7.org/fhir/assets-hist/js/jquery.js https://hl7.org/fhir/plain-lang.js; object-src &#39;none&#39;; base-uri &#39;none&#39;"/>
     <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
-    <title>Änderungshistorie - MII IG Medikation v2027.0.0-ballot</title>
+    <title>Änderungshistorie - MII IG Medikation v2027.0.0</title>
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     <meta name="author" content="http://hl7.org/fhir"/>
@@ -20,9 +21,9 @@
     <link href="assets/css/pygments-manni.css" rel="stylesheet"/>
     <link href="assets/css/jquery-ui.css" rel="stylesheet"/>
   	<link href="assets/css/prism.css" rel="stylesheet" />
+    <link href="assets/css/liquid.css" rel="stylesheet" />
     <link href="assets/css/project.css" rel="stylesheet"/>
-  	<link href="assets/css/cqf.css" rel="stylesheet" />
-    <!-- Branding override for the fhir2.base.template CSS placeholder
+  	<!-- Branding override for the fhir2.base.template CSS placeholder
      (base ships includes/fragment-css.html as a single comment; it is included
      in <head> AFTER all base stylesheets, so the linked files win the
      cascade).
@@ -47,6 +48,7 @@
 
 
     <script type="text/javascript" src="fhir-table-scripts.js"> </script>
+    <script type="text/javascript" src="fhir-publisher-scripts.js"> </script>
     <script type="text/javascript" src="assets/js/direction-management.js"> </script>
 
     <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
@@ -62,10 +64,11 @@
     <link rel="fhir-logo" href="assets/ico/icon-fhir-57.png"/>
     <link rel="shortcut icon" href="assets/ico/favicon.png"/>
   </head>
-  <body onload="document.body.style.opacity='1'">
+  <body>
 
-	  <script src="assets/js/prism.js"></script>
-    <script type="text/javascript" src="assets/js/mermaid.js"></script>
+	  <script type="text/javascript" src="assets/js/prism.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-fhirpath.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-cql.js"></script>
     <script type="text/javascript" src="assets/js/mermaid-init.js"></script>
     <style type="text/css">h2{--heading-prefix:"12"}
     h3,h4,h5,h6{--heading-prefix:"12"}</style>
@@ -138,10 +141,10 @@
 <script src="assets/js/back-to-top.js" defer></script>
 
 
-        <div id="ig-status">
+        <div id="ig-status" data-fhir="generated">
           <p><span style="font-size:12pt;font-weight:bold">MII IG Medikation</span>
             <br/>
-            <span style="display:inline-block;">2027.0.0-ballot - 
+            <span style="display:inline-block;">2027.0.0 - Release
 
 
 
@@ -154,7 +157,7 @@
       </div> <!-- /container -->
     </div>  <!-- /segment-header -->
 
-    <div id="segment-navbar" class="segment">  <!-- segment-navbar -->
+    <div id="segment-navbar" class="segment" data-fhir="generated">  <!-- segment-navbar -->
       <div id="stripe"> </div>
       <div class="container">  <!-- container -->
         <!-- HEADER CONTENT -->
@@ -186,6 +189,7 @@
       <!-- Nur-Link-Eintrag: die Seite "Logische Modelle" (Begründung im Quell-Menü) -->
       <li><a href="logical-models.html">Datensätze und Beschreibungen</a></li>
       <li><a href="uml-diagrams.html">UML-Diagramme</a></li>
+      <li><a href="medication-process.html">Medikationsprozess</a></li>
     </ul>
   </li>
   <li class="dropdown">
@@ -234,18 +238,20 @@
 
 
 
+
 <div style="float: var(--ig-right);padding: 8px 0px;" id="language">
   <div id="select_flg" class="flaglist" style="background-image: url(assets/images/icon_arrow_down.png);background-position: 133px 3px;">
-    <div><img class="flag" alt="flag en" src="assets/images/lang-de.png"/>Deutsch</div>
+    <div><img class="flag" alt="Flagge English" src="assets/images/lang-de.png"/>Deutsch</div>
   </div>
   <div style="float: var(--ig-right); margin: 2px 0px; padding: 1px 0;color: var(--btn-text-color);font-size:12px">Sprache:</div>
  	<div id="flaglist" class="flaglist" style="display: none;position: absolute;right: 0;z-index: 100;background-image: url(assets/images/icon_arrow_up.png);background-position: 133px 3px;">
-    <div><img class="flag" alt="flag de" src="assets/images/lang-de.png"/>Deutsch</div>
+    <div><img class="flag" alt="Flagge de" src="assets/images/lang-de.png"/>Deutsch</div>
 
-    <div><a href="../en/changes.html"><img class="flag" src="assets/images/lang-en.png" alt="flag en"/>English</a></div>
+    <div><a href="../en/changes.html"><img class="flag" src="assets/images/lang-en.png" alt="Flagge en"/>English</a></div>
 
   </div>
 </div>
+
 
 
 
@@ -256,7 +262,7 @@
     </div>  <!-- /segment-navbar -->
     <!--status-bar-->
 
-    <div id="segment-breadcrumb" class="segment">  <!-- segment-breadcrumb -->
+    <div id="segment-breadcrumb" class="segment" data-fhir="generated">  <!-- segment-breadcrumb -->
       <div class="container">  <!-- container -->
         <ul class="breadcrumb">
           <li><a href='toc.html'><b>Inhaltsverzeichnis</b></a></li><li><b>Änderungshistorie</b></li>
@@ -279,11 +285,19 @@ h5:before{color:silver;counter-increment:detail;content:var(--heading-prefix) ".
 h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) "." counter(detail) "." counter(more-detail)" ";}
 </style>
 <div class="col-12">
-  <!--ReleaseHeader--><p id="publish-box">This page is part of the MII Implementation Guide MII IG Medikation (v2027.0.0-ballot: 2027 Ballot 2) based on <a data-no-external="true" href="http://hl7.org/fhir/R4">FHIR (HL7® FHIR® Standard) R4</a>. This is the current published version.  For a full list of available versions, see the <a data-no-external="true" href="https://medizininformatik-initiative.github.io/kerndatensatzmodul-medikation/history.html">Directory of published versions</a></p><!--EndReleaseHeader-->
+  <!--ReleaseHeader--><p id="publish-box">This page is part of the MII Implementation Guide MII IG Medikation (v2027.0.0: Release) based on <a data-no-external="true" href="http://hl7.org/fhir/R4">FHIR (HL7® FHIR® Standard) R4</a>. This is the current published version.  For a full list of available versions, see the <a data-no-external="true" href="https://medizininformatik-initiative.github.io/kerndatensatzmodul-medikation/history.html">Directory of published versions</a></p><!--EndReleaseHeader-->
   <h2>Änderungshistorie</h2>
   
 
 
+
+
+<div class="ig-highlight ig-highlight-grey">
+
+<p>Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde.  Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie <a href="translationinfo.html">hier</a>.</p>
+
+
+</div>
 
 
 
@@ -298,16 +312,97 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 <div>
 <!-- do not remove - needed to prevent Jekyll from adding a p tag to any non block level element in the markdown.-->
 </div>
-
-<p style="border:var(--translation-box-border);background-color:var(--translation-background-color);padding: 5px 5px 5px 5px;">
-
-Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde.  Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie <a href="translationinfo.html">hier</a>.
-
-</p>
-
 <!-- markdownlint-disable MD041 -->
 
 <h3 id="release-notes">Release Notes</h3>
+
+<p><strong>Version 2027.0.0</strong> — 16.12.2026</p>
+
+<p>Finale Version, freigegeben am 08.12.2026.</p>
+
+<!-- Ab 2027.0.0 beginnt jeder Eintrag mit einem Link auf das betroffene Artefakt. -->
+
+<p>Änderungen aus der Ballot-Kommentierung zu 2027.0.0-ballot:</p>
+
+<ul>
+  <li><code class="language-plaintext highlighter-rouge">Changed</code>: <a href="StructureDefinition-mii-pr-medikation-medication.html">MII PR Medikation Medication</a> — <code class="language-plaintext highlighter-rouge">Medication.ingredient</code> ist optional (<code class="language-plaintext highlighter-rouge">1..*</code> → <code class="language-plaintext highlighter-rouge">0..*</code>), sodass ein nur per
+PZN oder ATC kodiertes Fertigarzneimittel ohne Platzhalter-Bestandteil konform ist.
+Die neue Invariante <code class="language-plaintext highlighter-rouge">mii-med-1</code> verlangt einen <code class="language-plaintext highlighter-rouge">code</code> oder mindestens ein <code class="language-plaintext highlighter-rouge">ingredient</code>
+(<a href="https://hl7germany.atlassian.net/browse/HDB-980">HDB-980</a>,
+<a href="https://hl7germany.atlassian.net/browse/HDB-1038">HDB-1038</a>).</li>
+  <li><code class="language-plaintext highlighter-rouge">Changed</code>: <a href="StructureDefinition-mii-pr-medikation-medication-request.html">MII PR Medikation MedicationRequest</a> — <code class="language-plaintext highlighter-rouge">MedicationRequest.doNotPerform</code> ist erlaubt und Must Support
+(<code class="language-plaintext highlighter-rouge">0..0</code> → <code class="language-plaintext highlighter-rouge">0..1</code>), wie in ISiK Stufe 6, sodass ISiK-Verordnungen mit diesem Element
+konform sind (<a href="https://hl7germany.atlassian.net/browse/HDB-984">HDB-984</a>).</li>
+  <li><code class="language-plaintext highlighter-rouge">Changed</code>: <a href="StructureDefinition-mii-pr-medikation-medication.html">MII PR Medikation Medication</a> — <code class="language-plaintext highlighter-rouge">Medication.status</code> ist Must Support, mit dem Hinweis, dass <code class="language-plaintext highlighter-rouge">inactive</code>
+und <code class="language-plaintext highlighter-rouge">entered-in-error</code> ausgewertet werden müssen. Anders als in ISiK Stufe 6 bleibt
+<code class="language-plaintext highlighter-rouge">status</code> optional (<code class="language-plaintext highlighter-rouge">0..1</code>) (<a href="https://hl7germany.atlassian.net/browse/HDB-982">HDB-982</a>).</li>
+  <li><code class="language-plaintext highlighter-rouge">Changed</code>: <a href="StructureDefinition-mii-pr-medikation-medication-administration.html">MII PR Medikation MedicationAdministration</a> — <strong>breaking:</strong> <code class="language-plaintext highlighter-rouge">MedicationAdministration.dosage.dose</code> ist (<em>required</em>)
+an <code class="language-plaintext highlighter-rouge">DosageDoseQuantityDE</code> gebunden, die Bindung, die MedicationRequest und
+MedicationStatement über <code class="language-plaintext highlighter-rouge">DosageDE</code> bereits verwenden. Dosisangaben in anderen
+Einheiten werden ungültig (<a href="https://hl7germany.atlassian.net/browse/HDB-967">HDB-967</a>).</li>
+  <li><code class="language-plaintext highlighter-rouge">Deprecated</code>: <a href="StructureDefinition-mii-pr-medikation-medication.html">MII PR Medikation Medication</a>, <a href="StructureDefinition-mii-ex-medikation-wirkstofftyp.html">MII EX Medikation Wirkstofftyp</a> — der Wirkstofftyp verwendet die Basisprofil-DE-Extension
+<code class="language-plaintext highlighter-rouge">WirkstofftypEX</code> (Codes aus <code class="language-plaintext highlighter-rouge">WirkstofftypCS</code>), wie ISiK. MII-Extension, ValueSet und
+CodeSystem bleiben im Leitfaden, sind veraltet und werden in einem späteren Release stillgelegt;
+die Invariante <code class="language-plaintext highlighter-rouge">mii-med-2</code> warnt bei Verwendung der MII-Extension. Die neue ConceptMap
+<a href="ConceptMap-mii-cm-medikation-wirkstofftyp.html">MII CM Medikation Wirkstofftyp</a> bildet die MII-Codes auf <code class="language-plaintext highlighter-rouge">WirkstofftypCS</code> ab. Beispiele angepasst
+(<a href="https://hl7germany.atlassian.net/browse/HDB-983">HDB-983</a>).</li>
+  <li><code class="language-plaintext highlighter-rouge">Added</code>: <a href="StructureDefinition-mii-pr-medikation-medication-administration.html">MII PR Medikation MedicationAdministration</a> — Hinweis, dass <code class="language-plaintext highlighter-rouge">effective[x]</code> als Best Practice nach ISiK Stufe 6
+sekundengenau angegeben werden SOLL; gröbere Angaben bleiben gültig. MedicationStatement
+bleibt unverändert (<a href="https://hl7germany.atlassian.net/browse/HDB-985">HDB-985</a>).</li>
+  <li><code class="language-plaintext highlighter-rouge">Added</code>: <a href="StructureDefinition-mii-pr-medikation-medication-statement.html">MII PR Medikation MedicationStatement</a>, <a href="StructureDefinition-mii-pr-medikation-medication-administration.html">MII PR Medikation MedicationAdministration</a> — Best Practice aus ISiK Stufe 6 zur Pausierung einer Medikation: mehrere
+Ressourcen statt Überschreiben einer bestehenden. Der Status der ersten Ressource nach einer
+Fortsetzung ist eine offene Frage; eine aktuelle Implementierung ist beschrieben,
+Rückmeldungen sind erwünscht (<a href="https://hl7germany.atlassian.net/browse/HDB-979">HDB-979</a>).</li>
+  <li><code class="language-plaintext highlighter-rouge">Changed</code>: <a href="StructureDefinition-mii-pr-medikation-medication-request.html">MII PR Medikation MedicationRequest</a>, <a href="StructureDefinition-mii-pr-medikation-medication-statement.html">MII PR Medikation MedicationStatement</a>, <a href="StructureDefinition-mii-pr-medikation-medication-administration.html">MII PR Medikation MedicationAdministration</a> — Kombinationspackungen: Verordnung, Medikationseintrag und Verabreichung
+MÜSSEN die Komponente (Untermedikation) referenzieren, nicht nur die Packung. Eine PZN-Verordnung
+einer Packung wird durch eine Packungs-Verordnung plus je eine Verordnung pro Komponente
+(<code class="language-plaintext highlighter-rouge">basedOn</code>) abgebildet; siehe Startseite (<a href="https://hl7germany.atlassian.net/browse/HDB-986">HDB-986</a>).</li>
+  <li><code class="language-plaintext highlighter-rouge">Changed</code>: <a href="uml-diagrams.html">UML-Diagramme</a>, <a href="StructureDefinition-mii-lm-medikation.html">MII LM Medikation</a> — UML-Klassendiagramm und
+logisches Modell zeigen <code class="language-plaintext highlighter-rouge">Bestandteil</code> als optional (<code class="language-plaintext highlighter-rouge">1..*</code> → <code class="language-plaintext highlighter-rouge">0..*</code>), passend zum
+Medication-Profil. Das Diagramm wird jetzt aus der PlantUML-Quelle <code class="language-plaintext highlighter-rouge">Medikation_v2.0.puml</code>
+erzeugt, die das bisherige StarUML-Bild mit gleichen Klassen und gleichem Layout ersetzt
+(<a href="https://hl7germany.atlassian.net/browse/HDB-980">HDB-980</a>,
+<a href="https://hl7germany.atlassian.net/browse/HDB-1038">HDB-1038</a>).</li>
+</ul>
+
+<p>Weitere Änderungen:</p>
+
+<ul>
+  <li><code class="language-plaintext highlighter-rouge">Changed</code>: <a href="StructureDefinition-mii-pr-medikation-medication-request.html">MII PR Medikation MedicationRequest</a>, <a href="StructureDefinition-mii-pr-medikation-medication-statement.html">MII PR Medikation MedicationStatement</a>, <a href="StructureDefinition-mii-pr-medikation-medication-administration.html">MII PR Medikation MedicationAdministration</a> — <strong>breaking:</strong>
+eine ATC-Kodierung in <code class="language-plaintext highlighter-rouge">medicationCodeableConcept</code> (<code class="language-plaintext highlighter-rouge">atcClassDe</code>, <code class="language-plaintext highlighter-rouge">atcClassEn</code>) muss
+<code class="language-plaintext highlighter-rouge">version</code> tragen (<code class="language-plaintext highlighter-rouge">0..1</code> → <code class="language-plaintext highlighter-rouge">1..1</code>, Must Support), wie es das Medication-Profil für
+<code class="language-plaintext highlighter-rouge">Medication.code</code> bereits verlangt. ATC-Codes ändern sich zwischen den Jahresversionen, ein
+Code ohne Version ist daher mehrdeutig. ATC-Kodierungen ohne <code class="language-plaintext highlighter-rouge">version</code> werden ungültig
+(<a href="https://github.com/medizininformatik-initiative/kerndatensatzmodul-medikation/issues/55">#55</a>).</li>
+  <li><code class="language-plaintext highlighter-rouge">Added</code>: <a href="medication-process.html">Medikationsprozess</a> — eine neue Anleitungsseite, die einen
+Krankenhausaufenthalt von der Aufnahme bis zur Entlassung verfolgt und zeigt, wann List,
+MedicationStatement, MedicationRequest und MedicationAdministration verwendet werden und wie
+sie sich referenzieren. Zwei Abbildungen (der Aufenthalt als Swimlanes und eine
+Verordnungsänderung über <code class="language-plaintext highlighter-rouge">priorPrescription</code>) und eine Tabelle „Welche Ressource wofür?“;
+die draw.io-Quelle liegt in <code class="language-plaintext highlighter-rouge">input/images-source/</code>.</li>
+  <li><code class="language-plaintext highlighter-rouge">Fixed</code>: Beispiel-MedicationStatements <a href="MedicationStatement-mii-exa-medikation-medication-statement-periodisches-intervall.html">Marcumar</a>, <a href="MedicationStatement-mii-exa-medikation-medication-statement-concor.html">Concor</a>, <a href="MedicationStatement-mii-exa-medikation-medication-statement-zopiclon.html">Zopiclon</a> — die Dosierungen folgen jetzt
+den Timing-Schemata des Medication IG DE. Das Wochentagsbeispiel verwendet <code class="language-plaintext highlighter-rouge">periodUnit</code> <code class="language-plaintext highlighter-rouge">wk</code>
+mit <code class="language-plaintext highlighter-rouge">frequency</code> = Tage × Tageszeiten (Mo/Mi/Fr abends); die 4-Schema-Beispiele (1-0-0-0,
+0-0-0-1) nennen nur die Tageszeiten mit Dosis statt eigener Dosierungen mit Dosis 0.</li>
+  <li><code class="language-plaintext highlighter-rouge">Fixed</code>: <a href="ImplementationGuide-mii-ig-medikation.html">ImplementationGuide</a> — die Abhängigkeit von
+<code class="language-plaintext highlighter-rouge">de.ihe-d.terminology</code> trägt jetzt eine <code class="language-plaintext highlighter-rouge">ImplementationGuide</code>-uri. Das Paket enthält keine
+ImplementationGuide-Ressource, daher war die erzeugte uri der bloße Paket-Canonical, den der
+IG Publisher als Fehler meldet (<code class="language-plaintext highlighter-rouge">IG_DEPENDENCY_DIRECT</code>).</li>
+  <li><code class="language-plaintext highlighter-rouge">Changed</code>: <a href="ImplementationGuide-mii-ig-medikation.html">ImplementationGuide</a> — Abhängigkeiten
+<code class="language-plaintext highlighter-rouge">hl7.terminology.r4</code> 7.3.0 → 7.5.0 und <code class="language-plaintext highlighter-rouge">hl7.fhir.uv.extensions.r4</code> 5.3.0 → 5.4.1, abgestimmt
+mit dem MII-Metamodul. Das Extensions Pack 5.4.x setzt THO 7.5.0 voraus, daher werden beide
+Pins gemeinsam angehoben.</li>
+  <li><code class="language-plaintext highlighter-rouge">Changed</code>: <a href="ImplementationGuide-mii-ig-medikation.html">ImplementationGuide</a> — Abhängigkeiten
+<code class="language-plaintext highlighter-rouge">de.medizininformatikinitiative.kerndatensatz.meta</code> 2027.0.0-ballot → 2027.0.0 und
+<code class="language-plaintext highlighter-rouge">hl7.fhir.uv.crmi</code> 2.0.0 → 3.0.0-ballot, die Version des MII-Metamoduls.</li>
+  <li><code class="language-plaintext highlighter-rouge">Changed</code>: <a href="Parameters-mii-param-medikation-manifest.html">Manifest-Parameter</a> — SNOMED-CT-Expansionen verwenden
+die German Edition <code class="language-plaintext highlighter-rouge">http://snomed.info/sct/11000274103/version/20261115</code> statt der International
+Edition vom 01.07.2025, wie es die
+<a href="https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Terminology-Version-Policy">Terminology Version Policy</a>
+der MII für 2027 vorgibt.</li>
+  <li><code class="language-plaintext highlighter-rouge">Changed</code>: <a href="ValueSet-mii-vs-medikation-unii.html">MII VS Medikation UNII</a> — UNII-Version 20250702 → 20260226.
+Der MII-Terminologieserver stellt die bisherige Version nicht mehr bereit, daher ließ sich das ValueSet nicht expandieren.</li>
+</ul>
 
 <p><strong>Version 2027.0.0-ballot</strong> — 11.09.2026</p>
 
@@ -420,9 +515,11 @@ genannten Korrekturen.</em></p>
   <script type="text/javascript" src="assets/js/flags.js"> </script>
 
   <script type="text/javascript" src="assets/js/window-hash.js"> </script>
+  <script type="text/javascript" src="assets/js/togglechanges.js"> </script>
+  <script type="text/javascript" src="assets/js/requirements-table.js"> </script>
   <a name="bottom"> </a>
   <div id="segment-footer" igtool="footer" class="segment">  <!-- segment-footer -->
-    <div class="container">  <!-- container -->
+    <div class="container" data-fhir="generated">  <!-- container -->
 
       <div class="inner-wrapper">
         <p>
@@ -430,8 +527,12 @@ genannten Korrekturen.</em></p>
 
 
           IG © 2019+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.netzwerk-universitaetsmedizin.de">NUM-DIZ</a>.  
-          Package de.medizininformatikinitiative.kerndatensatz.medikation#2027.0.0-ballot basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
-          Erstellt <span title="Fri, Sep 11, 2026 10:36+0000">2026-09-11</span>
+          Package de.medizininformatikinitiative.kerndatensatz.medikation#2027.0.0 basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
+          Erstellt 
+  <span title="2026-12-16 11:34:00 +0000">
+    2026-12-16
+  </span>
+
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
             <!-- Branding override for the fhir2.base.template footer fragment.
@@ -441,9 +542,8 @@ genannten Korrekturen.</em></p>
      reason this override supplies its own is the Imprint label: the base ships no
      stringsBase key for it and a child template cannot add one (docs/styleguide.md
      section 6), and the same include.lang branch then has to carry the other
-     labels too. (The blank-label problem that first motivated this is separately
-     mitigated: this repo vendors the base's own German catalogs into
-     translations/ — see translations/README.md.) The override preserves the base
+     labels too. (The blank-label problem that first motivated this is gone: the
+     base ships German catalogs since 1.0.0.) The override preserves the base
      links (TOC, QA, feedback dashboards) and appends the project information links.
      NUM-DIZ takes over IG development and maintenance when MII funding ends
      (end-2026), so the NUM-DIZ website link renders BEFORE the MII website link —
@@ -454,10 +554,25 @@ genannten Korrekturen.</em></p>
      Imprint: points at the NUM-DIZ website's legal pages since 2026-08-14
      (TF-KDS: NUM-DIZ takes over from MII in 2027, so legal-aspect links use
      the NUM-DIZ counterpart where one exists) - German /impressum and English
-     /en/legal-notice (both verified HTTP 200 on 2026-08-14). -->
+     /en/legal-notice (both verified HTTP 200 on 2026-08-14).
+     Instance validation (NUM-DIZ request, 2026-08-31): the utility link
+     "Validate an instance" / "Instanz validieren" points at the
+     template-contributed page content/validate.html (docs/concepts.md
+     section 7). Like the TOC link it is folder-relative (the assets
+     prefix): the publisher copies template content into every language
+     folder, so a reader lands on the copy in the language they are reading
+     (and on the root copy in a single-language build).
+     The QA link is root-relative and carries the rootpath prefix: '../'
+     from a language-folder page, '' on a root page such as the root copy of
+     validate.html - a '../' from the site root would escape the output
+     folder and the publisher's HTML check aborts the build.
+     Base 1.1.1: values from the IG are escaped and feedback-dashboard links are
+     limited to http, https, mailto or relative, as in the base fragment. -->
+
 
           Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Inhaltsverzeichnis</a> |
-                 <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA-Bericht</a>
+                 <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA-Bericht</a> |
+                 <a style="color: var(--footer-hyperlink-text-color)" href="validate.html">Instanz validieren</a>
                  
                  | <a style="color: var(--footer-hyperlink-text-color)" target="_blank" href="https://www.netzwerk-universitaetsmedizin.de/">netzwerk-universitaetsmedizin.de</a>
                  | <a style="color: var(--footer-hyperlink-text-color)" target="_blank" href="https://www.medizininformatik-initiative.de/">medizininformatik-initiative.de</a>

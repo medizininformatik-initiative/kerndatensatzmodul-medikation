@@ -1,11 +1,8 @@
-# CodeSystems - MII IG Medikation v2027.0.0-ballot
-
-* [**Inhaltsverzeichnis**](toc.md)
-* **CodeSystems**
+# CodeSystems - MII IG Medikation v2027.0.0
 
 ## CodeSystems
 
- Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md). 
+Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
 
 ### Terminologien
 
@@ -32,7 +29,7 @@ Im Bereich der Wirkstoffe soll die Möglichkeit gegeben werden, bei der Berechnu
 * PIN (precise ingredient – genauer Wirkstoff),
 * oder MIN (multiple ingredients – Kombinationscode für mehrere Wirkstoffe).
 
-Das CodeSystem dazu: [MII CS Medikation Wirkstofftyp](CodeSystem-mii-cs-medikation-wirkstofftyp.md).
+Seit Version 2027.0.0 verwenden die Profile die Extension [WirkstofftypEX](https://simplifier.net/packages/de.basisprofil.r4/1.6.0/files/3644264) und das CodeSystem [WirkstofftypCS](https://simplifier.net/packages/de.basisprofil.r4/1.6.0/files/3644187) aus den deutschen Basisprofilen; die MII-Extension und das CodeSystem [MII CS Medikation Wirkstofftyp](CodeSystem-mii-cs-medikation-wirkstofftyp.md) sind veraltet (deprecated).
 
 #### Verkaufsstatus einer PZN
 

@@ -1,18 +1,6 @@
-# MII PR Medikation MedicationRequest - MII IG Medikation v2027.0.0-ballot
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR Medikation MedicationRequest**
+# MII PR Medikation MedicationRequest - MII IG Medikation v2027.0.0
 
 ## Ressourcenprofil: MII PR Medikation MedicationRequest 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/MedicationRequest | *Version*:2027.0.0-ballot |
-| Active Stand: 2025-12-18 | *Maschinenlesbarer Name*:MII_PR_Medikation_MedicationRequest |
-
- 
-Eine Anweisung oder Anforderung für die Bereitstellung des Medikaments und die Anweisungen zur Verabreichung des Medikaments. 
 
 ### Inhalt
 
@@ -22,10 +10,14 @@ Das verabreichte Medikament soll entweder über eine Referenz auf ein **Medicati
 
 Dosierungsangaben sollen gemäß dem [Dosage-Profil aus dem Medication IG DE](https://ig.fhir.de/igs/medication/StructureDefinition-DosageDE.html) erfolgen. Weitere Informationen zur Dokumentation von Dosierungen finden sich im [Medication IG DE (STU1)](https://ig.fhir.de/igs/medication/index.html).
 
+### Nicht durchführen
+
+Seit Version 2027.0.0 ist `MedicationRequest.doNotPerform` erlaubt (`0..1`, Must Support; bisher `0..0`). Damit übernimmt das Profil die Festlegung des [ISiK-Profils MedikationsVerordnung der ISiK-Stufe 6 (6.0.0)](https://gematik.github.io/spec-ISiK-Basismodul/main-stufe-6/ISiK-Medikation/en/StructureDefinition-ISiKMedikationsVerordnung.html), das das Element als Must Support kennzeichnet, weil es in der Kernspezifikation ein Modifier-Element ist und die Profile von E-Rezept und ePA seine Angabe nicht verbieten. Verordnungen aus ISiK-6-Systemen, die `doNotPerform` enthalten, sind damit konform zu diesem Profil. `doNotPerform` ist ein Modifier: Der Wert `true` macht die Verordnung zu einer Anordnung, das Medikament NICHT zu geben; empfangende Systeme MÜSSEN den Wert daher auswerten.
+
 **Usages:**
 
-* Examples for this Profile: [MedicationRequest/mii-exa-medikation-medication-request-caelyx](MedicationRequest-mii-exa-medikation-medication-request-caelyx.md)
-* CapabilityStatements using this Profile: [MII CPS Medikation CapabilityStatement](CapabilityStatement-mii-cps-medikation-capabilitystatement.md)
+* Examples for this Profil: [MedicationRequest/mii-exa-medikation-medication-request-caelyx](MedicationRequest-mii-exa-medikation-medication-request-caelyx.md)
+* CapabilityStatements using this Profil: [MII CPS Medikation CapabilityStatement](CapabilityStatement-mii-cps-medikation-capabilitystatement.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.medikation|current/StructureDefinition/StructureDefinition-mii-pr-medikation-medication-request.json)
 
@@ -55,32 +47,6 @@ Diese Struktur ist abgeleitet von [MedicationRequest](http://hl7.org/fhir/R4/med
 
 Diese Struktur ist abgeleitet von [MedicationRequest](http://hl7.org/fhir/R4/medicationrequest.html) 
 
-** Summary **
-
-Mandatory: 0 element(53 nested mandatory elements)
- Must-Support: 134 elements
- Prohibited: 1 element
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [MII PR Medikation Medication (https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/Medication)](StructureDefinition-mii-pr-medikation-medication.md)
-* [Dosage DE (http://ig.fhir.de/igs/medication/StructureDefinition/DosageDE)](http://ig.fhir.de/igs/medication/1.0.7/StructureDefinition-DosageDE.html)
-* [SimpleQuantity (http://hl7.org/fhir/StructureDefinition/SimpleQuantity|4.0.1)](http://hl7.org/fhir/R4/datatypes.html#SimpleQuantity)
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of MedicationRequest.medication[x]
-* The element 1 is sliced based on the value of MedicationRequest.medication[x].coding
-* The element 1 is sliced based on the value of MedicationRequest.dosageInstruction.asNeeded[x]
-* The element 1 is sliced based on the value of MedicationRequest.dosageInstruction.site.coding
-* The element 1 is sliced based on the value of MedicationRequest.dosageInstruction.route.coding
-* The element 1 is sliced based on the value of MedicationRequest.dosageInstruction.doseAndRate.rate[x]
-* The element 1 is sliced based on the value of MedicationRequest.substitution.allowed[x]
-
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -103,32 +69,6 @@ Diese Struktur ist abgeleitet von [MedicationRequest](http://hl7.org/fhir/R4/med
 
 Diese Struktur ist abgeleitet von [MedicationRequest](http://hl7.org/fhir/R4/medicationrequest.html) 
 
-** Summary **
-
-Mandatory: 0 element(53 nested mandatory elements)
- Must-Support: 134 elements
- Prohibited: 1 element
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [MII PR Medikation Medication (https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/Medication)](StructureDefinition-mii-pr-medikation-medication.md)
-* [Dosage DE (http://ig.fhir.de/igs/medication/StructureDefinition/DosageDE)](http://ig.fhir.de/igs/medication/1.0.7/StructureDefinition-DosageDE.html)
-* [SimpleQuantity (http://hl7.org/fhir/StructureDefinition/SimpleQuantity|4.0.1)](http://hl7.org/fhir/R4/datatypes.html#SimpleQuantity)
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of MedicationRequest.medication[x]
-* The element 1 is sliced based on the value of MedicationRequest.medication[x].coding
-* The element 1 is sliced based on the value of MedicationRequest.dosageInstruction.asNeeded[x]
-* The element 1 is sliced based on the value of MedicationRequest.dosageInstruction.site.coding
-* The element 1 is sliced based on the value of MedicationRequest.dosageInstruction.route.coding
-* The element 1 is sliced based on the value of MedicationRequest.dosageInstruction.doseAndRate.rate[x]
-* The element 1 is sliced based on the value of MedicationRequest.substitution.allowed[x]
-
  
 
 Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-medikation-medication-request.csv), [Excel](../StructureDefinition-mii-pr-medikation-medication-request.xlsx), [Schematron](../StructureDefinition-mii-pr-medikation-medication-request.sch) 
@@ -149,7 +89,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-medik
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -185,7 +125,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-medik
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-09"
+    "valueDate" : "2026-12-08"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
@@ -222,7 +162,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-medik
     "valueContactDetail" : {
       "telecom" : [{
         "system" : "email",
-        "value" : "thomas.debertshaeuser@charite.de"
+        "value" : "julian.sass@charite.de"
       }]
     }
   },
@@ -285,7 +225,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-medik
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/MedicationRequest",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_PR_Medikation_MedicationRequest",
   "_name" : {
     "extension" : [{
@@ -601,7 +541,35 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-medik
     {
       "id" : "MedicationRequest.doNotPerform",
       "path" : "MedicationRequest.doNotPerform",
-      "max" : "0"
+      "short" : "Nicht durchführen",
+      "_short" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "en-US"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Do not perform"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "comment" : "Begründung MS: Modifier-Element der Kernspezifikation. Die Angabe ist erlaubt, weil ISiK Stufe 6, E-Rezept und ePA sie nicht verbieten. doNotPerform = true kennzeichnet die Anordnung, das Medikament NICHT zu geben. Empfangende Systeme MÜSSEN den Wert auswerten.",
+      "_comment" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "en-US"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Reason for MS: modifier element of the core specification. It is allowed because ISiK stage 6, e-prescription and ePA do not prohibit it. doNotPerform = true marks an order NOT to give the medication. Receiving systems MUST evaluate the value."
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "mustSupport" : true
     },
     {
       "id" : "MedicationRequest.medication[x]",
@@ -845,6 +813,12 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-medik
       "mustSupport" : true
     },
     {
+      "id" : "MedicationRequest.medication[x]:medicationCodeableConcept.coding:atcClassDe.version",
+      "path" : "MedicationRequest.medication[x].coding.version",
+      "min" : 1,
+      "mustSupport" : true
+    },
+    {
       "id" : "MedicationRequest.medication[x]:medicationCodeableConcept.coding:atcClassDe.code",
       "path" : "MedicationRequest.medication[x].coding.code",
       "min" : 1,
@@ -914,6 +888,12 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-medik
     {
       "id" : "MedicationRequest.medication[x]:medicationCodeableConcept.coding:atcClassEn.system",
       "path" : "MedicationRequest.medication[x].coding.system",
+      "min" : 1,
+      "mustSupport" : true
+    },
+    {
+      "id" : "MedicationRequest.medication[x]:medicationCodeableConcept.coding:atcClassEn.version",
+      "path" : "MedicationRequest.medication[x].coding.version",
       "min" : 1,
       "mustSupport" : true
     },

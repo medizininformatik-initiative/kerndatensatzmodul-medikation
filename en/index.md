@@ -1,14 +1,6 @@
-# Home - MII IG Medikation v2027.0.0-ballot
-
-* [**Table of Contents**](toc.md)
-* **Home**
+# Home - MII IG Medikation v2027.0.0
 
 ## Home
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/ImplementationGuide/mii-ig-medikation | *Version*:2027.0.0-ballot |
-| Active as of 2026-09-11 | *Computable Name*:MII_IG_Medikation |
 
 ### Introduction
 
@@ -18,19 +10,19 @@ The Medikation module carries the data elements for documenting medication order
 
 | | |
 | :--- | :--- |
-| Date | 2026-09-02 |
-| Version | 2027.0.0-ballot (CalVer`YYYY.n.n`) |
+| Date | 2026-12-16 |
+| Version | 2027.0.0 (CalVer`YYYY.n.n`) |
 | Status | active |
 | Realm | DE |
 
 ### Target audience
 
-##### Implementers
+#### Implementers
 
 Data Integration Centers (DIC), software developers and system architects building FHIR-based solutions.
  → see [Profiles](profiles.md) and [Logical Models](logical-models.md).
 
-##### Researchers
+#### Researchers
 
 Scientists using KDS data for medical research.
  → see [Guidance for Researchers](researcher-guidance.md).
@@ -57,6 +49,8 @@ Five sub-modules are available for documenting medication, according to their sc
 1. **Medication list**([List](http://hl7.org/fhir/R4/list.html)) allows several medication statements to be grouped into one coherent list.
 1. **Medication request**([MedicationRequest](http://hl7.org/fhir/R4/medicationrequest.html)) describes the ordering of a medication by clinical staff.
 1. **Medication administration**([MedicationAdministration](http://hl7.org/fhir/R4/medicationadministration.html)) describes an actual administration event of a medication by clinical staff.
+
+How these resources work together from admission to discharge, and when to use which, is shown on the page [Medication process](medication-process.md).
 
 #### Stating the unit "package"
 
@@ -85,6 +79,8 @@ For medication information that demonstrably refers to whole packages via the PZ
 ![](IG_Medikation_KDS_Kombinationspackungen.png)
 
 Combination packages can be represented straightforwardly by nesting `Medication` hierarchically, linking from `Item.reference` to other `Medication` instances. The "upper" `Medication` instance thus serves as the package hierarchy and as a container for the actual medication. It also carries the PZN of the combination package. The actual medication (the "sub-medication") is represented as a complete `Medication` instance — each without a PZN, with complete medication data including ASK and, where applicable, ATC.
+
+**Orders, statements and administrations of combination packages.** A MedicationRequest, MedicationStatement or MedicationAdministration MUST reference the component that is ordered, taken or administered, i.e. the sub-`Medication`; referencing only the "upper" combination-package `Medication` is not sufficient, because dose, dose form and timing differ between the components. If a combination package is ordered by its PZN, the order is represented by several MedicationRequests: one for the package, referencing the "upper" `Medication`, and one per component, referencing the sub-`Medication` and stating how that component is to be taken. The component requests reference the package request via `basedOn`. In hospital information systems a combination package is rarely ordered by its PZN; the component itself is usually the subject of the order or statement.
 
 #### Medication statement
 

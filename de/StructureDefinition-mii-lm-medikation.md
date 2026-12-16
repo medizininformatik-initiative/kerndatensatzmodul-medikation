@@ -1,18 +1,6 @@
-# MII LM Medikation - MII IG Medikation v2027.0.0-ballot
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII LM Medikation**
+# MII LM Medikation - MII IG Medikation v2027.0.0
 
 ## Logisches Modell: MII LM Medikation 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/LogicalModel/BasismodulMedikation | *Version*:2027.0.0-ballot |
-| Active Stand: 2024-11-14 | *Maschinenlesbarer Name*:MII_LM_Medikation |
-
- 
-MII LogicalModel Modul Medikation 
 
 **Usages:**
 
@@ -24,33 +12,16 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
  [Beschreibung von Profilen, Differentials, Snapshots und deren Repräsentationen](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
-*  [Schlüsselelemente-Tabelle](#tabs-key) 
 *  [Differential-Tabelle](#tabs-diff) 
 *  [Snapshot-Tabelle](#tabs-snap) 
 *  [Statistiken/Referenzen](#tabs-summ) 
 *  [Alle](#tabs-all) 
 
-#### Constraints
-
 Diese Struktur ist abgeleitet von [Element](http://hl7.org/fhir/R4/datatypes.html#Element) 
 
 #### Constraints
 
 Diese Struktur ist abgeleitet von [Element](http://hl7.org/fhir/R4/datatypes.html#Element) 
-
-** Summary **
-
-Mandatory: 0 element(12 nested mandatory elements)
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [SimpleQuantity (http://hl7.org/fhir/StructureDefinition/SimpleQuantity)](http://hl7.org/fhir/R4/datatypes.html#SimpleQuantity)
-
- **Schlüsselelemente-Ansicht** 
-
-#### Constraints
 
  **Differential-Ansicht** 
 
@@ -61,16 +32,6 @@ Diese Struktur ist abgeleitet von [Element](http://hl7.org/fhir/R4/datatypes.htm
 #### Constraints
 
 Diese Struktur ist abgeleitet von [Element](http://hl7.org/fhir/R4/datatypes.html#Element) 
-
-** Summary **
-
-Mandatory: 0 element(12 nested mandatory elements)
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [SimpleQuantity (http://hl7.org/fhir/StructureDefinition/SimpleQuantity)](http://hl7.org/fhir/R4/datatypes.html#SimpleQuantity)
 
  
 
@@ -92,7 +53,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-medik
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -128,7 +89,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-medik
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-09"
+    "valueDate" : "2026-12-08"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
@@ -165,7 +126,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-medik
     "valueContactDetail" : {
       "telecom" : [{
         "system" : "email",
-        "value" : "thomas.debertshaeuser@charite.de"
+        "value" : "julian.sass@charite.de"
       }]
     }
   },
@@ -228,7 +189,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-medik
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/LogicalModel/BasismodulMedikation",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_LM_Medikation",
   "_name" : {
     "extension" : [{
@@ -381,7 +342,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-medik
       "short" : "Bestandteil",
       "definition" : "Aktiver oder nicht-aktiver Inhaltsstoff. Identifiziert einen bestimmten Bestandteil der Medikation.",
       "comment" : "FHIR-Mapping: Medication.ingredient",
-      "min" : 1,
+      "min" : 0,
       "max" : "*",
       "type" : [{
         "code" : "BackboneElement"

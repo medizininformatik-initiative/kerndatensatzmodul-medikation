@@ -1,22 +1,14 @@
-# MII VS Medikation Wirkstofftypen - MII IG Medikation v2027.0.0-ballot
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII VS Medikation Wirkstofftypen**
+# MII VS Medikation Wirkstofftypen - MII IG Medikation v2027.0.0
 
 ## ValueSet: MII VS Medikation IngredientType 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/ValueSet/wirkstofftyp | *Version*:2027.0.0-ballot |
-| Active as of 2024-11-14 | *Computable Name*:MII_VS_Medikation_Wirkstofftyp |
-
- 
-Codes zur Differenzierung von Wirkstoffen zwischen genauer Substanz (z.B. Salz, Ester etc.), allgemeiner (normalisierter) Substanz und Kombinationscode für mehrere Wirkstoffe. 
 
  **References** 
 
 * [MII EX Medikation Wirkstofftyp](StructureDefinition-mii-ex-medikation-wirkstofftyp.md)
+
+### Notice
+
+**Deprecated — planned for retirement.** Since version 2027.0.0 the profile [MII PR Medikation Medication](StructureDefinition-mii-pr-medikation-medication.md) no longer uses this artifact. The ingredient type is recorded with the extension [WirkstofftypEX](https://simplifier.net/packages/de.basisprofil.r4/1.6.0/files/3644264) and the code system [WirkstofftypCS](https://simplifier.net/packages/de.basisprofil.r4/1.6.0/files/3644187) from the German base profiles (`de.basisprofil.r4` 1.6.0). That extension grew out of the original MII extension: it has the same context (`Medication.ingredient`) and the same codes (`IN`, `PIN`, `MIN`), and ISiK (e.g. [ISiK Medikament, stage 6](https://gematik.github.io/spec-ISiK-Basismodul/main-stufe-6/ISiK-Medikation/en/StructureDefinition-ISiKMedikament.html)) and other German specifications use it. Using one shared extension avoids two parallel artifacts for the same concept. The MII extension, value set and code system stay in this guide for existing data and will be set to `retired` in a later release. Data that still uses the MII extension triggers the warning `mii-med-2`. The ConceptMap [MII CM Medikation Wirkstofftyp](ConceptMap-mii-cm-medikation-wirkstofftyp.md) maps the MII codes to `WirkstofftypCS`.
 
 ### Logical Definition (CLD)
 
@@ -44,7 +36,7 @@ Codes zur Differenzierung von Wirkstoffen zwischen genauer Substanz (z.B. Salz, 
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -80,12 +72,6 @@ Codes zur Differenzierung von Wirkstoffen zwischen genauer Substanz (z.B. Salz, 
     }
   },
   {
-    "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
-    "valuePeriod" : {
-      "start" : "2027"
-    }
-  },
-  {
     "url" : "http://hl7.org/fhir/StructureDefinition/artifact-topic",
     "valueCodeableConcept" : {
       "coding" : [{
@@ -114,7 +100,7 @@ Codes zur Differenzierung von Wirkstoffen zwischen genauer Substanz (z.B. Salz, 
     "valueContactDetail" : {
       "telecom" : [{
         "system" : "email",
-        "value" : "thomas.debertshaeuser@charite.de"
+        "value" : "julian.sass@charite.de"
       }]
     }
   },
@@ -157,10 +143,6 @@ Codes zur Differenzierung von Wirkstoffen zwischen genauer Substanz (z.B. Salz, 
         "value" : "https://www.medizininformatik-initiative.de/en/collaboration/national-steering-committee"
       }]
     }
-  },
-  {
-    "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-09"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/artifact-versionAlgorithm",
@@ -179,9 +161,19 @@ Codes zur Differenzierung von Wirkstoffen zwischen genauer Substanz (z.B. Salz, 
         "display" : "Creative Commons Attribution 4.0 International"
       }]
     }
+  },
+  {
+    "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
+    "valueDate" : "2026-12-08"
+  },
+  {
+    "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
+    "valuePeriod" : {
+      "start" : "2027"
+    }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/ValueSet/wirkstofftyp",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_VS_Medikation_Wirkstofftyp",
   "_name" : {
     "extension" : [{

@@ -1,19 +1,12 @@
-# MII EX Medikation Wirkstofftyp - MII IG Medikation v2027.0.0-ballot
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII EX Medikation Wirkstofftyp**
+# MII EX Medikation Wirkstofftyp - MII IG Medikation v2027.0.0
 
 ## Extension: MII EX Medikation Ingredient Type 
 
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/wirkstofftyp | *Version*:2027.0.0-ballot |
-| Active as of 2024-11-14 | *Computable Name*:MII_EX_Medikation_Wirkstofftyp |
-
-Extension to differentiate the type of ingredient into general, exact or combination ingredient.
-
 **Context of Use**
+
+### Notice
+
+**Deprecated — planned for retirement.** Since version 2027.0.0 the profile [MII PR Medikation Medication](StructureDefinition-mii-pr-medikation-medication.md) no longer uses this artifact. The ingredient type is recorded with the extension [WirkstofftypEX](https://simplifier.net/packages/de.basisprofil.r4/1.6.0/files/3644264) and the code system [WirkstofftypCS](https://simplifier.net/packages/de.basisprofil.r4/1.6.0/files/3644187) from the German base profiles (`de.basisprofil.r4` 1.6.0). That extension grew out of the original MII extension: it has the same context (`Medication.ingredient`) and the same codes (`IN`, `PIN`, `MIN`), and ISiK (e.g. [ISiK Medikament, stage 6](https://gematik.github.io/spec-ISiK-Basismodul/main-stufe-6/ISiK-Medikation/en/StructureDefinition-ISiKMedikament.html)) and other German specifications use it. Using one shared extension avoids two parallel artifacts for the same concept. The MII extension, value set and code system stay in this guide for existing data and will be set to `retired` in a later release. Data that still uses the MII extension triggers the warning `mii-med-2`. The ConceptMap [MII CM Medikation Wirkstofftyp](ConceptMap-mii-cm-medikation-wirkstofftyp.md) maps the MII codes to `WirkstofftypCS`.
 
 ### Content
 
@@ -29,14 +22,13 @@ See also [**Terminologies**](code-systems.md).
 
 **Usages:**
 
-* Use this Extension: [MII PR Medikation Medication](StructureDefinition-mii-pr-medikation-medication.md)
-* Examples for this Extension: [Medication/mii-exa-medikation-medication-calcium](Medication-mii-exa-medikation-medication-calcium.md) and [Medication/mii-exa-medikation-medication-thiotepa](Medication-mii-exa-medikation-medication-thiotepa.md)
+* This Extension is not used by any profiles in this Specification
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.medikation|current/StructureDefinition/StructureDefinition-mii-ex-medikation-wirkstofftyp.json)
 
 ### Formal Views of Extension Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 
@@ -58,7 +50,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-medikation
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -94,7 +86,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-medikation
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-09"
+    "valueDate" : "2026-12-08"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
@@ -131,7 +123,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-medikation
     "valueContactDetail" : {
       "telecom" : [{
         "system" : "email",
-        "value" : "thomas.debertshaeuser@charite.de"
+        "value" : "julian.sass@charite.de"
       }]
     }
   },
@@ -194,7 +186,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-medikation
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/wirkstofftyp",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_EX_Medikation_Wirkstofftyp",
   "_name" : {
     "extension" : [{

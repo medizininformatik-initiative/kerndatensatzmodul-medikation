@@ -1,8 +1,4 @@
-# mii-exa-medikation-medication-statement-periodisches-intervall - MII IG Medikation v2027.0.0-ballot
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **mii-exa-medikation-medication-statement-periodisches-intervall**
+# mii-exa-medikation-medication-statement-periodisches-intervall - MII IG Medikation v2027.0.0
 
 ## Beispiel MedicationStatement: mii-exa-medikation-medication-statement-periodisches-intervall
 
@@ -12,9 +8,9 @@
 
 -------
 
-Profile: [MII PR Medikation MedicationStatement](StructureDefinition-mii-pr-medikation-medication-statement.md) version: 2027.0.0-ballot
+Profil: [MII PR Medikation MedicationStatement](StructureDefinition-mii-pr-medikation-medication-statement.md) version: 2027.0.0
 
-Security Label: [test health data (Details: ActReason code HTEST = 'test health data')](http://terminology.hl7.org/7.3.0/CodeSystem-v3-ActReason.html)
+Security Label: [test health data (Details: ActReason code HTEST = 'test health data')](http://terminology.hl7.org/7.5.0/CodeSystem-v3-ActReason.html)
 
 **status**: Active
 
@@ -24,7 +20,7 @@ Security Label: [test health data (Details: ActReason code HTEST = 'test health 
 
 **effective**: 2020-05-27 17:57:00+0100
 
-> **dosage****timing**: at dinner, Once per 1 day**route**: Oral use
+> **dosage****timing**: Evening, 3 per 1 week**route**: Oral use
 
 ### DoseAndRates
 
@@ -43,7 +39,7 @@ Security Label: [test health data (Details: ActReason code HTEST = 'test health 
   "resourceType" : "MedicationStatement",
   "id" : "mii-exa-medikation-medication-statement-periodisches-intervall",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/MedicationStatement|2027.0.0-ballot"],
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/MedicationStatement|2027.0.0"],
     "security" : [{
       "system" : "http://terminology.hl7.org/CodeSystem/v3-ActReason",
       "code" : "HTEST",
@@ -65,11 +61,11 @@ Security Label: [test health data (Details: ActReason code HTEST = 'test health 
   "dosage" : [{
     "timing" : {
       "repeat" : {
-        "frequency" : 1,
+        "frequency" : 3,
         "period" : 1,
-        "periodUnit" : "d",
+        "periodUnit" : "wk",
         "dayOfWeek" : ["mon", "wed", "fri"],
-        "when" : ["CV"]
+        "when" : ["EVE"]
       }
     },
     "route" : {

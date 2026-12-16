@@ -1,8 +1,4 @@
-# mii-exa-medikation-medication-administration - MII IG Medikation v2027.0.0-ballot
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **mii-exa-medikation-medication-administration**
+# mii-exa-medikation-medication-administration - MII IG Medikation v2027.0.0
 
 ## Example MedicationAdministration: mii-exa-medikation-medication-administration
 
@@ -12,13 +8,13 @@
 
 -------
 
-Profile: [MII PR Medikation MedicationAdministration](StructureDefinition-mii-pr-medikation-medication-administration.md) version: 2027.0.0-ballot
+Profile: [MII PR Medikation MedicationAdministration](StructureDefinition-mii-pr-medikation-medication-administration.md) version: 2027.0.0
 
-Security Label: [test health data (Details: ActReason code HTEST = 'test health data')](http://terminology.hl7.org/7.3.0/CodeSystem-v3-ActReason.html)
+Security Label: [test health data (Details: ActReason code HTEST = 'test health data')](http://terminology.hl7.org/7.5.0/CodeSystem-v3-ActReason.html)
 
 **status**: Completed
 
-**medication**: [Medication ](Medication-mii-exa-medikation-medication-rezeptur.md)
+**medication**: [Medication Infusion bestehend aus 85mg Doxorubicin aufgeloest zur Verabreichung in 250ml 5-%iger (50 mg/ml) Glucose-Infusionsloesung](Medication-mii-exa-medikation-medication-rezeptur.md)
 
 **subject**: [Max Mustermann Male, DoB: 1965-03-14 ( https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/sid/patient#12345)](Patient-mii-exa-medikation-patient.md)
 
@@ -40,7 +36,7 @@ Security Label: [test health data (Details: ActReason code HTEST = 'test health 
   "resourceType" : "MedicationAdministration",
   "id" : "mii-exa-medikation-medication-administration",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/MedicationAdministration|2027.0.0-ballot"],
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/MedicationAdministration|2027.0.0"],
     "security" : [{
       "system" : "http://terminology.hl7.org/CodeSystem/v3-ActReason",
       "code" : "HTEST",

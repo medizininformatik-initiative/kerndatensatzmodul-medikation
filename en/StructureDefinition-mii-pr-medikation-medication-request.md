@@ -1,18 +1,6 @@
-# MII PR Medikation MedicationRequest - MII IG Medikation v2027.0.0-ballot
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII PR Medikation MedicationRequest**
+# MII PR Medikation MedicationRequest - MII IG Medikation v2027.0.0
 
 ## Resource Profile: MII PR Medikation MedicationRequest 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/MedicationRequest | *Version*:2027.0.0-ballot |
-| Active as of 2025-12-18 | *Computable Name*:MII_PR_Medikation_MedicationRequest |
-
- 
-An order or request for both supply of the medication and the instructions for administration of the medication to a patient. 
 
 ### Content
 
@@ -21,6 +9,10 @@ The MedicationRequest resource describes an order for the supply of a medication
 The administered medication should be given either as a reference to a **Medication** resource, as a Pharmazentralnummer (PZN) or as an ATC code. Coding the medication via the Unique Ingredient Identifier (UNII) should only be considered for medications where neither a PZN nor an ATC code is available — for example investigational medicinal products, or certain preparations used in oncology or for rare diseases. Note that the UNII codes only an active ingredient, not a medication; combination products can therefore only be modelled via a **Medication**.
 
 Dosage information should follow the [Dosage profile from the Medication IG DE](https://ig.fhir.de/igs/medication/StructureDefinition-DosageDE.html). Further guidance on documenting dosages is available in the [Medication IG DE (STU1)](https://ig.fhir.de/igs/medication/index.html).
+
+### Do not perform
+
+Since version 2027.0.0, `MedicationRequest.doNotPerform` is allowed (`0..1`, Must Support; previously `0..0`). This adopts the [ISiK MedikationsVerordnung profile of ISiK stage 6 (6.0.0)](https://gematik.github.io/spec-ISiK-Basismodul/main-stufe-6/ISiK-Medikation/en/StructureDefinition-ISiKMedikationsVerordnung.html), which flags the element as Must Support because it is a modifier element in the core specification and because the e-prescription and ePA profiles do not prohibit it. Requests from ISiK 6 systems that carry `doNotPerform` therefore conform to this profile. `doNotPerform` is a modifier: a value of `true` turns the request into an order NOT to give the medication, so receiving systems MUST evaluate it.
 
 **Usages:**
 
@@ -31,7 +23,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 ### Formal Views of Profile Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 
@@ -53,7 +45,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-medikation
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -89,7 +81,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-medikation
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-09"
+    "valueDate" : "2026-12-08"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
@@ -126,7 +118,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-medikation
     "valueContactDetail" : {
       "telecom" : [{
         "system" : "email",
-        "value" : "thomas.debertshaeuser@charite.de"
+        "value" : "julian.sass@charite.de"
       }]
     }
   },
@@ -189,7 +181,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-medikation
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/MedicationRequest",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_PR_Medikation_MedicationRequest",
   "_name" : {
     "extension" : [{
@@ -505,7 +497,35 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-medikation
     {
       "id" : "MedicationRequest.doNotPerform",
       "path" : "MedicationRequest.doNotPerform",
-      "max" : "0"
+      "short" : "Nicht durchführen",
+      "_short" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "en-US"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Do not perform"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "comment" : "Begründung MS: Modifier-Element der Kernspezifikation. Die Angabe ist erlaubt, weil ISiK Stufe 6, E-Rezept und ePA sie nicht verbieten. doNotPerform = true kennzeichnet die Anordnung, das Medikament NICHT zu geben. Empfangende Systeme MÜSSEN den Wert auswerten.",
+      "_comment" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "en-US"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Reason for MS: modifier element of the core specification. It is allowed because ISiK stage 6, e-prescription and ePA do not prohibit it. doNotPerform = true marks an order NOT to give the medication. Receiving systems MUST evaluate the value."
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "mustSupport" : true
     },
     {
       "id" : "MedicationRequest.medication[x]",
@@ -749,6 +769,12 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-medikation
       "mustSupport" : true
     },
     {
+      "id" : "MedicationRequest.medication[x]:medicationCodeableConcept.coding:atcClassDe.version",
+      "path" : "MedicationRequest.medication[x].coding.version",
+      "min" : 1,
+      "mustSupport" : true
+    },
+    {
       "id" : "MedicationRequest.medication[x]:medicationCodeableConcept.coding:atcClassDe.code",
       "path" : "MedicationRequest.medication[x].coding.code",
       "min" : 1,
@@ -818,6 +844,12 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-medikation
     {
       "id" : "MedicationRequest.medication[x]:medicationCodeableConcept.coding:atcClassEn.system",
       "path" : "MedicationRequest.medication[x].coding.system",
+      "min" : 1,
+      "mustSupport" : true
+    },
+    {
+      "id" : "MedicationRequest.medication[x]:medicationCodeableConcept.coding:atcClassEn.version",
+      "path" : "MedicationRequest.medication[x].coding.version",
       "min" : 1,
       "mustSupport" : true
     },

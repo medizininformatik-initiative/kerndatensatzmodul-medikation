@@ -1,12 +1,8 @@
-# Anleitung für Forschende - MII IG Medikation v2027.0.0-ballot
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Anleitung**](guidance.md)
-* **Anleitung für Forschende**
+# Anleitung für Forschende - MII IG Medikation v2027.0.0
 
 ## Anleitung für Forschende
 
- Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md). 
+Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
 
 > Diese Seite ist bei der Migration neu geschrieben worden. Der Simplifier-Guide hatte keine Anleitung für Forschende; der Text fasst Aussagen aus Modulbeschreibung, Terminologien und Kontextkapitel für diese Zielgruppe zusammen. Fachlich zu prüfen.
 
@@ -30,7 +26,7 @@ Hinzu kommt die Unterscheidung zwischen **genauem und allgemeinem Wirkstoff**: �
 
 Eine `Medication` verweist über `ingredient.itemReference` auf weitere `Medication`-Ressourcen. Das wird an zwei Stellen gebraucht:
 
-* **Kombinationspackungen.** Die äußere Ressource trägt die PZN der Packung, die inneren beschreiben die einzelnen Präparate mit ihren Wirkstoffen — jeweils ohne eigene PZN.
+* **Kombinationspackungen.** Die äußere Ressource trägt die PZN der Packung, die inneren beschreiben die einzelnen Präparate mit ihren Wirkstoffen — jeweils ohne eigene PZN. Verordnung, Medikationseintrag und Verabreichung verweisen auf die innere Komponente, nicht nur auf die Packung.
 * **Rezepturen und Infusionslösungen.** Die zubereitete Lösung verweist auf ihre Bestandteile.
 
 Für Auswertungen heißt das: **eine einzelne `Medication` ist nicht notwendigerweise die ganze Geschichte.** Wer Wirkstoffe zählt, ohne der Referenzkette zu folgen, verliert bei Kombinationspackungen genau die Information, die er sucht — der Wirkstoff steht dort eine Ebene tiefer.

@@ -1,18 +1,6 @@
-# MII PR Medikation MedicationStatement - MII IG Medikation v2027.0.0-ballot
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR Medikation MedicationStatement**
+# MII PR Medikation MedicationStatement - MII IG Medikation v2027.0.0
 
 ## Ressourcenprofil: MII PR Medikation MedicationStatement 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/MedicationStatement | *Version*:2027.0.0-ballot |
-| Active Stand: 2025-12-18 | *Maschinenlesbarer Name*:MII_PR_Medikation_MedicationStatement |
-
- 
-Ein Bericht oder Dokumentation über den Konsum einer Medikation. 
 
 ### Inhalt
 
@@ -24,11 +12,21 @@ Das verabreichte Medikament soll entweder über eine Referenz auf ein **Medicati
 
 Dosierungsangaben sollen gemäß dem [Dosage-Profil aus dem Medication IG DE](https://ig.fhir.de/igs/medication/StructureDefinition-DosageDE.html) erfolgen. Weitere Informationen zur Dokumentation von Dosierungen finden sich im [Medication IG DE (STU1)](https://ig.fhir.de/igs/medication/index.html).
 
+### Pausierung einer Medikation
+
+Als Best Practice SOLL die Pausierung einer Medikation mit mehreren MedicationStatement-Ressourcen abgebildet werden, anstatt eine bestehende zu überschreiben. Damit wird der Hinweis aus dem [ISiK-Profil ISiKMedikationsInformation der ISiK-Stufe 6 (6.0.0)](https://gematik.github.io/spec-ISiK-Basismodul/main-stufe-6/ISiK-Medikation/en/StructureDefinition-ISiKMedikationsInformation.html) übernommen:
+
+* **Aktueller Status:** `status` bildet stets den momentanen Zustand der Medikation ab und ist systemweit durchsuchbar.
+* **Effiziente REST-Abfragen:** In Kombination mit dem Zeitraum lässt sich die zu einem Zeitpunkt aktive Medikation über eine Suche nach `status` finden. Würde nur die Dosierung einer bestehenden Ressource geändert, müssten alle Ressourcen abgerufen und ausgewertet werden.
+* **Erhalt der Verlaufsinformation:** Ein `statusReason` (z. B. „pausiert wegen Nebenwirkungen") ginge bei einer Aktualisierung der bestehenden Ressource zur Fortsetzung verloren; getrennte Ressourcen erhalten ihn.
+
+**Offene Frage — Rückmeldungen erwünscht.** ISiK legt nicht fest, welchen `status` die erste MedicationStatement trägt. Während der Pause ist sie `on-hold` oder `stopped`. Eine aktuelle Implementierung setzt die erste Ressource wieder auf `active`, sobald die Fortsetzung in einer neuen MedicationStatement mit Status `active` dokumentiert ist: `effectivePeriod.start` und `effectivePeriod.end` zeigen, dass dieser Abschnitt abgeschlossen ist, während der Status zeigt, dass die Medikation selbst fortgesetzt wird. Rückmeldungen zu diesem Vorgehen sind willkommen.
+
 **Usages:**
 
-* Refer to this Profile: [MII PR Medikation Medikationsliste](StructureDefinition-mii-pr-medikation-medikationsliste.md)
-* Examples for this Profile: [MedicationStatement/mii-exa-medikation-medication-statement-caelyx](MedicationStatement-mii-exa-medikation-medication-statement-caelyx.md), [MedicationStatement/mii-exa-medikation-medication-statement-concor](MedicationStatement-mii-exa-medikation-medication-statement-concor.md), [MedicationStatement/mii-exa-medikation-medication-statement-hct](MedicationStatement-mii-exa-medikation-medication-statement-hct.md), [MedicationStatement/mii-exa-medikation-medication-statement-ibuprofen](MedicationStatement-mii-exa-medikation-medication-statement-ibuprofen.md)... Show 5 more, [MedicationStatement/mii-exa-medikation-medication-statement-intravenous-use](MedicationStatement-mii-exa-medikation-medication-statement-intravenous-use.md), [MedicationStatement/mii-exa-medikation-medication-statement-offset](MedicationStatement-mii-exa-medikation-medication-statement-offset.md), [MedicationStatement/mii-exa-medikation-medication-statement-periodisches-intervall](MedicationStatement-mii-exa-medikation-medication-statement-periodisches-intervall.md), [MedicationStatement/mii-exa-medikation-medication-statement-zopiclon](MedicationStatement-mii-exa-medikation-medication-statement-zopiclon.md) and [MedicationStatement/mii-exa-medikation-medication-statement](MedicationStatement-mii-exa-medikation-medication-statement.md)
-* CapabilityStatements using this Profile: [MII CPS Medikation CapabilityStatement](CapabilityStatement-mii-cps-medikation-capabilitystatement.md)
+* Refer to this Profil: [MII PR Medikation Medikationsliste](StructureDefinition-mii-pr-medikation-medikationsliste.md)
+* Examples for this Profil: [MedicationStatement/mii-exa-medikation-medication-statement-caelyx](MedicationStatement-mii-exa-medikation-medication-statement-caelyx.md), [MedicationStatement/mii-exa-medikation-medication-statement-concor](MedicationStatement-mii-exa-medikation-medication-statement-concor.md), [MedicationStatement/mii-exa-medikation-medication-statement-hct](MedicationStatement-mii-exa-medikation-medication-statement-hct.md), [MedicationStatement/mii-exa-medikation-medication-statement-ibuprofen](MedicationStatement-mii-exa-medikation-medication-statement-ibuprofen.md)... Show 5 more, [MedicationStatement/mii-exa-medikation-medication-statement-intravenous-use](MedicationStatement-mii-exa-medikation-medication-statement-intravenous-use.md), [MedicationStatement/mii-exa-medikation-medication-statement-offset](MedicationStatement-mii-exa-medikation-medication-statement-offset.md), [MedicationStatement/mii-exa-medikation-medication-statement-periodisches-intervall](MedicationStatement-mii-exa-medikation-medication-statement-periodisches-intervall.md), [MedicationStatement/mii-exa-medikation-medication-statement-zopiclon](MedicationStatement-mii-exa-medikation-medication-statement-zopiclon.md) and [MedicationStatement/mii-exa-medikation-medication-statement](MedicationStatement-mii-exa-medikation-medication-statement.md)
+* CapabilityStatements using this Profil: [MII CPS Medikation CapabilityStatement](CapabilityStatement-mii-cps-medikation-capabilitystatement.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.medikation|current/StructureDefinition/StructureDefinition-mii-pr-medikation-medication-statement.json)
 
@@ -58,33 +56,6 @@ Diese Struktur ist abgeleitet von [MedicationStatement](http://hl7.org/fhir/R4/m
 
 Diese Struktur ist abgeleitet von [MedicationStatement](http://hl7.org/fhir/R4/medicationstatement.html) 
 
-** Summary **
-
-Mandatory: 1 element(56 nested mandatory elements)
- Must-Support: 136 elements
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [MII PR Medikation Medication (https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/Medication)](StructureDefinition-mii-pr-medikation-medication.md)
-* [Dosage DE (http://ig.fhir.de/igs/medication/StructureDefinition/DosageDE)](http://ig.fhir.de/igs/medication/1.0.7/StructureDefinition-DosageDE.html)
-* [SimpleQuantity (http://hl7.org/fhir/StructureDefinition/SimpleQuantity)](http://hl7.org/fhir/R4/datatypes.html#SimpleQuantity)
-* [SimpleQuantity (http://hl7.org/fhir/StructureDefinition/SimpleQuantity|4.0.1)](http://hl7.org/fhir/R4/datatypes.html#SimpleQuantity)
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of MedicationStatement.category.coding
-* The element 1 is sliced based on the value of MedicationStatement.medication[x]
-* The element 1 is sliced based on the value of MedicationStatement.medication[x].coding
-* The element 1 is sliced based on the value of MedicationStatement.effective[x]
-* The element 1 is sliced based on the value of MedicationStatement.dosage.asNeeded[x]
-* The element 1 is sliced based on the value of MedicationStatement.dosage.site.coding
-* The element 1 is sliced based on the value of MedicationStatement.dosage.route.coding
-* The element 1 is sliced based on the value of MedicationStatement.dosage.doseAndRate.rate[x]
-
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -107,33 +78,6 @@ Diese Struktur ist abgeleitet von [MedicationStatement](http://hl7.org/fhir/R4/m
 
 Diese Struktur ist abgeleitet von [MedicationStatement](http://hl7.org/fhir/R4/medicationstatement.html) 
 
-** Summary **
-
-Mandatory: 1 element(56 nested mandatory elements)
- Must-Support: 136 elements
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [MII PR Medikation Medication (https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/Medication)](StructureDefinition-mii-pr-medikation-medication.md)
-* [Dosage DE (http://ig.fhir.de/igs/medication/StructureDefinition/DosageDE)](http://ig.fhir.de/igs/medication/1.0.7/StructureDefinition-DosageDE.html)
-* [SimpleQuantity (http://hl7.org/fhir/StructureDefinition/SimpleQuantity)](http://hl7.org/fhir/R4/datatypes.html#SimpleQuantity)
-* [SimpleQuantity (http://hl7.org/fhir/StructureDefinition/SimpleQuantity|4.0.1)](http://hl7.org/fhir/R4/datatypes.html#SimpleQuantity)
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of MedicationStatement.category.coding
-* The element 1 is sliced based on the value of MedicationStatement.medication[x]
-* The element 1 is sliced based on the value of MedicationStatement.medication[x].coding
-* The element 1 is sliced based on the value of MedicationStatement.effective[x]
-* The element 1 is sliced based on the value of MedicationStatement.dosage.asNeeded[x]
-* The element 1 is sliced based on the value of MedicationStatement.dosage.site.coding
-* The element 1 is sliced based on the value of MedicationStatement.dosage.route.coding
-* The element 1 is sliced based on the value of MedicationStatement.dosage.doseAndRate.rate[x]
-
  
 
 Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-medikation-medication-statement.csv), [Excel](../StructureDefinition-mii-pr-medikation-medication-statement.xlsx), [Schematron](../StructureDefinition-mii-pr-medikation-medication-statement.sch) 
@@ -154,7 +98,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-medik
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -190,7 +134,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-medik
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-09"
+    "valueDate" : "2026-12-08"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
@@ -227,7 +171,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-medik
     "valueContactDetail" : {
       "telecom" : [{
         "system" : "email",
-        "value" : "thomas.debertshaeuser@charite.de"
+        "value" : "julian.sass@charite.de"
       }]
     }
   },
@@ -290,7 +234,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-medik
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/MedicationStatement",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_PR_Medikation_MedicationStatement",
   "_name" : {
     "extension" : [{
@@ -1188,6 +1132,12 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-medik
       "mustSupport" : true
     },
     {
+      "id" : "MedicationStatement.medication[x]:medicationCodeableConcept.coding:atcClassDe.version",
+      "path" : "MedicationStatement.medication[x].coding.version",
+      "min" : 1,
+      "mustSupport" : true
+    },
+    {
       "id" : "MedicationStatement.medication[x]:medicationCodeableConcept.coding:atcClassDe.code",
       "path" : "MedicationStatement.medication[x].coding.code",
       "min" : 1,
@@ -1257,6 +1207,12 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-medik
     {
       "id" : "MedicationStatement.medication[x]:medicationCodeableConcept.coding:atcClassEn.system",
       "path" : "MedicationStatement.medication[x].coding.system",
+      "min" : 1,
+      "mustSupport" : true
+    },
+    {
+      "id" : "MedicationStatement.medication[x]:medicationCodeableConcept.coding:atcClassEn.version",
+      "path" : "MedicationStatement.medication[x].coding.version",
       "min" : 1,
       "mustSupport" : true
     },

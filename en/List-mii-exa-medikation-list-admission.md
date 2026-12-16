@@ -1,10 +1,6 @@
-# Aufnahmemedikation - MII IG Medikation v2027.0.0-ballot
+# Aufnahmemedikation (Einrichtungskontakt) - MII IG Medikation v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **Aufnahmemedikation**
-
-## Example List: Aufnahmemedikation
+## Example List: Aufnahmemedikation (Einrichtungskontakt)
 
 -------
 
@@ -12,21 +8,21 @@
 
 -------
 
-Profile: [MII PR Medikation Medikationsliste](StructureDefinition-mii-pr-medikation-medikationsliste.md) version: 2027.0.0-ballot
+Profile: [MII PR Medikation Medikationsliste](StructureDefinition-mii-pr-medikation-medikationsliste.md) version: 2027.0.0
 
-Security Label: [test health data (Details: ActReason code HTEST = 'test health data')](http://terminology.hl7.org/7.3.0/CodeSystem-v3-ActReason.html)
+Security Label: [test health data (Details: ActReason code HTEST = 'test health data')](http://terminology.hl7.org/7.5.0/CodeSystem-v3-ActReason.html)
 
-## Aufnahmemedikation
+### Aufnahmemedikation (Einrichtungskontakt)
 
 | | | |
 | :--- | :--- | :--- |
 | Mode: Snapshot List | Status: Current | Code: Medication List |
-| Subject:[Max Mustermann Male, DoB: 1965-03-14 ( https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/sid/patient#12345)](Patient-mii-exa-medikation-patient.md)Encounter:[Encounter: status = finished; class = inpatient encounter (ActCode#IMP); period = 2018-05-24 --> 2018-06-08](Encounter-mii-exa-medikation-einrichtungskontakt.md) | | |
+| Subject:[Max Mustermann Male, DoB: 1965-03-14 ( https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/sid/patient#12345)](Patient-mii-exa-medikation-patient.md) | Encounter:[Encounter: status = finished; class = inpatient encounter (ActCode#IMP); period = 2018-05-24 --> 2018-06-08](Encounter-mii-exa-medikation-einrichtungskontakt.md) | |
 
-* **Items**: [MedicationStatement: extension = 1-0-0-0 Tablette HCT 12,5mg oral; status = intended; medication[x] = Hydrochlorothiazid; effective[x] = 2022-02-02 12:22:00+0000 --> (ongoing)](MedicationStatement-mii-exa-medikation-medication-statement-hct.md)
-* **Items**: [MedicationStatement: status = intended; medication[x] = Bisoprolol; effective[x] = 2022-02-02 12:22:00+0000 --> (ongoing)](MedicationStatement-mii-exa-medikation-medication-statement-concor.md)
-* **Items**: [MedicationStatement: status = intended; medication[x] = Ibuprofen; effective[x] = 2022-02-02 12:22:00+0000 --> (ongoing)](MedicationStatement-mii-exa-medikation-medication-statement-ibuprofen.md)
-* **Items**: [MedicationStatement: status = intended; medication[x] = Zopiclon; effective[x] = 2022-02-02 12:22:00+0000 --> (ongoing)](MedicationStatement-mii-exa-medikation-medication-statement-zopiclon.md)
+* **Items**: [MedicationStatement: extension = 1-0-0-0 Tablette HCT 12,5mg oral; status = intended; medication[x] = HCT 12,5mg; effective[x] = 2022-02-02 12:22:00+0000 --> (ongoing)](MedicationStatement-mii-exa-medikation-medication-statement-hct.md)
+* **Items**: [MedicationStatement: status = intended; medication[x] = Concor 2,5mg; effective[x] = 2022-02-02 12:22:00+0000 --> (ongoing)](MedicationStatement-mii-exa-medikation-medication-statement-concor.md)
+* **Items**: [MedicationStatement: status = intended; medication[x] = Ibuprofen 400mg; effective[x] = 2022-02-02 12:22:00+0000 --> (ongoing)](MedicationStatement-mii-exa-medikation-medication-statement-ibuprofen.md)
+* **Items**: [MedicationStatement: status = intended; medication[x] = Zopiclon 3,75mg; effective[x] = 2022-02-02 12:22:00+0000 --> (ongoing)](MedicationStatement-mii-exa-medikation-medication-statement-zopiclon.md)
 
 
 
@@ -37,7 +33,7 @@ Security Label: [test health data (Details: ActReason code HTEST = 'test health 
   "resourceType" : "List",
   "id" : "mii-exa-medikation-list-admission",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/medikationsliste|2027.0.0-ballot"],
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/medikationsliste|2027.0.0"],
     "security" : [{
       "system" : "http://terminology.hl7.org/CodeSystem/v3-ActReason",
       "code" : "HTEST",
@@ -46,7 +42,7 @@ Security Label: [test health data (Details: ActReason code HTEST = 'test health 
   },
   "status" : "current",
   "mode" : "snapshot",
-  "title" : "Aufnahmemedikation",
+  "title" : "Aufnahmemedikation (Einrichtungskontakt)",
   "code" : {
     "coding" : [{
       "system" : "http://terminology.hl7.org/CodeSystem/list-example-use-codes",

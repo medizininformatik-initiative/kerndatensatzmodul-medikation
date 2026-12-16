@@ -1,11 +1,8 @@
-# Anleitung - MII IG Medikation v2027.0.0-ballot
-
-* [**Inhaltsverzeichnis**](toc.md)
-* **Anleitung**
+# Anleitung - MII IG Medikation v2027.0.0
 
 ## Anleitung
 
- Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md). 
+Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
 
 > Diese Einleitung und die Linkliste sind bei der Migration neu entstanden — die Quell-Hubseite trug nur den Satz „Diese Seite wurde absichtlich leer gelassen".
 
@@ -14,6 +11,7 @@ Dieser Abschnitt bündelt die fachlichen Hinweise zur Umsetzung und Nutzung des 
 * **[Anleitung für Implementierende](implementer-guidance.md)** — Kontext im Gesamtprojekt, Bezüge zu den Modulen Person, Fall, Prozedur und Diagnose sowie die berücksichtigten Referenzspezifikationen.
 * **[Datensätze und Beschreibungen](logical-models.md)** — die Datenelemente des Moduls als logisches Modell, mit Erklärung je Element.
 * **[UML-Diagramme](uml-diagrams.md)** — das Informationsmodell als UML-Klassendiagramm.
+* **[Medikationsprozess](medication-process.md)** — welche Medikationsressource wann zum Einsatz kommt, von der Aufnahme bis zur Entlassung.
 * **[Terminologien](code-systems.md)** — Wirkstoffe, Arzneimittelprodukte, Darreichungsformen und die Liste der externen Code-Systeme.
 * **[Anleitung für Forschende](researcher-guidance.md)** — für Forschende, die Moduldaten nutzen.
 

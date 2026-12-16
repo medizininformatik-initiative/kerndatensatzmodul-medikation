@@ -1,8 +1,4 @@
-# mii-exa-medikation-procedure-thiotepa - MII IG Medikation v2027.0.0-ballot
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **mii-exa-medikation-procedure-thiotepa**
+# mii-exa-medikation-procedure-thiotepa - MII IG Medikation v2027.0.0
 
 ## Beispiel Procedure: mii-exa-medikation-procedure-thiotepa
 
@@ -12,7 +8,7 @@
 
 -------
 
-Security Label: [test health data (Details: ActReason code HTEST = 'test health data')](http://terminology.hl7.org/7.3.0/CodeSystem-v3-ActReason.html)
+Security Label: [test health data (Details: ActReason code HTEST = 'test health data')](http://terminology.hl7.org/7.5.0/CodeSystem-v3-ActReason.html)
 
 **status**: Completed
 

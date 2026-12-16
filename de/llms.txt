@@ -1,26 +1,28 @@
-# de.medizininformatikinitiative.kerndatensatz.medikation#2027.0.0-ballot: MII IG Medikation(de)
+# de.medizininformatikinitiative.kerndatensatz.medikation#2027.0.0: MII IG Medikation(de)
 
 ## Pages
 
 * [Startseite](index.md)
-* [Sicherheit und Datenschutz](security-and-privacy.md)
-* [Änderungshistorie](changes.md)
-* [CodeSystems](code-systems.md)
 * [Beispiele](examples.md)
-* [ValueSets](value-sets.md)
-* [Anleitung für Forschende](researcher-guidance.md)
-* [CapabilityStatements](capability-statements.md)
-* [Artefaktübersicht](artifacts.md)
-* [Metadaten-Übersicht](metadata.md)
-* [UML-Diagramme](uml-diagrams.md)
-* [Hinweise zur Übersetzung](translationinfo.md)
 * [Downloads](downloads.md)
-* [Anleitung](guidance.md)
-* [Extensions](extensions.md)
-* [Profile](profiles.md)
-* [Versionierung](version-history.md)
 * [Anleitung für Implementierende](implementer-guidance.md)
+* [Medikationsprozess](medication-process.md)
+* [UML-Diagramme](uml-diagrams.md)
+* [Extensions](extensions.md)
+* [Anleitung](guidance.md)
+* [ValueSets](value-sets.md)
+* [CapabilityStatements](capability-statements.md)
+* [CodeSystems](code-systems.md)
+* [Sicherheit und Datenschutz](security-and-privacy.md)
+* [Hinweise zur Übersetzung](translationinfo.md)
+* [Metadaten-Übersicht](metadata.md)
+* [Profile](profiles.md)
+* [Artefaktübersicht](artifacts.md)
+* [Änderungshistorie](changes.md)
+* [](validate.md)
 * [Logische Modelle](logical-models.md)
+* [Versionierung](version-history.md)
+* [Anleitung für Forschende](researcher-guidance.md)
 
 ## Resources
 
@@ -59,6 +61,10 @@
 
 * [MII CPS Medikation CapabilityStatement](CapabilityStatement-mii-cps-medikation-capabilitystatement.md)
 
+### ConceptMaps
+
+* [MII CM Medikation Wirkstofftyp](ConceptMap-mii-cm-medikation-wirkstofftyp.md)
+
 ### ImplementationGuides
 
 * [MII IG Medikation](ImplementationGuide-mii-ig-medikation.md)
@@ -70,7 +76,7 @@
 ### Examples
 
 * [mii-exa-medikation-einrichtungskontakt (Encounter)](Encounter-mii-exa-medikation-einrichtungskontakt.md)
-* [Aufnahmemedikation (List)](List-mii-exa-medikation-list-admission.md)
+* [Aufnahmemedikation (Einrichtungskontakt) (List)](List-mii-exa-medikation-list-admission.md)
 * [Aktuelle medikamentöse Therapie (List)](List-mii-exa-medikation-medikationsliste-aktuelle-therapie.md)
 * [Aufnahmemedikation (List)](List-mii-exa-medikation-medikationsliste-aufnahmemedikation.md)
 * [mii-exa-medikation-medication-ass-100 (Medication)](Medication-mii-exa-medikation-medication-ass-100.md)

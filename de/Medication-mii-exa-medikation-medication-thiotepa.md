@@ -1,8 +1,4 @@
-# mii-exa-medikation-medication-thiotepa - MII IG Medikation v2027.0.0-ballot
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **mii-exa-medikation-medication-thiotepa**
+# mii-exa-medikation-medication-thiotepa - MII IG Medikation v2027.0.0
 
 ## Beispiel Medication: mii-exa-medikation-medication-thiotepa
 
@@ -12,9 +8,9 @@
 
 -------
 
-Profile: [MII PR Medikation Medication](StructureDefinition-mii-pr-medikation-medication.md) version: 2027.0.0-ballot
+Profil: [MII PR Medikation Medication](StructureDefinition-mii-pr-medikation-medication.md) version: 2027.0.0
 
-Security Label: [test health data (Details: ActReason code HTEST = 'test health data')](http://terminology.hl7.org/7.3.0/CodeSystem-v3-ActReason.html)
+Security Label: [test health data (Details: ActReason code HTEST = 'test health data')](http://terminology.hl7.org/7.5.0/CodeSystem-v3-ActReason.html)
 
 ### Ingredients
 
@@ -32,7 +28,7 @@ Security Label: [test health data (Details: ActReason code HTEST = 'test health 
   "resourceType" : "Medication",
   "id" : "mii-exa-medikation-medication-thiotepa",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/Medication|2027.0.0-ballot"],
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/Medication|2027.0.0"],
     "security" : [{
       "system" : "http://terminology.hl7.org/CodeSystem/v3-ActReason",
       "code" : "HTEST",
@@ -41,9 +37,9 @@ Security Label: [test health data (Details: ActReason code HTEST = 'test health 
   },
   "ingredient" : [{
     "extension" : [{
-      "url" : "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/wirkstofftyp",
+      "url" : "http://fhir.de/StructureDefinition/WirkstofftypEX",
       "valueCoding" : {
-        "system" : "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/wirkstofftyp",
+        "system" : "http://fhir.de/CodeSystem/WirkstofftypCS",
         "code" : "IN",
         "display" : "ingredient"
       }
