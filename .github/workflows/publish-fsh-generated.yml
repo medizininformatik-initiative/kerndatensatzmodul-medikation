@@ -17,7 +17,7 @@
 #            ig-publisher.yml excludes the `fsh-generated` branch from previews.
 #
 # Fixed versions: SUSHI is NOT pinned here a second time. The step reads the
-#            SUSHI_VERSION pin from ig-publisher.yml's env: block (the copy
+#            SUSHI_VERSION pin from go-publish.yml's env: block (the copy
 #            scripts/toolchain-pins.test.mjs keeps identical across the build
 #            workflows), so this branch always carries the output of the same
 #            SUSHI the previews and the release use.
@@ -57,12 +57,12 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          SUSHI_VERSION="$(sed -n -E 's/^  SUSHI_VERSION: "([0-9]+\.[0-9]+\.[0-9]+)"$/\1/p' .github/workflows/ig-publisher.yml)"
+          SUSHI_VERSION="$(sed -n -E 's/^  SUSHI_VERSION: "([0-9]+\.[0-9]+\.[0-9]+)"$/\1/p' .github/workflows/go-publish.yml)"
           if [ -z "${SUSHI_VERSION}" ]; then
-            echo "::error::no fixed SUSHI_VERSION pin found in ig-publisher.yml"
+            echo "::error::no fixed SUSHI_VERSION pin found in go-publish.yml"
             exit 1
           fi
-          echo "SUSHI ${SUSHI_VERSION} (pin from ig-publisher.yml)"
+          echo "SUSHI ${SUSHI_VERSION} (pin from go-publish.yml)"
           npm install --global "fsh-sushi@${SUSHI_VERSION}"
           sushi .
           test -d fsh-generated/resources
