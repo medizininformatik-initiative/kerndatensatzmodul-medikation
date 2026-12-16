@@ -1,5 +1,6 @@
-<!-- TODO:REVIEW machine translation of source page TechnischeImplementierung/FHIR-Profile/MedicationStatement.page.md (de) -->
 ### Content
+
+<!-- TODO:REVIEW machine translation of source page TechnischeImplementierung/FHIR-Profile/MedicationStatement.page.md (de) -->
 
 The MedicationStatement documents the prescription of a medicinal product or its consumption by a patient. A MedicationStatement MAY indicate that the patient is currently taking a medication, has taken it in the past, or will take it in the future. This MAY cover both prescription-only medicines and over-the-counter preparations that a patient takes on their own responsibility.
 

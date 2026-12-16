@@ -461,7 +461,7 @@ Usage: #example
 * insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/medikationsliste)
 * status = #current
 * mode = #snapshot
-* title = "Aufnahmemedikation"
+* title = "Aufnahmemedikation (Einrichtungskontakt)"
 * code.coding[medCode] = $list-example-use-codes#medications
 * code.coding[contextCode] = $ihe-xds-fallkontext#E210
 * subject = Reference(Patient/mii-exa-medikation-patient)
