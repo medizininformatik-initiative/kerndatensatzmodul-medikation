@@ -1,5 +1,6 @@
-<!-- TODO:REVIEW machine translation of source page TechnischeImplementierung/FHIR-Profile/MedicationAdministration.page.md (de) -->
 ### Content
+
+<!-- TODO:REVIEW machine translation of source page TechnischeImplementierung/FHIR-Profile/MedicationAdministration.page.md (de) -->
 
 The MedicationAdministration resource is used to record the administration of medication, including self-administration of oral medication, injections, intravenous administration and so on.
 
