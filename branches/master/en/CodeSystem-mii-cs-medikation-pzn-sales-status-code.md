@@ -1,4 +1,4 @@
-# MII CS Medikation PZN Sales Status Codes - MII IG Medikation v2027.0.0-ballot
+# MII CS Medikation PZN Sales Status Codes - MII IG Medikation v2027.0.0
 
 ## CodeSystem: MII CS Medikation PZN Sales Status Codes 
 
@@ -26,7 +26,7 @@ This Code system is referenced in the definition of the following value sets:
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -76,7 +76,7 @@ This Code system is referenced in the definition of the following value sets:
     "valueContactDetail" : {
       "telecom" : [{
         "system" : "email",
-        "value" : "thomas.debertshaeuser@charite.de"
+        "value" : "julian.sass@charite.de"
       }]
     }
   },
@@ -139,7 +139,7 @@ This Code system is referenced in the definition of the following value sets:
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-09"
+    "valueDate" : "2026-12-08"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
@@ -148,7 +148,7 @@ This Code system is referenced in the definition of the following value sets:
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/mii-cs-medikation-pzn-sales-status-code",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_CS_Medikation_PZN_Sales_Status_Codes",
   "title" : "MII CS Medikation PZN Sales Status Codes",
   "status" : "active",

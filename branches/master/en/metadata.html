@@ -7,7 +7,7 @@
 <html xml:lang="en" xmlns="http://www.w3.org/1999/xhtml" lang="en" dir="ltr">
   <head>
     <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
-    <title>Metadata Overview - MII IG Medikation v2027.0.0-ballot</title>
+    <title>Metadata Overview - MII IG Medikation v2027.0.0</title>
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     <meta name="author" content="http://hl7.org/fhir"/>
@@ -144,7 +144,7 @@
         <div id="ig-status" data-fhir="generated">
           <p><span style="font-size:12pt;font-weight:bold">MII IG Medikation</span>
             <br/>
-            <span style="display:inline-block;">2027.0.0-ballot - Release
+            <span style="display:inline-block;">2027.0.0 - Release
 
 
 
@@ -313,7 +313,7 @@ h5:before{color:silver;counter-increment:detail;content:var(--heading-prefix) ".
 h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) "." counter(detail) "." counter(more-detail)" ";}
 </style>
 <div class="col-12">
-  <!--ReleaseHeader--><p id="publish-box">MII IG Medikation - Local Development build (v2027.0.0-ballot) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
+  <!--ReleaseHeader--><p id="publish-box">MII IG Medikation - Local Development build (v2027.0.0) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
   <h2>Metadata Overview</h2>
   
 
@@ -353,7 +353,7 @@ evaluated, validated, cited, governed and reused — by people and by software
 alike.</p>
 
 <p>The metadata model follows the
-<a href="https://hl7.org/fhir/uv/crmi/STU2/en/index.html">Canonical Resource Management Infrastructure Implementation Guide</a>
+<a href="https://hl7.org/fhir/uv/crmi/3.0.0-202701-ballot/en/index.html">Canonical Resource Management Infrastructure Implementation Guide</a>
 (CRMI). CRMI describes how knowledge artifacts are exchanged consistently across
 their whole management lifecycle, from authoring through publication and
 distribution to implementation. This guide applies the CRMI profiles,
@@ -394,37 +394,37 @@ parts that are directly useful for publishing a KDS module.</p>
   </thead>
   <tbody>
     <tr>
-      <td><a href="https://hl7.org/fhir/uv/crmi/STU2/en/artifact-lifecycle.html">Artifact lifecycle</a></td>
+      <td><a href="https://hl7.org/fhir/uv/crmi/3.0.0-202701-ballot/en/artifact-lifecycle.html">Artifact lifecycle</a></td>
       <td>Shareable and publishable ImplementationGuide profiles; <code class="language-plaintext highlighter-rouge">status</code>; <code class="language-plaintext highlighter-rouge">version</code>; <code class="language-plaintext highlighter-rouge">resource-approvalDate</code>; <code class="language-plaintext highlighter-rouge">resource-effectivePeriod</code>; contributor extensions</td>
       <td>Positions the artifacts in authoring, release, publication and maintenance workflows.</td>
     </tr>
     <tr>
-      <td><a href="https://hl7.org/fhir/uv/crmi/STU2/en/version-manifest.html">Version manifest</a></td>
+      <td><a href="https://hl7.org/fhir/uv/crmi/3.0.0-202701-ballot/en/version-manifest.html">Version manifest</a></td>
       <td><code class="language-plaintext highlighter-rouge">package-source</code>; canonical version pinning (<code class="language-plaintext highlighter-rouge">pin-canonicals: pin-all</code>); <em>optionally</em> <code class="language-plaintext highlighter-rouge">CRMIManifestParameters</code> + <code class="language-plaintext highlighter-rouge">cqf-expansionParameters</code></td>
       <td>Supports reproducible terminology expansion and stable canonical version resolution.</td>
     </tr>
     <tr>
-      <td><a href="https://hl7.org/fhir/uv/crmi/STU2/en/artifact-conventions.html">Artifact conventions</a></td>
+      <td><a href="https://hl7.org/fhir/uv/crmi/3.0.0-202701-ballot/en/artifact-conventions.html">Artifact conventions</a></td>
       <td>Canonical URLs; alignment of package and resource version; <code class="language-plaintext highlighter-rouge">artifact-versionAlgorithm</code>; <code class="language-plaintext highlighter-rouge">artifact-versionPolicy</code></td>
       <td>Aligns the guide with the canonical-resource authoring and versioning conventions.</td>
     </tr>
     <tr>
-      <td><a href="https://hl7.org/fhir/uv/crmi/STU2/en/packaging.html">Packaging</a></td>
+      <td><a href="https://hl7.org/fhir/uv/crmi/3.0.0-202701-ballot/en/packaging.html">Packaging</a></td>
       <td>FHIR package; <code class="language-plaintext highlighter-rouge">ImplementationGuide.packageId</code>; package version; <code class="language-plaintext highlighter-rouge">package-source</code></td>
       <td>Connects the artifacts to the package in which they are authored, tested, released and distributed.</td>
     </tr>
     <tr>
-      <td><a href="https://hl7.org/fhir/uv/crmi/STU2/en/publishing.html">Publishing</a></td>
+      <td><a href="https://hl7.org/fhir/uv/crmi/3.0.0-202701-ballot/en/publishing.html">Publishing</a></td>
       <td>Publishable profile; contributor extensions; <code class="language-plaintext highlighter-rouge">resource-approvalDate</code>; <code class="language-plaintext highlighter-rouge">resource-effectivePeriod</code>; <code class="language-plaintext highlighter-rouge">artifact-purpose</code>; <code class="language-plaintext highlighter-rouge">artifact-usage</code>; <em>optionally</em> <code class="language-plaintext highlighter-rouge">artifact-relatedArtifact</code></td>
       <td>Adds trust, governance, publication context and human-readable intent.</td>
     </tr>
     <tr>
-      <td><a href="https://hl7.org/fhir/uv/crmi/STU2/en/distribution.html">Distribution</a></td>
+      <td><a href="https://hl7.org/fhir/uv/crmi/3.0.0-202701-ballot/en/distribution.html">Distribution</a></td>
       <td>Published guide pages; JSON/XML resources; package download</td>
       <td>Supports downstream retrieval and tooling through the FHIR publishing ecosystem. CRMI repository operations are not implemented.</td>
     </tr>
     <tr>
-      <td><a href="https://hl7.org/fhir/uv/crmi/STU2/en/artifact-signing.html">Signing</a></td>
+      <td><a href="https://hl7.org/fhir/uv/crmi/3.0.0-202701-ballot/en/artifact-signing.html">Signing</a></td>
       <td>Not implemented</td>
       <td>Candidate future enhancement for integrity, authenticity and non-repudiation of released artifacts.</td>
     </tr>
@@ -439,7 +439,7 @@ These may be considered in future release-workflow work.</p>
 <h4 id="crmi-metadata-declared-by-this-guide">CRMI metadata declared by this guide</h4>
 
 <p>The following CRMI-related metadata is set in
-<a href="https://github.com/medizininformatik-initiative/kerndatensatzmodul-medikation/blob/main/sushi-config.yaml"><code class="language-plaintext highlighter-rouge">sushi-config.yaml</code></a>
+<a href="https://github.com/medizininformatik-initiative/kerndatensatzmodul-medikation/blob/master/sushi-config.yaml"><code class="language-plaintext highlighter-rouge">sushi-config.yaml</code></a>
 and ends up in the generated <code class="language-plaintext highlighter-rouge">ImplementationGuide</code> resource.</p>
 
 <table>
@@ -453,7 +453,7 @@ and ends up in the generated <code class="language-plaintext highlighter-rouge">
   </thead>
   <tbody>
     <tr>
-      <td><a href="https://hl7.org/fhir/uv/crmi/STU2/en/StructureDefinition-crmi-shareableimplementationguide.html">CRMI Shareable ImplementationGuide</a><br /><a href="https://hl7.org/fhir/uv/crmi/STU2/en/StructureDefinition-crmi-publishableimplementationguide.html">CRMI Publishable ImplementationGuide</a><br /><a href="https://hl7.org/fhir/uv/crmi/STU2/en/StructureDefinition-crmi-implementationguide.html">CRMI ImplementationGuide</a></td>
+      <td><a href="https://hl7.org/fhir/uv/crmi/3.0.0-202701-ballot/en/StructureDefinition-crmi-shareableimplementationguide.html">CRMI Shareable ImplementationGuide</a><br /><a href="https://hl7.org/fhir/uv/crmi/3.0.0-202701-ballot/en/StructureDefinition-crmi-publishableimplementationguide.html">CRMI Publishable ImplementationGuide</a><br /><a href="https://hl7.org/fhir/uv/crmi/3.0.0-202701-ballot/en/StructureDefinition-crmi-implementationguide.html">CRMI ImplementationGuide</a></td>
       <td>Artifact lifecycle; publishing; packaging</td>
       <td><code class="language-plaintext highlighter-rouge">ImplementationGuide.meta.profile</code></td>
       <td>Enforces the minimum ImplementationGuide metadata set and adds the post-publication metadata needed for distribution, repository inclusion, consumption and implementation.</td>
@@ -503,13 +503,13 @@ and ends up in the generated <code class="language-plaintext highlighter-rouge">
     <tr>
       <td><a href="http://hl7.org/fhir/extensions/5.4.1/StructureDefinition-resource-approvalDate.html">Resource Approval Date</a></td>
       <td>Artifact lifecycle; publishing; governance</td>
-      <td><code class="language-plaintext highlighter-rouge">ImplementationGuide.extension</code> (<code class="language-plaintext highlighter-rouge">2026-09-02</code>)</td>
+      <td><code class="language-plaintext highlighter-rouge">ImplementationGuide.extension</code> (<code class="language-plaintext highlighter-rouge">2026-12-08</code>)</td>
       <td>Records the date on which the publisher officially approved the content for use.</td>
     </tr>
     <tr>
       <td><a href="http://hl7.org/fhir/extensions/5.4.1/StructureDefinition-resource-effectivePeriod.html">Resource Effective Period</a></td>
       <td>Artifact lifecycle; publishing; implementation</td>
-      <td><code class="language-plaintext highlighter-rouge">ImplementationGuide.extension</code> (start <code class="language-plaintext highlighter-rouge">2026</code>)</td>
+      <td><code class="language-plaintext highlighter-rouge">ImplementationGuide.extension</code> (start <code class="language-plaintext highlighter-rouge">2027</code>)</td>
       <td>Records the period during which the content is planned to be, or has been, effective.</td>
     </tr>
     <tr>
@@ -521,25 +521,15 @@ and ends up in the generated <code class="language-plaintext highlighter-rouge">
   </tbody>
 </table>
 
-<p>Not enabled in this scaffold, but prepared as commented blocks in
-<code class="language-plaintext highlighter-rouge">sushi-config.yaml</code>:</p>
+<p>The guide also links a
+<a href="https://hl7.org/fhir/uv/crmi/3.0.0-202701-ballot/en/StructureDefinition-crmi-manifestparameters.html">CRMI Manifest Parameters</a>
+resource through
+<a href="http://hl7.org/fhir/extensions/5.4.1/StructureDefinition-cqf-expansionParameters.html">CQF Expansion Parameters</a>
+(see <a href="#manifest-and-reproducibility">Manifest and reproducibility</a>).</p>
 
-<ul>
-  <li><a href="http://hl7.org/fhir/extensions/5.4.1/StructureDefinition-artifact-relatedArtifact.html">Artifact Related Artifact</a>
-— a literature citation for the module.</li>
-  <li><a href="http://hl7.org/fhir/extensions/5.4.1/StructureDefinition-cqf-expansionParameters.html">CQF Expansion Parameters</a>
-together with a
-<a href="https://hl7.org/fhir/uv/crmi/STU2/en/StructureDefinition-crmi-manifestparameters.html">CRMI Manifest Parameters</a>
-resource and the <code class="language-plaintext highlighter-rouge">path-expansion-params</code> / <code class="language-plaintext highlighter-rouge">pin-manifest</code> parameters.</li>
-</ul>
-
-<blockquote class="ig-highlight ig-highlight-grey">
-  <p>[TODO: Enable the blocks your module needs and then update the tables above.
-If your module also applies the CRMI shareable/publishable profiles to its own
-StructureDefinitions, CapabilityStatements, CodeSystems and ValueSets — the
-<code class="language-plaintext highlighter-rouge">kerndatensatz-basis</code> idiom is a shared <code class="language-plaintext highlighter-rouge">RuleSet</code> in
-<a href="https://github.com/medizininformatik-initiative/kerndatensatzmodul-medikation/blob/main/input/fsh/rulesets/crmi.fsh"><code class="language-plaintext highlighter-rouge">input/fsh/rulesets/crmi.fsh</code></a> — add the corresponding rows here.]</p>
-</blockquote>
+<p>The module's own conformance artifacts carry CRMI metadata as well, set by the
+shared rule sets in
+<a href="https://github.com/medizininformatik-initiative/kerndatensatzmodul-medikation/blob/master/input/fsh/rulesets/crmi.fsh"><code class="language-plaintext highlighter-rouge">input/fsh/rulesets/crmi.fsh</code></a>.</p>
 
 <h5 id="codesystem-supplements">CodeSystem supplements</h5>
 
@@ -558,7 +548,7 @@ the shareable one.</p>
 is expressed as CRMI metadata.</p>
 
 <p>The module uses calendar versioning in the SemVer-compatible numeric form
-<code class="language-plaintext highlighter-rouge">YYYY.MINOR.PATCH[-label]</code>, currently <code class="language-plaintext highlighter-rouge">2027.0.0-ballot</code>. The calendar year
+<code class="language-plaintext highlighter-rouge">YYYY.MINOR.PATCH[-label]</code>, currently <code class="language-plaintext highlighter-rouge">2027.0.0</code>. The calendar year
 serves as the CRMI <code class="language-plaintext highlighter-rouge">&lt;major&gt;</code> component; <code class="language-plaintext highlighter-rouge">MINOR</code> and <code class="language-plaintext highlighter-rouge">PATCH</code> keep their usual
 additive and corrective semantics. Stable versions can therefore be compared
 using the declared <code class="language-plaintext highlighter-rouge">semver</code> version algorithm. Labels carry pre-release or build
@@ -574,19 +564,19 @@ labels.</p>
   </thead>
   <tbody>
     <tr>
-      <td><a href="https://hl7.org/fhir/uv/crmi/STU2/en/artifact-lifecycle.html#conformance-requirement-3-3">Requirement 3.3: Artifact versioning</a></td>
+      <td><a href="https://hl7.org/fhir/uv/crmi/3.0.0-202701-ballot/en/artifact-lifecycle.html#conformance-requirement-3-3">Requirement 3.3: Artifact versioning</a></td>
       <td>Artifacts carry a <code class="language-plaintext highlighter-rouge">version</code> following <code class="language-plaintext highlighter-rouge">&lt;major&gt;.&lt;minor&gt;.&lt;patch&gt;[-&lt;label&gt;]</code>, with the year as the major component. <code class="language-plaintext highlighter-rouge">artifact-versionAlgorithm</code> declares <code class="language-plaintext highlighter-rouge">semver</code> comparison.</td>
     </tr>
     <tr>
-      <td><a href="https://hl7.org/fhir/uv/crmi/STU2/en/artifact-lifecycle.html#conformance-requirement-3-4">Requirement 3.4: Artifact versioning policy</a></td>
+      <td><a href="https://hl7.org/fhir/uv/crmi/3.0.0-202701-ballot/en/artifact-lifecycle.html#conformance-requirement-3-4">Requirement 3.4: Artifact versioning policy</a></td>
       <td><code class="language-plaintext highlighter-rouge">artifact-versionPolicy</code> is <code class="language-plaintext highlighter-rouge">package</code>: artifact versions are managed as the version of the package they appear in, so a release may bump an artifact that did not itself change.</td>
     </tr>
     <tr>
-      <td><a href="https://hl7.org/fhir/uv/crmi/STU2/en/artifact-lifecycle.html#conformance-requirement-3-5">Requirement 3.5: Artifact collection versioning</a></td>
+      <td><a href="https://hl7.org/fhir/uv/crmi/3.0.0-202701-ballot/en/artifact-lifecycle.html#conformance-requirement-3-5">Requirement 3.5: Artifact collection versioning</a></td>
       <td>Artifacts are authored as part of the guide/package collection and share the package version.</td>
     </tr>
     <tr>
-      <td><a href="https://hl7.org/fhir/uv/crmi/STU2/en/artifact-lifecycle.html#conformance-requirement-3-6">Requirement 3.6: Artifact package source</a></td>
+      <td><a href="https://hl7.org/fhir/uv/crmi/3.0.0-202701-ballot/en/artifact-lifecycle.html#conformance-requirement-3-6">Requirement 3.6: Artifact package source</a></td>
       <td><code class="language-plaintext highlighter-rouge">package-source</code> records the package id, the package version and the package source URI.</td>
     </tr>
   </tbody>
@@ -604,19 +594,10 @@ version being implemented.</p>
 in <code class="language-plaintext highlighter-rouge">sushi-config.yaml</code>), which is a CRMI expectation and makes the output
 stable.</p>
 
-<p>A module that additionally wants reproducible terminology expansion adds a
-CRMI Manifest Parameters resource — the <code class="language-plaintext highlighter-rouge">kerndatensatz-basis</code> idiom is
-<code class="language-plaintext highlighter-rouge">Parameters/mii-param-&lt;slug&gt;-manifest</code> — links it from the
-<code class="language-plaintext highlighter-rouge">ImplementationGuide</code> via <code class="language-plaintext highlighter-rouge">cqf-expansionParameters</code>, and points the publisher at
-it with <code class="language-plaintext highlighter-rouge">path-expansion-params</code> and <code class="language-plaintext highlighter-rouge">pin-manifest</code>. Both readers and tooling
-then have one stable place to inspect the parameters used for expansion and
-package pinning.</p>
-
-<blockquote class="ig-highlight ig-highlight-grey">
-  <p>[TODO: Add the manifest for your module (see the commented blocks in
-<code class="language-plaintext highlighter-rouge">sushi-config.yaml</code>) and link the generated <code class="language-plaintext highlighter-rouge">Parameters</code> resource page here,
-or state explicitly that this module does not pin expansion parameters.]</p>
-</blockquote>
+<p>For reproducible terminology expansion, the guide contains the CRMI Manifest
+Parameters resource <a href="Parameters-mii-param-medikation-manifest.html">mii-param-medikation-manifest</a>.
+It pins the code system versions used for expansion, including SNOMED CT, and is
+linked from the <code class="language-plaintext highlighter-rouge">ImplementationGuide</code> via <code class="language-plaintext highlighter-rouge">cqf-expansionParameters</code>.</p>
 
 <h4 id="relationship-to-fair">Relationship to FAIR</h4>
 
@@ -776,12 +757,6 @@ asserted to be a persistently identified FAIR dataset.</p>
   </tbody>
 </table>
 
-<blockquote class="ig-highlight ig-highlight-grey">
-  <p>[TODO: The table lists the indicators of priority <em>Essential</em>. If your module
-wants the complete self-assessment, extend it with the <em>Important</em> and
-<em>Useful</em> indicators — <code class="language-plaintext highlighter-rouge">kerndatensatz-basis</code> carries the full table.]</p>
-</blockquote>
-
 <h4 id="practical-use">Practical use</h4>
 
 <p>Implementers can use this metadata to:</p>
@@ -827,9 +802,9 @@ metadata.</p>
 
 
           IG © 2019+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.netzwerk-universitaetsmedizin.de">NUM-DIZ</a>.  
-          Package de.medizininformatikinitiative.kerndatensatz.medikation#2027.0.0-ballot based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
+          Package de.medizininformatikinitiative.kerndatensatz.medikation#2027.0.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Generated 
-  <span title="2026-12-16 09:19:00 +0000">
+  <span title="2026-12-16 09:54:00 +0000">
     2026-12-16
   </span>
 

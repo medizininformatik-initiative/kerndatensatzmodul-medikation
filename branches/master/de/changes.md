@@ -1,4 +1,4 @@
-# Änderungshistorie - MII IG Medikation v2027.0.0-ballot
+# Änderungshistorie - MII IG Medikation v2027.0.0
 
 ## Änderungshistorie
 
@@ -6,7 +6,9 @@ Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfade
 
 ### Release Notes
 
-**Version 2027.0.0** — unveröffentlicht
+**Version 2027.0.0** — 16.12.2026
+
+Finale Version, freigegeben am 08.12.2026.
 
 Änderungen aus der Ballot-Kommentierung zu 2027.0.0-ballot:
 
@@ -27,6 +29,9 @@ Weitere Änderungen:
 * `Fixed`: Beispiel-MedicationStatements [Marcumar](MedicationStatement-mii-exa-medikation-medication-statement-periodisches-intervall.md), [Concor](MedicationStatement-mii-exa-medikation-medication-statement-concor.md), [Zopiclon](MedicationStatement-mii-exa-medikation-medication-statement-zopiclon.md) — die Dosierungen folgen jetzt den Timing-Schemata des Medication IG DE. Das Wochentagsbeispiel verwendet `periodUnit` `wk` mit `frequency` = Tage × Tageszeiten (Mo/Mi/Fr abends); die 4-Schema-Beispiele (1-0-0-0, 0-0-0-1) nennen nur die Tageszeiten mit Dosis statt eigener Dosierungen mit Dosis 0.
 * `Fixed`: [ImplementationGuide](ImplementationGuide-mii-ig-medikation.md) — die Abhängigkeit von `de.ihe-d.terminology` trägt jetzt eine `ImplementationGuide`-uri. Das Paket enthält keine ImplementationGuide-Ressource, daher war die erzeugte uri der bloße Paket-Canonical, den der IG Publisher als Fehler meldet (`IG_DEPENDENCY_DIRECT`).
 * `Changed`: [ImplementationGuide](ImplementationGuide-mii-ig-medikation.md) — Abhängigkeiten `hl7.terminology.r4` 7.3.0 → 7.5.0 und `hl7.fhir.uv.extensions.r4` 5.3.0 → 5.4.1, abgestimmt mit dem MII-Metamodul. Das Extensions Pack 5.4.x setzt THO 7.5.0 voraus, daher werden beide Pins gemeinsam angehoben.
+* `Changed`: [ImplementationGuide](ImplementationGuide-mii-ig-medikation.md) — Abhängigkeiten `de.medizininformatikinitiative.kerndatensatz.meta` 2027.0.0-ballot → 2027.0.0 und `hl7.fhir.uv.crmi` 2.0.0 → 3.0.0-ballot, die Version des MII-Metamoduls.
+* `Changed`: [Manifest-Parameter](Parameters-mii-param-medikation-manifest.md) — SNOMED-CT-Expansionen verwenden die German Edition `http://snomed.info/sct/11000274103/version/20261115` statt der International Edition vom 01.07.2025, wie es die [Terminology Version Policy](https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Terminology-Version-Policy) der MII für 2027 vorgibt.
+* `Changed`: [MII VS Medikation UNII](ValueSet-mii-vs-medikation-unii.md) — UNII-Version 20250702 → 20260226. Der MII-Terminologieserver stellt die bisherige Version nicht mehr bereit, daher ließ sich das ValueSet nicht expandieren.
 
 **Version 2027.0.0-ballot** — 11.09.2026
 

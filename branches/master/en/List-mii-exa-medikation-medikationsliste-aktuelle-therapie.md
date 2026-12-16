@@ -1,4 +1,4 @@
-# Aktuelle medikamentöse Therapie - MII IG Medikation v2027.0.0-ballot
+# Aktuelle medikamentöse Therapie - MII IG Medikation v2027.0.0
 
 ## Example List: Aktuelle medikamentöse Therapie
 
@@ -8,7 +8,7 @@
 
 -------
 
-Profile: [MII PR Medikation Medikationsliste](StructureDefinition-mii-pr-medikation-medikationsliste.md) version: 2027.0.0-ballot
+Profile: [MII PR Medikation Medikationsliste](StructureDefinition-mii-pr-medikation-medikationsliste.md) version: 2027.0.0
 
 Security Label: [test health data (Details: ActReason code HTEST = 'test health data')](http://terminology.hl7.org/7.5.0/CodeSystem-v3-ActReason.html)
 
@@ -30,7 +30,7 @@ Security Label: [test health data (Details: ActReason code HTEST = 'test health 
   "resourceType" : "List",
   "id" : "mii-exa-medikation-medikationsliste-aktuelle-therapie",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/medikationsliste|2027.0.0-ballot"],
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/medikationsliste|2027.0.0"],
     "security" : [{
       "system" : "http://terminology.hl7.org/CodeSystem/v3-ActReason",
       "code" : "HTEST",

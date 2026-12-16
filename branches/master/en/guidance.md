@@ -1,4 +1,4 @@
-# Guidance - MII IG Medikation v2027.0.0-ballot
+# Guidance - MII IG Medikation v2027.0.0
 
 ## Guidance
 

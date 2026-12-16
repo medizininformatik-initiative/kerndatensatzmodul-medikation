@@ -8,7 +8,7 @@
         <valueId value="de.medizininformatikinitiative.kerndatensatz.medikation"/>
       </extension>
       <extension url="version">
-        <valueString value="2027.0.0-ballot"/>
+        <valueString value="2027.0.0"/>
       </extension>
       <extension url="uri">
         <valueUri value="https://www.medizininformatik-initiative.de/fhir/core/modul-medikation"/>
@@ -330,7 +330,7 @@ Möglicherweise wichtig sind Maximaldosierungen innerhalb einer Zeiteinheit oder
     <valueMarkdown value="Use this logical model as the module-specific information model for the Medical Informatics Initiative core dataset. The model describes clinically or administratively relevant information in a domain-oriented form and provides a bridge between the conceptual content specification and the corresponding technical FHIR profiles. It is a pattern for describing the intended content model and is not intended to be exchanged as a concrete FHIR resource instance. Implementers should use it to understand the scope, semantics, and structure of the module before applying the related FHIR profiles and mappings."/>
   </extension>
   <extension url="http://hl7.org/fhir/StructureDefinition/resource-approvalDate">
-    <valueDate value="2026-09-09"/>
+    <valueDate value="2026-12-08"/>
   </extension>
   <extension url="http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod">
     <valuePeriod>
@@ -362,7 +362,7 @@ Möglicherweise wichtig sind Maximaldosierungen innerhalb einer Zeiteinheit oder
     <valueContactDetail>
       <telecom>
         <system value="email"/>
-        <value value="thomas.debertshaeuser@charite.de"/>
+        <value value="julian.sass@charite.de"/>
       </telecom>
     </valueContactDetail>
   </extension>
@@ -419,7 +419,7 @@ Möglicherweise wichtig sind Maximaldosierungen innerhalb einer Zeiteinheit oder
     </valueCodeableConcept>
   </extension>
   <url value="https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/LogicalModel/BasismodulMedikation"/>
-  <version value="2027.0.0-ballot"/>
+  <version value="2027.0.0"/>
   <name value="MII_LM_Medikation">
     <extension url="http://hl7.org/fhir/StructureDefinition/translation">
       <extension url="lang">

@@ -1,4 +1,4 @@
-# MII VS Medikation UNII - MII IG Medikation v2027.0.0-ballot
+# MII VS Medikation UNII - MII IG Medikation v2027.0.0
 
 ## ValueSet: MII VS Medikation UNII 
 
@@ -11,8 +11,6 @@
  
 
 ### Expansion
-
-No Expansion for this valueset (Unsupported Code System Version)
 
 -------
 
@@ -34,7 +32,7 @@ No Expansion for this valueset (Unsupported Code System Version)
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -98,7 +96,7 @@ No Expansion for this valueset (Unsupported Code System Version)
     "valueContactDetail" : {
       "telecom" : [{
         "system" : "email",
-        "value" : "thomas.debertshaeuser@charite.de"
+        "value" : "julian.sass@charite.de"
       }]
     }
   },
@@ -162,7 +160,7 @@ No Expansion for this valueset (Unsupported Code System Version)
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-09"
+    "valueDate" : "2026-12-08"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
@@ -171,7 +169,7 @@ No Expansion for this valueset (Unsupported Code System Version)
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/ValueSet/mii-vs-medikation-unii",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_VS_Medikation_UNII",
   "title" : "MII VS Medikation UNII",
   "status" : "active",
@@ -210,7 +208,7 @@ No Expansion for this valueset (Unsupported Code System Version)
   "compose" : {
     "include" : [{
       "system" : "http://fdasis.nlm.nih.gov",
-      "version" : "20250702"
+      "version" : "20260226"
     }]
   }
 }

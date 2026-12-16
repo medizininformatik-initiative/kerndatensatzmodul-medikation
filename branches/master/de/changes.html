@@ -7,7 +7,7 @@
 <html xml:lang="de" xmlns="http://www.w3.org/1999/xhtml" lang="de" dir="ltr">
   <head>
     <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
-    <title>Änderungshistorie - MII IG Medikation v2027.0.0-ballot</title>
+    <title>Änderungshistorie - MII IG Medikation v2027.0.0</title>
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     <meta name="author" content="http://hl7.org/fhir"/>
@@ -144,7 +144,7 @@
         <div id="ig-status" data-fhir="generated">
           <p><span style="font-size:12pt;font-weight:bold">MII IG Medikation</span>
             <br/>
-            <span style="display:inline-block;">2027.0.0-ballot - Release
+            <span style="display:inline-block;">2027.0.0 - Release
 
 
 
@@ -285,7 +285,7 @@ h5:before{color:silver;counter-increment:detail;content:var(--heading-prefix) ".
 h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) "." counter(detail) "." counter(more-detail)" ";}
 </style>
 <div class="col-12">
-  <!--ReleaseHeader--><p id="publish-box">MII IG Medikation - Local Development build (v2027.0.0-ballot) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
+  <!--ReleaseHeader--><p id="publish-box">MII IG Medikation - Local Development build (v2027.0.0) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
   <h2>Änderungshistorie</h2>
   
 
@@ -316,7 +316,9 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 <h3 id="release-notes">Release Notes</h3>
 
-<p><strong>Version 2027.0.0</strong> — unveröffentlicht</p>
+<p><strong>Version 2027.0.0</strong> — 16.12.2026</p>
+
+<p>Finale Version, freigegeben am 08.12.2026.</p>
 
 <!-- Ab 2027.0.0 beginnt jeder Eintrag mit einem Link auf das betroffene Artefakt. -->
 
@@ -390,6 +392,16 @@ IG Publisher als Fehler meldet (<code class="language-plaintext highlighter-roug
 <code class="language-plaintext highlighter-rouge">hl7.terminology.r4</code> 7.3.0 → 7.5.0 und <code class="language-plaintext highlighter-rouge">hl7.fhir.uv.extensions.r4</code> 5.3.0 → 5.4.1, abgestimmt
 mit dem MII-Metamodul. Das Extensions Pack 5.4.x setzt THO 7.5.0 voraus, daher werden beide
 Pins gemeinsam angehoben.</li>
+  <li><code class="language-plaintext highlighter-rouge">Changed</code>: <a href="ImplementationGuide-mii-ig-medikation.html">ImplementationGuide</a> — Abhängigkeiten
+<code class="language-plaintext highlighter-rouge">de.medizininformatikinitiative.kerndatensatz.meta</code> 2027.0.0-ballot → 2027.0.0 und
+<code class="language-plaintext highlighter-rouge">hl7.fhir.uv.crmi</code> 2.0.0 → 3.0.0-ballot, die Version des MII-Metamoduls.</li>
+  <li><code class="language-plaintext highlighter-rouge">Changed</code>: <a href="Parameters-mii-param-medikation-manifest.html">Manifest-Parameter</a> — SNOMED-CT-Expansionen verwenden
+die German Edition <code class="language-plaintext highlighter-rouge">http://snomed.info/sct/11000274103/version/20261115</code> statt der International
+Edition vom 01.07.2025, wie es die
+<a href="https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Terminology-Version-Policy">Terminology Version Policy</a>
+der MII für 2027 vorgibt.</li>
+  <li><code class="language-plaintext highlighter-rouge">Changed</code>: <a href="ValueSet-mii-vs-medikation-unii.html">MII VS Medikation UNII</a> — UNII-Version 20250702 → 20260226.
+Der MII-Terminologieserver stellt die bisherige Version nicht mehr bereit, daher ließ sich das ValueSet nicht expandieren.</li>
 </ul>
 
 <p><strong>Version 2027.0.0-ballot</strong> — 11.09.2026</p>
@@ -515,9 +527,9 @@ genannten Korrekturen.</em></p>
 
 
           IG © 2019+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.netzwerk-universitaetsmedizin.de">NUM-DIZ</a>.  
-          Package de.medizininformatikinitiative.kerndatensatz.medikation#2027.0.0-ballot basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
+          Package de.medizininformatikinitiative.kerndatensatz.medikation#2027.0.0 basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Erstellt 
-  <span title="2026-12-16 09:19:00 +0000">
+  <span title="2026-12-16 09:54:00 +0000">
     2026-12-16
   </span>
 

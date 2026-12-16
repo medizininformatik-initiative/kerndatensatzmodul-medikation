@@ -1,4 +1,4 @@
-# mii-exa-medikation-medication-caelyx - MII IG Medikation v2027.0.0-ballot
+# mii-exa-medikation-medication-caelyx - MII IG Medikation v2027.0.0
 
 ## Beispiel Medication: mii-exa-medikation-medication-caelyx
 
@@ -8,7 +8,7 @@
 
 -------
 
-Profil: [MII PR Medikation Medication](StructureDefinition-mii-pr-medikation-medication.md) version: 2027.0.0-ballot
+Profil: [MII PR Medikation Medication](StructureDefinition-mii-pr-medikation-medication.md) version: 2027.0.0
 
 Security Label: [test health data (Details: ActReason code HTEST = 'test health data')](http://terminology.hl7.org/7.5.0/CodeSystem-v3-ActReason.html)
 
@@ -34,7 +34,7 @@ Security Label: [test health data (Details: ActReason code HTEST = 'test health 
   "resourceType" : "Medication",
   "id" : "mii-exa-medikation-medication-caelyx",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/Medication|2027.0.0-ballot"],
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/Medication|2027.0.0"],
     "security" : [{
       "system" : "http://terminology.hl7.org/CodeSystem/v3-ActReason",
       "code" : "HTEST",

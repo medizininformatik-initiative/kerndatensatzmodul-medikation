@@ -1,10 +1,10 @@
-# Examples - MII IG Medikation v2027.0.0-ballot
+# Examples - MII IG Medikation v2027.0.0
 
 ## Examples
 
-This page lists the example instances of the **MII IG Medikation** module. The template ships the synthetic example [Max Mustermann-Testpatient](Patient-mii-exa-medikation-patient.md).
+The **MII IG Medikation** module contains example instances for its profiles. They refer to the synthetic patient [Max Mustermann](Patient-mii-exa-medikation-patient.md).
 
 **Synthetic data only** — never use real or realistic-looking patient data in examples.
 
-> [TODO: Add meaningful example instances for your profiles.]
+All example instances are listed on the [Artifacts](artifacts.md) page.
 

@@ -1,4 +1,4 @@
-# MII VS Medikation Wirkstofftypen - MII IG Medikation v2027.0.0-ballot
+# MII VS Medikation Wirkstofftypen - MII IG Medikation v2027.0.0
 
 ## ValueSet: MII VS Medikation IngredientType 
 
@@ -36,7 +36,7 @@
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -100,7 +100,7 @@
     "valueContactDetail" : {
       "telecom" : [{
         "system" : "email",
-        "value" : "thomas.debertshaeuser@charite.de"
+        "value" : "julian.sass@charite.de"
       }]
     }
   },
@@ -164,7 +164,7 @@
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-09"
+    "valueDate" : "2026-12-08"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
@@ -173,7 +173,7 @@
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/ValueSet/wirkstofftyp",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_VS_Medikation_Wirkstofftyp",
   "_name" : {
     "extension" : [{

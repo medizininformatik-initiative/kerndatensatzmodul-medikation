@@ -1,4 +1,4 @@
-# Anleitung für Forschende - MII IG Medikation v2027.0.0-ballot
+# Anleitung für Forschende - MII IG Medikation v2027.0.0
 
 ## Anleitung für Forschende
 

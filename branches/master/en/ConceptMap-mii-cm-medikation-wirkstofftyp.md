@@ -1,4 +1,4 @@
-# MII CM Medikation Wirkstofftyp - MII IG Medikation v2027.0.0-ballot
+# MII CM Medikation Wirkstofftyp - MII IG Medikation v2027.0.0
 
 ## ConceptMap: MII CM Medikation Wirkstofftyp 
 
@@ -18,7 +18,7 @@
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -67,7 +67,7 @@
     "valueContactDetail" : {
       "telecom" : [{
         "system" : "email",
-        "value" : "thomas.debertshaeuser@charite.de"
+        "value" : "julian.sass@charite.de"
       }]
     }
   },
@@ -131,7 +131,7 @@
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-11-11"
+    "valueDate" : "2026-12-08"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
@@ -140,7 +140,7 @@
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/ConceptMap/mii-cm-medikation-wirkstofftyp",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_CM_Medikation_Wirkstofftyp",
   "_name" : {
     "extension" : [{

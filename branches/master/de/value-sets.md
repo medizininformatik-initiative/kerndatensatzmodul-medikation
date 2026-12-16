@@ -1,4 +1,4 @@
-# ValueSets - MII IG Medikation v2027.0.0-ballot
+# ValueSets - MII IG Medikation v2027.0.0
 
 ## ValueSets
 
@@ -10,5 +10,7 @@ Diese Seite beschreibt die ValueSets des Moduls **MII IG Medikation** (Namenskon
 
 **Expansionen:** ValueSet-Expansionen dieses Leitfadens werden über einen FHIR-Terminologieserver erzeugt — über SU-TermServ, sofern das Client-Zertifikat konfiguriert ist, sonst über den öffentlichen HL7-Server `tx.fhir.org` (dann expandieren einige KDS-spezifische ValueSets ggf. nicht vollständig).
 
-> [TODO: Falls Ihr Modul SNOMED CT nutzt, geben Sie die verwendete Edition/Version an. Listen Sie die modul-eigenen ValueSets auf oder verweisen Sie auf die automatisch erzeugte Artefakt-Liste — oder entfernen Sie diese Seite, wenn Ihr Modul keine definiert.]
+**SNOMED-CT-Version:** Expansionen verwenden `http://snomed.info/sct/11000274103/version/20261115` (SNOMED CT German Edition, November 2026, basierend auf der International Edition vom 2026-10-01).
+
+Die ValueSets dieses Moduls sind auf der Seite [Artefakte](artifacts.md) aufgeführt.
 

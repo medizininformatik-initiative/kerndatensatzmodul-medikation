@@ -8,7 +8,7 @@
         <valueId value="de.medizininformatikinitiative.kerndatensatz.medikation"/>
       </extension>
       <extension url="version">
-        <valueString value="2027.0.0-ballot"/>
+        <valueString value="2027.0.0"/>
       </extension>
       <extension url="uri">
         <valueUri value="https://www.medizininformatik-initiative.de/fhir/core/modul-medikation"/>
@@ -213,7 +213,7 @@
     <valueMarkdown value="Use this profile as the technical FHIR representation of the corresponding Medical Informatics Initiative logical model. The profile constrains a base FHIR resource for the MII module context by specifying how elements are used, which elements are required or not used, which extensions and terminology bindings apply, and how the resource maps to the module-specific content model. Implementers should produce and consume resource instances that conform to this profile when exchanging data for the corresponding MII module."/>
   </extension>
   <extension url="http://hl7.org/fhir/StructureDefinition/resource-approvalDate">
-    <valueDate value="2026-09-09"/>
+    <valueDate value="2026-12-08"/>
   </extension>
   <extension url="http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod">
     <valuePeriod>
@@ -245,7 +245,7 @@
     <valueContactDetail>
       <telecom>
         <system value="email"/>
-        <value value="thomas.debertshaeuser@charite.de"/>
+        <value value="julian.sass@charite.de"/>
       </telecom>
     </valueContactDetail>
   </extension>
@@ -302,7 +302,7 @@
     </valueCodeableConcept>
   </extension>
   <url value="https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/MedicationStatement"/>
-  <version value="2027.0.0-ballot"/>
+  <version value="2027.0.0"/>
   <name value="MII_PR_Medikation_MedicationStatement"/>
   <title value="MII PR Medikation MedicationStatement"/>
   <status value="active"/>

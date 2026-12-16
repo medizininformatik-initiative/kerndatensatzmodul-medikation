@@ -1,4 +1,4 @@
-# Startseite - MII IG Medikation v2027.0.0-ballot
+# Startseite - MII IG Medikation v2027.0.0
 
 ## Startseite
 
@@ -8,8 +8,8 @@ Die vorliegende Spezifikation beschreibt die FHIR-Repräsentation des Kerndatens
 
 | | |
 | :--- | :--- |
-| Datum | 2026-09-02 |
-| Version | 2027.0.0-ballot |
+| Datum | 2026-12-16 |
+| Version | 2027.0.0 |
 | Status | active |
 | Realm | DE |
 

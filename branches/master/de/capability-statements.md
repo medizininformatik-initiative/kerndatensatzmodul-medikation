@@ -1,4 +1,4 @@
-# CapabilityStatements - MII IG Medikation v2027.0.0-ballot
+# CapabilityStatements - MII IG Medikation v2027.0.0
 
 ## CapabilityStatements
 

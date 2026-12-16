@@ -1,4 +1,4 @@
-# Medikationsprozess - MII IG Medikation v2027.0.0-ballot
+# Medikationsprozess - MII IG Medikation v2027.0.0
 
 ## Medikationsprozess
 

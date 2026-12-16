@@ -1,4 +1,4 @@
-# MII EXA Medikation Patient - MII IG Medikation v2027.0.0-ballot
+# MII EXA Medikation Patient - MII IG Medikation v2027.0.0
 
 ## Example Patient: MII EXA Medikation Patient
 

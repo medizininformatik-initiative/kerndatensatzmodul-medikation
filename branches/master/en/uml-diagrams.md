@@ -1,4 +1,4 @@
-# UML Diagrams - MII IG Medikation v2027.0.0-ballot
+# UML Diagrams - MII IG Medikation v2027.0.0
 
 ## UML Diagrams
 

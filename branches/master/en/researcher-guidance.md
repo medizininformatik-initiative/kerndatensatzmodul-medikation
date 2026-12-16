@@ -1,4 +1,4 @@
-# Guidance for Researchers - MII IG Medikation v2027.0.0-ballot
+# Guidance for Researchers - MII IG Medikation v2027.0.0
 
 ## Guidance for Researchers
 

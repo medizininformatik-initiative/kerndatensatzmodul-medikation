@@ -1,4 +1,4 @@
-# MII LM Medikation - MII IG Medikation v2027.0.0-ballot
+# MII LM Medikation - MII IG Medikation v2027.0.0
 
 ## Logical Model: MII LM Medikation 
 
@@ -32,7 +32,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-medikation
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -68,7 +68,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-medikation
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-09"
+    "valueDate" : "2026-12-08"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
@@ -105,7 +105,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-medikation
     "valueContactDetail" : {
       "telecom" : [{
         "system" : "email",
-        "value" : "thomas.debertshaeuser@charite.de"
+        "value" : "julian.sass@charite.de"
       }]
     }
   },
@@ -168,7 +168,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-medikation
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/LogicalModel/BasismodulMedikation",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_LM_Medikation",
   "_name" : {
     "extension" : [{

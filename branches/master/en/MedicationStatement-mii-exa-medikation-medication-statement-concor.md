@@ -1,4 +1,4 @@
-# mii-exa-medikation-medication-statement-concor - MII IG Medikation v2027.0.0-ballot
+# mii-exa-medikation-medication-statement-concor - MII IG Medikation v2027.0.0
 
 ## Example MedicationStatement: mii-exa-medikation-medication-statement-concor
 
@@ -8,7 +8,7 @@
 
 -------
 
-Profile: [MII PR Medikation MedicationStatement](StructureDefinition-mii-pr-medikation-medication-statement.md) version: 2027.0.0-ballot
+Profile: [MII PR Medikation MedicationStatement](StructureDefinition-mii-pr-medikation-medication-statement.md) version: 2027.0.0
 
 Security Label: [test health data (Details: ActReason code HTEST = 'test health data')](http://terminology.hl7.org/7.5.0/CodeSystem-v3-ActReason.html)
 
@@ -39,7 +39,7 @@ Security Label: [test health data (Details: ActReason code HTEST = 'test health 
   "resourceType" : "MedicationStatement",
   "id" : "mii-exa-medikation-medication-statement-concor",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/MedicationStatement|2027.0.0-ballot"],
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/MedicationStatement|2027.0.0"],
     "security" : [{
       "system" : "http://terminology.hl7.org/CodeSystem/v3-ActReason",
       "code" : "HTEST",

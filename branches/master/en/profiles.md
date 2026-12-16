@@ -1,4 +1,4 @@
-# Profiles - MII IG Medikation v2027.0.0-ballot
+# Profiles - MII IG Medikation v2027.0.0
 
 ## Profiles
 

@@ -1,4 +1,4 @@
-# MII EX Medikation Wirkstofftyp - MII IG Medikation v2027.0.0-ballot
+# MII EX Medikation Wirkstofftyp - MII IG Medikation v2027.0.0
 
 ## Extension: MII EX Medikation Ingredient Type 
 
@@ -50,7 +50,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-medikation
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -86,7 +86,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-medikation
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-09"
+    "valueDate" : "2026-12-08"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
@@ -123,7 +123,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-medikation
     "valueContactDetail" : {
       "telecom" : [{
         "system" : "email",
-        "value" : "thomas.debertshaeuser@charite.de"
+        "value" : "julian.sass@charite.de"
       }]
     }
   },
@@ -186,7 +186,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-medikation
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/wirkstofftyp",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_EX_Medikation_Wirkstofftyp",
   "_name" : {
     "extension" : [{

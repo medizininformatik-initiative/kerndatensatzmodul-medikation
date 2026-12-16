@@ -1,4 +1,4 @@
-# MII EXA Medikation Einrichtungskontakt - MII IG Medikation v2027.0.0-ballot
+# MII EXA Medikation Einrichtungskontakt - MII IG Medikation v2027.0.0
 
 ## Example Encounter: MII EXA Medikation Einrichtungskontakt
 

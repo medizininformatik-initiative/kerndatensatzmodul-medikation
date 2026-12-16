@@ -1,4 +1,4 @@
-# Logische Modelle - MII IG Medikation v2027.0.0-ballot
+# Logische Modelle - MII IG Medikation v2027.0.0
 
 ## Logische Modelle
 
