@@ -12,8 +12,6 @@
 
 ### Expansion
 
-No Expansion for this valueset (Unsupported Code System Version)
-
 -------
 
  [Description of the above table(s)](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#terminology). 
@@ -210,7 +208,7 @@ No Expansion for this valueset (Unsupported Code System Version)
   "compose" : {
     "include" : [{
       "system" : "http://fdasis.nlm.nih.gov",
-      "version" : "20250702"
+      "version" : "20260226"
     }]
   }
 }
