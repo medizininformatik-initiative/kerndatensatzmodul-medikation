@@ -1023,7 +1023,7 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       "reference" : {
         "reference" : "List/mii-exa-medikation-list-admission"
       },
-      "name" : "Aufnahmemedikation",
+      "name" : "Aufnahmemedikation (Einrichtungskontakt)",
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/medikationsliste"
     },
     {

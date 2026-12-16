@@ -1,5 +1,6 @@
-<!-- TODO:REVIEW machine translation of source page TechnischeImplementierung/FHIR-Profile/List.page.md (de) -->
 ### Content
+
+<!-- TODO:REVIEW machine translation of source page TechnischeImplementierung/FHIR-Profile/List.page.md (de) -->
 
 The List resource is a flat collection of resources and offers functions for managing that collection. Here the resource serves as a collection of the medications a patient is taking at a particular point in time — on admission or at discharge, for example. To that end it references MedicationStatement resources.
 

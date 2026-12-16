@@ -1,6 +1,6 @@
-# Aufnahmemedikation - MII IG Medikation v2027.0.0-ballot
+# Aufnahmemedikation (Einrichtungskontakt) - MII IG Medikation v2027.0.0-ballot
 
-## Beispiel List: Aufnahmemedikation
+## Beispiel List: Aufnahmemedikation (Einrichtungskontakt)
 
 -------
 
@@ -12,7 +12,7 @@ Profil: [MII PR Medikation Medikationsliste](StructureDefinition-mii-pr-medikati
 
 Security Label: [test health data (Details: ActReason code HTEST = 'test health data')](http://terminology.hl7.org/7.5.0/CodeSystem-v3-ActReason.html)
 
-### Aufnahmemedikation
+### Aufnahmemedikation (Einrichtungskontakt)
 
 | | | |
 | :--- | :--- | :--- |
@@ -42,7 +42,7 @@ Security Label: [test health data (Details: ActReason code HTEST = 'test health 
   },
   "status" : "current",
   "mode" : "snapshot",
-  "title" : "Aufnahmemedikation",
+  "title" : "Aufnahmemedikation (Einrichtungskontakt)",
   "code" : {
     "coding" : [{
       "system" : "http://terminology.hl7.org/CodeSystem/list-example-use-codes",

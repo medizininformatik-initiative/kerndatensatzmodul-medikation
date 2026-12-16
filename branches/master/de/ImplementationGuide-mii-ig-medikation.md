@@ -1025,7 +1025,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
       "reference" : {
         "reference" : "List/mii-exa-medikation-list-admission"
       },
-      "name" : "Aufnahmemedikation",
+      "name" : "Aufnahmemedikation (Einrichtungskontakt)",
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/medikationsliste"
     },
     {
