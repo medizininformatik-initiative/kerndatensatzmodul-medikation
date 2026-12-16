@@ -1,18 +1,6 @@
 # MII PR Medikation Medication - MII IG Medikation v2027.0.0-ballot
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR Medikation Medication**
-
 ## Ressourcenprofil: MII PR Medikation Medication 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/Medication | *Version*:2027.0.0-ballot |
-| Active Stand: 2025-03-19 | *Maschinenlesbarer Name*:MII_PR_Medikation_Medication |
-
- 
-Dieses Profil beschreibt die Medikation, die angesetzt, geplant oder verabreicht wird. Es kann sich um ein Fertigarzneimittel oder eine Rezeptur handeln. Auch die Angabe nur des Wirkstoffes ist möglich. Die Medikation MUSS über einen Code oder mindestens einen Bestandteil identifiziert werden; die Angabe des Wirkstoffes SOLL erfolgen. 
 
 ### Identifikation der Medikation
 
@@ -30,9 +18,9 @@ Seit Version 2027.0.0 wird der Wirkstofftyp (`IN`, `PIN`, `MIN`) mit der Extensi
 
 **Usages:**
 
-* Refer to this Profile: [MII PR Medikation MedicationAdministration](StructureDefinition-mii-pr-medikation-medication-administration.md), [MII PR Medikation MedicationRequest](StructureDefinition-mii-pr-medikation-medication-request.md), [MII PR Medikation MedicationStatement](StructureDefinition-mii-pr-medikation-medication-statement.md) and [MII PR Medikation Medication](StructureDefinition-mii-pr-medikation-medication.md)
-* Examples for this Profile: [Medication/mii-exa-medikation-medication-ass-100](Medication-mii-exa-medikation-medication-ass-100.md), [Medication/mii-exa-medikation-medication-caelyx](Medication-mii-exa-medikation-medication-caelyx.md), [Medication/mii-exa-medikation-medication-calcium](Medication-mii-exa-medikation-medication-calcium.md), [Medication/mii-exa-medikation-medication-dolomo-nacht](Medication-mii-exa-medikation-medication-dolomo-nacht.md)... Show 6 more, [Medication/mii-exa-medikation-medication-dolomo-tag](Medication-mii-exa-medikation-medication-dolomo-tag.md), [Medication/mii-exa-medikation-medication-dolomo](Medication-mii-exa-medikation-medication-dolomo.md), [Medication/mii-exa-medikation-medication-glucoseloesung](Medication-mii-exa-medikation-medication-glucoseloesung.md), [Medication/mii-exa-medikation-medication-propofol](Medication-mii-exa-medikation-medication-propofol.md), [Medication/mii-exa-medikation-medication-rezeptur](Medication-mii-exa-medikation-medication-rezeptur.md) and [Medication/mii-exa-medikation-medication-thiotepa](Medication-mii-exa-medikation-medication-thiotepa.md)
-* CapabilityStatements using this Profile: [MII CPS Medikation CapabilityStatement](CapabilityStatement-mii-cps-medikation-capabilitystatement.md)
+* Refer to this Profil: [MII PR Medikation MedicationAdministration](StructureDefinition-mii-pr-medikation-medication-administration.md), [MII PR Medikation MedicationRequest](StructureDefinition-mii-pr-medikation-medication-request.md), [MII PR Medikation MedicationStatement](StructureDefinition-mii-pr-medikation-medication-statement.md) and [MII PR Medikation Medication](StructureDefinition-mii-pr-medikation-medication.md)
+* Examples for this Profil: [Medication/mii-exa-medikation-medication-ass-100](Medication-mii-exa-medikation-medication-ass-100.md), [Medication/mii-exa-medikation-medication-caelyx](Medication-mii-exa-medikation-medication-caelyx.md), [Medication/mii-exa-medikation-medication-calcium](Medication-mii-exa-medikation-medication-calcium.md), [Medication/mii-exa-medikation-medication-dolomo-nacht](Medication-mii-exa-medikation-medication-dolomo-nacht.md)... Show 6 more, [Medication/mii-exa-medikation-medication-dolomo-tag](Medication-mii-exa-medikation-medication-dolomo-tag.md), [Medication/mii-exa-medikation-medication-dolomo](Medication-mii-exa-medikation-medication-dolomo.md), [Medication/mii-exa-medikation-medication-glucoseloesung](Medication-mii-exa-medikation-medication-glucoseloesung.md), [Medication/mii-exa-medikation-medication-propofol](Medication-mii-exa-medikation-medication-propofol.md), [Medication/mii-exa-medikation-medication-rezeptur](Medication-mii-exa-medikation-medication-rezeptur.md) and [Medication/mii-exa-medikation-medication-thiotepa](Medication-mii-exa-medikation-medication-thiotepa.md)
+* CapabilityStatements using this Profil: [MII CPS Medikation CapabilityStatement](CapabilityStatement-mii-cps-medikation-capabilitystatement.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.medikation|current/StructureDefinition/StructureDefinition-mii-pr-medikation-medication.json)
 
@@ -62,33 +50,6 @@ Diese Struktur ist abgeleitet von [Medication](http://hl7.org/fhir/R4/medication
 
 Diese Struktur ist abgeleitet von [Medication](http://hl7.org/fhir/R4/medication.html) 
 
-** Summary **
-
-Mandatory: 0 element(19 nested mandatory elements)
- Must-Support: 47 elements
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [MII PR Medikation Medication (https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/Medication)](StructureDefinition-mii-pr-medikation-medication.md)
-
-**Extensions**
-
-This structure refers to these extensions:
-
-* [http://fhir.de/StructureDefinition/WirkstofftypEX](https://simplifier.net/resolve?scope=de.basisprofil.r4@1.6.0&canonical=http://fhir.de/StructureDefinition/WirkstofftypEX)
-* [https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/wirkstoffrelation](StructureDefinition-mii-ex-medikation-wirkstoffrelation.md)
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of Medication.code.coding
-* The element 1 is sliced based on the value of Medication.form.coding
-* The element 1 is sliced based on the value of Medication.ingredient.item[x]
-* The element 1 is sliced based on the value of Medication.ingredient.item[x].coding
-
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -110,33 +71,6 @@ Diese Struktur ist abgeleitet von [Medication](http://hl7.org/fhir/R4/medication
 #### Constraints
 
 Diese Struktur ist abgeleitet von [Medication](http://hl7.org/fhir/R4/medication.html) 
-
-** Summary **
-
-Mandatory: 0 element(19 nested mandatory elements)
- Must-Support: 47 elements
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [MII PR Medikation Medication (https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/Medication)](StructureDefinition-mii-pr-medikation-medication.md)
-
-**Extensions**
-
-This structure refers to these extensions:
-
-* [http://fhir.de/StructureDefinition/WirkstofftypEX](https://simplifier.net/resolve?scope=de.basisprofil.r4@1.6.0&canonical=http://fhir.de/StructureDefinition/WirkstofftypEX)
-* [https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/wirkstoffrelation](StructureDefinition-mii-ex-medikation-wirkstoffrelation.md)
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of Medication.code.coding
-* The element 1 is sliced based on the value of Medication.form.coding
-* The element 1 is sliced based on the value of Medication.ingredient.item[x]
-* The element 1 is sliced based on the value of Medication.ingredient.item[x].coding
 
  
 

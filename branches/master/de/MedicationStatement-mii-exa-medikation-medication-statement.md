@@ -1,9 +1,5 @@
 # mii-exa-medikation-medication-statement - MII IG Medikation v2027.0.0-ballot
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **mii-exa-medikation-medication-statement**
-
 ## Beispiel MedicationStatement: mii-exa-medikation-medication-statement
 
 -------
@@ -12,13 +8,13 @@
 
 -------
 
-Profile: [MII PR Medikation MedicationStatement](StructureDefinition-mii-pr-medikation-medication-statement.md) version: 2027.0.0-ballot
+Profil: [MII PR Medikation MedicationStatement](StructureDefinition-mii-pr-medikation-medication-statement.md) version: 2027.0.0-ballot
 
 Security Label: [test health data (Details: ActReason code HTEST = 'test health data')](http://terminology.hl7.org/7.5.0/CodeSystem-v3-ActReason.html)
 
 **status**: Active
 
-**medication**: [Medication ](Medication-mii-exa-medikation-medication-rezeptur.md)
+**medication**: [Medication Infusion bestehend aus 85mg Doxorubicin aufgeloest zur Verabreichung in 250ml 5-%iger (50 mg/ml) Glucose-Infusionsloesung](Medication-mii-exa-medikation-medication-rezeptur.md)
 
 **subject**: [Max Mustermann Male, DoB: 1965-03-14 ( https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/sid/patient#12345)](Patient-mii-exa-medikation-patient.md)
 

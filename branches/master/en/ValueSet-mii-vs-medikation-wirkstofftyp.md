@@ -1,18 +1,6 @@
 # MII VS Medikation Wirkstofftypen - MII IG Medikation v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII VS Medikation Wirkstofftypen**
-
 ## ValueSet: MII VS Medikation IngredientType 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/ValueSet/wirkstofftyp | *Version*:2027.0.0-ballot |
-| Active as of 2024-11-14 | *Computable Name*:MII_VS_Medikation_Wirkstofftyp |
-
- 
-Codes zur Differenzierung von Wirkstoffen zwischen genauer Substanz (z.B. Salz, Ester etc.), allgemeiner (normalisierter) Substanz und Kombinationscode für mehrere Wirkstoffe. 
 
  **References** 
 
@@ -79,12 +67,6 @@ Codes zur Differenzierung von Wirkstoffen zwischen genauer Substanz (z.B. Salz, 
         "code" : "package",
         "display" : "Package"
       }]
-    }
-  },
-  {
-    "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
-    "valuePeriod" : {
-      "start" : "2027"
     }
   },
   {
@@ -161,10 +143,6 @@ Codes zur Differenzierung von Wirkstoffen zwischen genauer Substanz (z.B. Salz, 
     }
   },
   {
-    "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-09"
-  },
-  {
     "url" : "http://hl7.org/fhir/StructureDefinition/artifact-versionAlgorithm",
     "valueCoding" : {
       "system" : "http://hl7.org/fhir/version-algorithm",
@@ -180,6 +158,16 @@ Codes zur Differenzierung von Wirkstoffen zwischen genauer Substanz (z.B. Salz, 
         "code" : "CC-BY-4.0",
         "display" : "Creative Commons Attribution 4.0 International"
       }]
+    }
+  },
+  {
+    "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
+    "valueDate" : "2026-09-09"
+  },
+  {
+    "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
+    "valuePeriod" : {
+      "start" : "2027"
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/ValueSet/wirkstofftyp",

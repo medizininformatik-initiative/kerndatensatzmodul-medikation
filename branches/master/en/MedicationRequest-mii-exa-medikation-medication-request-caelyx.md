@@ -1,9 +1,5 @@
 # mii-exa-medikation-medication-request-caelyx - MII IG Medikation v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **mii-exa-medikation-medication-request-caelyx**
-
 ## Example MedicationRequest: mii-exa-medikation-medication-request-caelyx
 
 -------

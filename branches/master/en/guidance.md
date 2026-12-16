@@ -1,16 +1,13 @@
 # Guidance - MII IG Medikation v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* **Guidance**
-
 ## Guidance
 
-> This introduction and the link list were created during the migration — the source hub page carried only the sentence "This page was intentionally left blank".
+> This introduction and the link list were created during the migration — the source hub page carried only the sentence “This page was intentionally left blank”.
 
 This section collects the domain guidance on implementing and using the **Medikation** module. The sub-pages go into individual aspects:
 
 * **[Guidance for Implementers](implementer-guidance.md)** — context within the overall project, relations to the Person, Encounter, Procedure and Condition modules, and the reference specifications taken into account.
-* **[Datasets and descriptions](logical-models.md)** — the module's data elements as a logical model, with a description per element.
+* **[Datasets and descriptions](logical-models.md)** — the module’s data elements as a logical model, with a description per element.
 * **[UML diagrams](uml-diagrams.md)** — the information model as a UML class diagram.
 * **[Medication process](medication-process.md)** — which medication resource to use when, from admission to discharge.
 * **[Terminologies](code-systems.md)** — active ingredients, medicinal products, dose forms and the list of external code systems.

@@ -1,18 +1,6 @@
 # MII PR Medikation MedicationAdministration - MII IG Medikation v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII PR Medikation MedicationAdministration**
-
 ## Resource Profile: MII PR Medikation MedicationAdministration 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/MedicationAdministration | *Version*:2027.0.0-ballot |
-| Active as of 2025-12-18 | *Computable Name*:MII_PR_Medikation_MedicationAdministration |
-
- 
-Describes the event of a patient consuming or otherwise being administered a medication. 
 
 ### Content
 
@@ -34,7 +22,7 @@ As best practice, a pause in a medication SHOULD be represented with several Med
 
 * **Current status:** `status` always reflects the current state of the medication and can be searched across systems.
 * **Efficient REST queries:** in combination with the time period, the medication active at a given time can be found with a search on `status`. If only the dosage were changed in an existing resource, every resource would have to be retrieved and analysed.
-* **History preserved:** a `statusReason` (e.g. "paused because of side effects") would be lost when the existing resource is updated on continuation; separate resources keep it.
+* **History preserved:** a `statusReason` (e.g. “paused because of side effects”) would be lost when the existing resource is updated on continuation; separate resources keep it.
 
 **Open question — input welcome.** ISiK does not say which `status` the first MedicationAdministration carries. During the pause it is `on-hold` or `stopped`. One current implementation sets the first resource back to `in-progress` (`in-progress` is the MedicationAdministration counterpart of `active`) once the continuation is documented in a new, `in-progress` MedicationAdministration: its `effectivePeriod.start` and `effectivePeriod.end` show that this part has ended, while the status shows that the medication itself is being continued. Feedback on this pattern is welcome.
 
@@ -47,7 +35,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 ### Formal Views of Profile Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 

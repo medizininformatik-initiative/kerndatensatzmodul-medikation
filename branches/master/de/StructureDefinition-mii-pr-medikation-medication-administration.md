@@ -1,18 +1,6 @@
 # MII PR Medikation MedicationAdministration - MII IG Medikation v2027.0.0-ballot
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR Medikation MedicationAdministration**
-
 ## Ressourcenprofil: MII PR Medikation MedicationAdministration 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/MedicationAdministration | *Version*:2027.0.0-ballot |
-| Active Stand: 2025-12-18 | *Maschinenlesbarer Name*:MII_PR_Medikation_MedicationAdministration |
-
- 
-Beschreibt den Sachverhalt, dass ein Patient ein Medikament einnimmt oder auf andere Weise verabreicht bekommt. 
 
 ### Inhalt
 
@@ -34,14 +22,14 @@ Als Best Practice SOLL die Pausierung einer Medikation mit mehreren MedicationAd
 
 * **Aktueller Status:** `status` bildet stets den momentanen Zustand der Medikation ab und ist systemweit durchsuchbar.
 * **Effiziente REST-Abfragen:** In Kombination mit dem Zeitraum lässt sich die zu einem Zeitpunkt aktive Medikation über eine Suche nach `status` finden. Würde nur die Dosierung einer bestehenden Ressource geändert, müssten alle Ressourcen abgerufen und ausgewertet werden.
-* **Erhalt der Verlaufsinformation:** Ein `statusReason` (z. B. „pausiert wegen Nebenwirkungen") ginge bei einer Aktualisierung der bestehenden Ressource zur Fortsetzung verloren; getrennte Ressourcen erhalten ihn.
+* **Erhalt der Verlaufsinformation:** Ein `statusReason` (z. B. „pausiert wegen Nebenwirkungen”) ginge bei einer Aktualisierung der bestehenden Ressource zur Fortsetzung verloren; getrennte Ressourcen erhalten ihn.
 
 **Offene Frage — Rückmeldungen erwünscht.** ISiK legt nicht fest, welchen `status` die erste MedicationAdministration trägt. Während der Pause ist sie `on-hold` oder `stopped`. Eine aktuelle Implementierung setzt die erste Ressource wieder auf `in-progress` (`in-progress` entspricht bei MedicationAdministration dem Status `active`), sobald die Fortsetzung in einer neuen MedicationAdministration mit Status `in-progress` dokumentiert ist: `effectivePeriod.start` und `effectivePeriod.end` zeigen, dass dieser Abschnitt abgeschlossen ist, während der Status zeigt, dass die Medikation selbst fortgesetzt wird. Rückmeldungen zu diesem Vorgehen sind willkommen.
 
 **Usages:**
 
-* Examples for this Profile: [MedicationAdministration/mii-exa-medikation-medication-administration](MedicationAdministration-mii-exa-medikation-medication-administration.md)
-* CapabilityStatements using this Profile: [MII CPS Medikation CapabilityStatement](CapabilityStatement-mii-cps-medikation-capabilitystatement.md)
+* Examples for this Profil: [MedicationAdministration/mii-exa-medikation-medication-administration](MedicationAdministration-mii-exa-medikation-medication-administration.md)
+* CapabilityStatements using this Profil: [MII CPS Medikation CapabilityStatement](CapabilityStatement-mii-cps-medikation-capabilitystatement.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.medikation|current/StructureDefinition/StructureDefinition-mii-pr-medikation-medication-administration.json)
 
@@ -69,29 +57,6 @@ Diese Struktur ist abgeleitet von [MedicationAdministration](http://hl7.org/fhir
 
 Diese Struktur ist abgeleitet von [MedicationAdministration](http://hl7.org/fhir/R4/medicationadministration.html) 
 
-** Summary **
-
-Mandatory: 0 element(28 nested mandatory elements)
- Must-Support: 74 elements
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [MII PR Medikation Medication (https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/Medication)](StructureDefinition-mii-pr-medikation-medication.md)
-* [SimpleQuantity (http://hl7.org/fhir/StructureDefinition/SimpleQuantity)](http://hl7.org/fhir/R4/datatypes.html#SimpleQuantity)
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of MedicationAdministration.medication[x]
-* The element 1 is sliced based on the value of MedicationAdministration.medication[x].coding
-* The element 1 is sliced based on the value of MedicationAdministration.effective[x]
-* The element 1 is sliced based on the value of MedicationAdministration.dosage.site.coding
-* The element 1 is sliced based on the value of MedicationAdministration.dosage.route.coding
-* The element 1 is sliced based on the value of MedicationAdministration.dosage.rate[x]
-
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -111,29 +76,6 @@ Diese Struktur ist abgeleitet von [MedicationAdministration](http://hl7.org/fhir
 #### Constraints
 
 Diese Struktur ist abgeleitet von [MedicationAdministration](http://hl7.org/fhir/R4/medicationadministration.html) 
-
-** Summary **
-
-Mandatory: 0 element(28 nested mandatory elements)
- Must-Support: 74 elements
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [MII PR Medikation Medication (https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/Medication)](StructureDefinition-mii-pr-medikation-medication.md)
-* [SimpleQuantity (http://hl7.org/fhir/StructureDefinition/SimpleQuantity)](http://hl7.org/fhir/R4/datatypes.html#SimpleQuantity)
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of MedicationAdministration.medication[x]
-* The element 1 is sliced based on the value of MedicationAdministration.medication[x].coding
-* The element 1 is sliced based on the value of MedicationAdministration.effective[x]
-* The element 1 is sliced based on the value of MedicationAdministration.dosage.site.coding
-* The element 1 is sliced based on the value of MedicationAdministration.dosage.route.coding
-* The element 1 is sliced based on the value of MedicationAdministration.dosage.rate[x]
 
  
 

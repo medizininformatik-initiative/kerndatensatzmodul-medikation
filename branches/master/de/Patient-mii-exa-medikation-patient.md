@@ -1,9 +1,5 @@
 # MII EXA Medikation Patient - MII IG Medikation v2027.0.0-ballot
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII EXA Medikation Patient**
-
 ## Beispiel Patient: MII EXA Medikation Patient
 
 -------

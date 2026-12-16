@@ -1,18 +1,6 @@
 # MII CPS Medikation CapabilityStatement - MII IG Medikation v2027.0.0-ballot
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII CPS Medikation CapabilityStatement**
-
 ## CapabilityStatement: MII CPS Medikation CapabilityStatement 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CapabilityStatement/metadata | *Version*:2027.0.0-ballot |
-| Active Stand: 2026-02-13 | *Maschinenlesbarer Name*:MII_CPS_Medikation_CapabilityStatement |
-
- 
-Das vorliegende CapabilityStatement beschreibt alle verpflichtenden Interaktionen die ein konformes System unterstützen muss, um das Modul Medikation der Medizininformatik Initiative zu implementieren. 
 
  [Rohdatei der OpenAPI-/Swagger-Definition](../mii-cps-medikation-capabilitystatement.openapi.json) | [Download](../mii-cps-medikation-capabilitystatement.openapi.json) 
 

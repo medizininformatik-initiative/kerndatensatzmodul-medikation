@@ -1,9 +1,5 @@
 # mii-exa-medikation-medication-statement-zopiclon - MII IG Medikation v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **mii-exa-medikation-medication-statement-zopiclon**
-
 ## Example MedicationStatement: mii-exa-medikation-medication-statement-zopiclon
 
 -------

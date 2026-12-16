@@ -1,9 +1,5 @@
 # mii-exa-medikation-medication-statement-intravenous-use - MII IG Medikation v2027.0.0-ballot
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **mii-exa-medikation-medication-statement-intravenous-use**
-
 ## Beispiel MedicationStatement: mii-exa-medikation-medication-statement-intravenous-use
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR Medikation MedicationStatement](StructureDefinition-mii-pr-medikation-medication-statement.md) version: 2027.0.0-ballot
+Profil: [MII PR Medikation MedicationStatement](StructureDefinition-mii-pr-medikation-medication-statement.md) version: 2027.0.0-ballot
 
 Security Label: [test health data (Details: ActReason code HTEST = 'test health data')](http://terminology.hl7.org/7.5.0/CodeSystem-v3-ActReason.html)
 

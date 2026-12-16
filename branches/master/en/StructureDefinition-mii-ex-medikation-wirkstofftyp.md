@@ -1,17 +1,6 @@
 # MII EX Medikation Wirkstofftyp - MII IG Medikation v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII EX Medikation Wirkstofftyp**
-
 ## Extension: MII EX Medikation Ingredient Type 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/wirkstofftyp | *Version*:2027.0.0-ballot |
-| Active as of 2024-11-14 | *Computable Name*:MII_EX_Medikation_Wirkstofftyp |
-
-Extension to differentiate the type of ingredient into general, exact or combination ingredient.
 
 **Context of Use**
 
@@ -19,7 +8,7 @@ Extension to differentiate the type of ingredient into general, exact or combina
 
 ### Content
 
-This extension MAY be used to distinguish, when calculating dose information, between the precise active ingredient (which may be a salt, ester and so on) and the pure active ingredient — indicating whether the calculation is based on the derivative (less common) or on the pure, "general" substance (usually). An extension was therefore defined that MAY be supplied in addition to the ingredient coding. It references a value set with codes for:
+This extension MAY be used to distinguish, when calculating dose information, between the precise active ingredient (which may be a salt, ester and so on) and the pure active ingredient — indicating whether the calculation is based on the derivative (less common) or on the pure, “general” substance (usually). An extension was therefore defined that MAY be supplied in addition to the ingredient coding. It references a value set with codes for:
 
 * `IN` (ingredient — general active ingredient),
 * `PIN` (precise ingredient — precise active ingredient),
@@ -37,7 +26,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 ### Formal Views of Extension Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 

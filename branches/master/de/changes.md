@@ -1,8 +1,5 @@
 # Änderungshistorie - MII IG Medikation v2027.0.0-ballot
 
-* [**Inhaltsverzeichnis**](toc.md)
-* **Änderungshistorie**
-
 ## Änderungshistorie
 
 Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
@@ -85,7 +82,7 @@ Weitere Änderungen:
 * Die Benennung der Conformance-Ressourcen und Beispielinstanzen folgt nun einheitlichen [MII-Namenskonventionen](https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Namenskonventionen-f%C3%BCr-FHIR%E2%80%90Ressourcen-in-der-MII).
 * Ressourcen verwenden in diesem Release modulübergreifend SNOMED CT in der Version `http://snomed.info/sct/900000000000207008/version/20230731`, um eine stabile [ValueSet-Expansion](http://hl7.org/fhir/R4/valueset.html#expansion) sicherzustellen.
 * Neu im Vergleich zu Version 1.0 sind die Profile [MedicationRequest](StructureDefinition-mii-pr-medikation-medication-request.md) zur Abbildung einer Verordnung/Anordnung einer Medikation und [List](StructureDefinition-mii-pr-medikation-medikationsliste.md) zur Verwaltung von Medikationen in einem bestimmten Kontext.
-* Im Profil [List](StructureDefinition-mii-pr-medikation-medikationsliste.md) ist das ValueSet „Fallkontext" neu hinzugekommen.
-* Neue Dependency auf [de.ihe-d.terminology 3.0.0](https://simplifier.net/packages/de.ihe-d.terminology/3.0.0) und Verwendung innerhalb des ValueSets „Fallkontext".
+* Im Profil [List](StructureDefinition-mii-pr-medikation-medikationsliste.md) ist das ValueSet „Fallkontext” neu hinzugekommen.
+* Neue Dependency auf [de.ihe-d.terminology 3.0.0](https://simplifier.net/packages/de.ihe-d.terminology/3.0.0) und Verwendung innerhalb des ValueSets „Fallkontext”.
 * Im Profil [Medication](StructureDefinition-mii-pr-medikation-medication.md) ist nun die Angabe der Version bei Verwendung von ATC-Codes verpflichtend.
 

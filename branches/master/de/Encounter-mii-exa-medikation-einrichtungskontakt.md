@@ -1,9 +1,5 @@
 # MII EXA Medikation Einrichtungskontakt - MII IG Medikation v2027.0.0-ballot
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII EXA Medikation Einrichtungskontakt**
-
 ## Beispiel Encounter: MII EXA Medikation Einrichtungskontakt
 
 -------

@@ -1,23 +1,12 @@
 # MII EX Medikation Wirkstoffrelation - MII IG Medikation v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII EX Medikation Wirkstoffrelation**
-
 ## Extension: MII EX Medikation Ingredient Relation 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/wirkstoffrelation | *Version*:2027.0.0-ballot |
-| Active as of 2024-11-14 | *Computable Name*:MII_EX_Medikation_Wirkstoffrelation |
-
-The extension enables the assignment of an exact substance e.g. salt, ester to a general substance.
 
 **Context of Use**
 
 ### Content
 
-The Wirkstoffrelation extension makes it possible to represent references between active ingredients. An ingredient classified as a "precise" ingredient CAN thereby be assigned unambiguously to a "general" ingredient. This allows, for example, the conversion that "10 mg bisoprolol hemifumarate" corresponds to "8.49 mg bisoprolol".
+The Wirkstoffrelation extension makes it possible to represent references between active ingredients. An ingredient classified as a “precise” ingredient CAN thereby be assigned unambiguously to a “general” ingredient. This allows, for example, the conversion that “10 mg bisoprolol hemifumarate” corresponds to “8.49 mg bisoprolol”.
 
 **Usage info**
 
@@ -30,7 +19,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 ### Formal Views of Extension Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 

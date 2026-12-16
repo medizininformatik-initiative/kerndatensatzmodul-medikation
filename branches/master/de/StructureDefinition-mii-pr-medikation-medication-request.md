@@ -1,18 +1,6 @@
 # MII PR Medikation MedicationRequest - MII IG Medikation v2027.0.0-ballot
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR Medikation MedicationRequest**
-
 ## Ressourcenprofil: MII PR Medikation MedicationRequest 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/MedicationRequest | *Version*:2027.0.0-ballot |
-| Active Stand: 2025-12-18 | *Maschinenlesbarer Name*:MII_PR_Medikation_MedicationRequest |
-
- 
-Eine Anweisung oder Anforderung für die Bereitstellung des Medikaments und die Anweisungen zur Verabreichung des Medikaments. 
 
 ### Inhalt
 
@@ -28,8 +16,8 @@ Seit Version 2027.0.0 ist `MedicationRequest.doNotPerform` erlaubt (`0..1`, Must
 
 **Usages:**
 
-* Examples for this Profile: [MedicationRequest/mii-exa-medikation-medication-request-caelyx](MedicationRequest-mii-exa-medikation-medication-request-caelyx.md)
-* CapabilityStatements using this Profile: [MII CPS Medikation CapabilityStatement](CapabilityStatement-mii-cps-medikation-capabilitystatement.md)
+* Examples for this Profil: [MedicationRequest/mii-exa-medikation-medication-request-caelyx](MedicationRequest-mii-exa-medikation-medication-request-caelyx.md)
+* CapabilityStatements using this Profil: [MII CPS Medikation CapabilityStatement](CapabilityStatement-mii-cps-medikation-capabilitystatement.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.medikation|current/StructureDefinition/StructureDefinition-mii-pr-medikation-medication-request.json)
 
@@ -59,31 +47,6 @@ Diese Struktur ist abgeleitet von [MedicationRequest](http://hl7.org/fhir/R4/med
 
 Diese Struktur ist abgeleitet von [MedicationRequest](http://hl7.org/fhir/R4/medicationrequest.html) 
 
-** Summary **
-
-Mandatory: 0 element(55 nested mandatory elements)
- Must-Support: 137 elements
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [MII PR Medikation Medication (https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/Medication)](StructureDefinition-mii-pr-medikation-medication.md)
-* [Dosage DE (http://ig.fhir.de/igs/medication/StructureDefinition/DosageDE)](http://ig.fhir.de/igs/medication/1.0.7/StructureDefinition-DosageDE.html)
-* [SimpleQuantity (http://hl7.org/fhir/StructureDefinition/SimpleQuantity|4.0.1)](http://hl7.org/fhir/R4/datatypes.html#SimpleQuantity)
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of MedicationRequest.medication[x]
-* The element 1 is sliced based on the value of MedicationRequest.medication[x].coding
-* The element 1 is sliced based on the value of MedicationRequest.dosageInstruction.asNeeded[x]
-* The element 1 is sliced based on the value of MedicationRequest.dosageInstruction.site.coding
-* The element 1 is sliced based on the value of MedicationRequest.dosageInstruction.route.coding
-* The element 1 is sliced based on the value of MedicationRequest.dosageInstruction.doseAndRate.rate[x]
-* The element 1 is sliced based on the value of MedicationRequest.substitution.allowed[x]
-
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -105,31 +68,6 @@ Diese Struktur ist abgeleitet von [MedicationRequest](http://hl7.org/fhir/R4/med
 #### Constraints
 
 Diese Struktur ist abgeleitet von [MedicationRequest](http://hl7.org/fhir/R4/medicationrequest.html) 
-
-** Summary **
-
-Mandatory: 0 element(55 nested mandatory elements)
- Must-Support: 137 elements
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [MII PR Medikation Medication (https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/Medication)](StructureDefinition-mii-pr-medikation-medication.md)
-* [Dosage DE (http://ig.fhir.de/igs/medication/StructureDefinition/DosageDE)](http://ig.fhir.de/igs/medication/1.0.7/StructureDefinition-DosageDE.html)
-* [SimpleQuantity (http://hl7.org/fhir/StructureDefinition/SimpleQuantity|4.0.1)](http://hl7.org/fhir/R4/datatypes.html#SimpleQuantity)
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of MedicationRequest.medication[x]
-* The element 1 is sliced based on the value of MedicationRequest.medication[x].coding
-* The element 1 is sliced based on the value of MedicationRequest.dosageInstruction.asNeeded[x]
-* The element 1 is sliced based on the value of MedicationRequest.dosageInstruction.site.coding
-* The element 1 is sliced based on the value of MedicationRequest.dosageInstruction.route.coding
-* The element 1 is sliced based on the value of MedicationRequest.dosageInstruction.doseAndRate.rate[x]
-* The element 1 is sliced based on the value of MedicationRequest.substitution.allowed[x]
 
  
 

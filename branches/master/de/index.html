@@ -1,7 +1,7 @@
 
-
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE HTML>
+
 
 
 <html xml:lang="de" xmlns="http://www.w3.org/1999/xhtml" lang="de" dir="ltr">
@@ -21,9 +21,9 @@
     <link href="assets/css/pygments-manni.css" rel="stylesheet"/>
     <link href="assets/css/jquery-ui.css" rel="stylesheet"/>
   	<link href="assets/css/prism.css" rel="stylesheet" />
+    <link href="assets/css/liquid.css" rel="stylesheet" />
     <link href="assets/css/project.css" rel="stylesheet"/>
-  	<link href="assets/css/cqf.css" rel="stylesheet" />
-    <!-- Branding override for the fhir2.base.template CSS placeholder
+  	<!-- Branding override for the fhir2.base.template CSS placeholder
      (base ships includes/fragment-css.html as a single comment; it is included
      in <head> AFTER all base stylesheets, so the linked files win the
      cascade).
@@ -48,6 +48,7 @@
 
 
     <script type="text/javascript" src="fhir-table-scripts.js"> </script>
+    <script type="text/javascript" src="fhir-publisher-scripts.js"> </script>
     <script type="text/javascript" src="assets/js/direction-management.js"> </script>
 
     <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
@@ -63,10 +64,11 @@
     <link rel="fhir-logo" href="assets/ico/icon-fhir-57.png"/>
     <link rel="shortcut icon" href="assets/ico/favicon.png"/>
   </head>
-  <body onload="document.body.style.opacity='1'">
+  <body>
 
-	  <script src="assets/js/prism.js"></script>
-    <script type="text/javascript" src="assets/js/mermaid.js"></script>
+	  <script type="text/javascript" src="assets/js/prism.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-fhirpath.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-cql.js"></script>
     <script type="text/javascript" src="assets/js/mermaid-init.js"></script>
     <style type="text/css">h2{--heading-prefix:"1"}
     h3,h4,h5,h6{--heading-prefix:"1"}</style>
@@ -139,10 +141,10 @@
 <script src="assets/js/back-to-top.js" defer></script>
 
 
-        <div id="ig-status">
+        <div id="ig-status" data-fhir="generated">
           <p><span style="font-size:12pt;font-weight:bold">MII IG Medikation</span>
             <br/>
-            <span style="display:inline-block;">2027.0.0-ballot - 
+            <span style="display:inline-block;">2027.0.0-ballot - Release
 
 
 
@@ -155,7 +157,7 @@
       </div> <!-- /container -->
     </div>  <!-- /segment-header -->
 
-    <div id="segment-navbar" class="segment">  <!-- segment-navbar -->
+    <div id="segment-navbar" class="segment" data-fhir="generated">  <!-- segment-navbar -->
       <div id="stripe"> </div>
       <div class="container">  <!-- container -->
         <!-- HEADER CONTENT -->
@@ -239,13 +241,13 @@
 
 <div style="float: var(--ig-right);padding: 8px 0px;" id="language">
   <div id="select_flg" class="flaglist" style="background-image: url(assets/images/icon_arrow_down.png);background-position: 133px 3px;">
-    <div><img class="flag" alt="flag en" src="assets/images/lang-de.png"/>Deutsch</div>
+    <div><img class="flag" alt="Flagge English" src="assets/images/lang-de.png"/>Deutsch</div>
   </div>
   <div style="float: var(--ig-right); margin: 2px 0px; padding: 1px 0;color: var(--btn-text-color);font-size:12px">Sprache:</div>
  	<div id="flaglist" class="flaglist" style="display: none;position: absolute;right: 0;z-index: 100;background-image: url(assets/images/icon_arrow_up.png);background-position: 133px 3px;">
-    <div><img class="flag" alt="flag de" src="assets/images/lang-de.png"/>Deutsch</div>
+    <div><img class="flag" alt="Flagge de" src="assets/images/lang-de.png"/>Deutsch</div>
 
-    <div><a href="../en/index.html"><img class="flag" src="assets/images/lang-en.png" alt="flag en"/>English</a></div>
+    <div><a href="../en/index.html"><img class="flag" src="assets/images/lang-en.png" alt="Flagge en"/>English</a></div>
 
   </div>
 </div>
@@ -260,7 +262,7 @@
     </div>  <!-- /segment-navbar -->
     <!--status-bar-->
 
-    <div id="segment-breadcrumb" class="segment">  <!-- segment-breadcrumb -->
+    <div id="segment-breadcrumb" class="segment" data-fhir="generated">  <!-- segment-breadcrumb -->
       <div class="container">  <!-- container -->
         <ul class="breadcrumb">
           <li><a href='toc.html'><b>Inhaltsverzeichnis</b></a></li><li><b>Startseite</b></li>
@@ -290,15 +292,20 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 
 
-
-
-  <table class="colsi">
+  <table class="colsi" data-fhir="generated">
 
     <tr>
       <td colspan="4"><i>Offizielle URL</i>: <span class="copy-text">https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/ImplementationGuide/mii-ig-medikation<button title="Klicken zum Kopieren der URL" class="btn-copy" data-clipboard-text="https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/ImplementationGuide/mii-ig-medikation"/></span>
       </td>
       <td><i>Version</i>:
       <span class="copy-text">2027.0.0-ballot<button title="Klicken zum Kopieren der versionierten URL" class="btn-copy" data-clipboard-text="https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/ImplementationGuide/mii-ig-medikation|2027.0.0-ballot"/></span>
+      </td>
+      <td style="text-align: right;border-left-style: hidden" title="Aktivieren Sie dies, um Änderungen seit der letzten offiziellen Veröffentlichung zu sehen">
+        <span id="toggle-change-display"><label style="margin:0;font-weight:normal" for="showChanges">Textänderungen hervorheben?</label>
+  
+        <input style="margin:0" type="checkbox" id="showChanges" data-fhir-action="toggle-changes"/>
+  
+      </span>
       </td>
     </tr>
 
@@ -310,7 +317,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 
 
-      <td colspan="4">
+      <td colspan="5">
         
           Active
           
@@ -334,6 +341,16 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 
 
+<div class="ig-highlight ig-highlight-grey">
+
+<p>Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde.  Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie <a href="translationinfo.html">hier</a>.</p>
+
+
+</div>
+
+
+
+
 
 
 
@@ -343,7 +360,16 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
     <p><!-- white space is critical inside of capture --></p>
 <div class="markdown-toc">
 <ul id="markdown-toc">
-  <li><a href="#beschreibung-des-moduls-medikation" id="markdown-toc-beschreibung-des-moduls-medikation">Beschreibung des Moduls „Medikation"</a></li>
+  <li><a href="#beschreibung-des-moduls-medikation" id="markdown-toc-beschreibung-des-moduls-medikation">Beschreibung des Moduls „Medikation”</a>    <ul>
+      <li><a href="#angabe-der-einheit-packung" id="markdown-toc-angabe-der-einheit-packung">Angabe der Einheit „Packung”</a></li>
+      <li><a href="#kombinationspackungen" id="markdown-toc-kombinationspackungen">Kombinationspackungen</a></li>
+      <li><a href="#medikationseintrag" id="markdown-toc-medikationseintrag">Medikationseintrag</a></li>
+      <li><a href="#medikationsplan" id="markdown-toc-medikationsplan">Medikationsplan</a></li>
+      <li><a href="#medikationsverordnung-arzneimittelanforderung" id="markdown-toc-medikationsverordnung-arzneimittelanforderung">Medikationsverordnung (Arzneimittelanforderung)</a></li>
+      <li><a href="#änderung-der-dosis-bei-medikationseintrag-und--verordnung" id="markdown-toc-änderung-der-dosis-bei-medikationseintrag-und--verordnung">Änderung der Dosis bei Medikationseintrag und -verordnung</a></li>
+      <li><a href="#medikationsverabreichung" id="markdown-toc-medikationsverabreichung">Medikationsverabreichung</a></li>
+    </ul>
+  </li>
   <li><a href="#impressum" id="markdown-toc-impressum">Impressum</a></li>
   <li><a href="#ansprechpartner" id="markdown-toc-ansprechpartner">Ansprechpartner</a></li>
   <li><a href="#autoren-in-alphabetischer-reihenfolge" id="markdown-toc-autoren-in-alphabetischer-reihenfolge">Autoren (in alphabetischer Reihenfolge)</a></li>
@@ -352,13 +378,6 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 </ul>
 
 </div>
-
-<div class="ig-highlight ig-highlight-grey">
-
-  <p>Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde.  Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie <a href="translationinfo.html">hier</a>.</p>
-
-</div>
-
 <!-- markdownlint-disable MD041 -->
 
 <p>Die vorliegende Spezifikation beschreibt die FHIR-Repräsentation des Kerndatensatz-Moduls <strong>Medikation</strong> der Medizininformatik-Initiative (MII).
@@ -391,7 +410,7 @@ Im Folgenden werden die Use Cases des Moduls sowie die dazugehörigen FHIR-Profi
   </tbody>
 </table>
 
-<h3 id="beschreibung-des-moduls-medikation">Beschreibung des Moduls „Medikation"</h3>
+<h3 id="beschreibung-des-moduls-medikation">Beschreibung des Moduls „Medikation”</h3>
 
 <p><img src="7_Abbilding_Medikation_de.jpg" alt="Informationsmodell des Moduls Medikation" /></p>
 
@@ -433,7 +452,7 @@ Im Folgenden werden die Use Cases des Moduls sowie die dazugehörigen FHIR-Profi
 
 <p>Wie diese Ressourcen von der Aufnahme bis zur Entlassung zusammenspielen und wann welche verwendet wird, zeigt die Seite <a href="medication-process.html">Medikationsprozess</a>.</p>
 
-<h4 id="angabe-der-einheit-packung">Angabe der Einheit „Packung"</h4>
+<h4 id="angabe-der-einheit-packung">Angabe der Einheit „Packung”</h4>
 
 <p>Für Medikationsangaben, die sich nachweislich über die PZN auf ganze Packungen beziehen, wird die Einheit für die Instanz von <code class="language-plaintext highlighter-rouge">Medication</code> wie folgt angegeben:</p>
 
@@ -459,9 +478,9 @@ Im Folgenden werden die Use Cases des Moduls sowie die dazugehörigen FHIR-Profi
 
 <p><img src="IG_Medikation_KDS_Kombinationspackungen.png" alt="Kombinationspackungen im Modul Medikation" /></p>
 
-<p>Kombinationspackungen können auf einfache Weise durch eine hierarchische Schachtelung der <code class="language-plaintext highlighter-rouge">Medication</code> über eine Verknüpfung ausgehend von <code class="language-plaintext highlighter-rouge">Item.reference</code> auf andere <code class="language-plaintext highlighter-rouge">Medication</code>-Instanzen dargestellt werden. Damit dient die „obere" <code class="language-plaintext highlighter-rouge">Medication</code>-Instanz als Packungshierarchie und als Container der eigentlichen Medikation. Sie enthält auch die entsprechende PZN der Kombinationspackung. Die eigentliche Medikation („Untermedikation") wird als vollständige <code class="language-plaintext highlighter-rouge">Medication</code>-Instanz abgebildet — jeweils ohne PZN, mit vollständigen Medikationsdaten mit ASK und ggf. ATC.</p>
+<p>Kombinationspackungen können auf einfache Weise durch eine hierarchische Schachtelung der <code class="language-plaintext highlighter-rouge">Medication</code> über eine Verknüpfung ausgehend von <code class="language-plaintext highlighter-rouge">Item.reference</code> auf andere <code class="language-plaintext highlighter-rouge">Medication</code>-Instanzen dargestellt werden. Damit dient die „obere” <code class="language-plaintext highlighter-rouge">Medication</code>-Instanz als Packungshierarchie und als Container der eigentlichen Medikation. Sie enthält auch die entsprechende PZN der Kombinationspackung. Die eigentliche Medikation („Untermedikation”) wird als vollständige <code class="language-plaintext highlighter-rouge">Medication</code>-Instanz abgebildet — jeweils ohne PZN, mit vollständigen Medikationsdaten mit ASK und ggf. ATC.</p>
 
-<p><strong>Verordnung, Medikationseintrag und Verabreichung von Kombinationspackungen.</strong> Eine MedicationRequest, MedicationStatement oder MedicationAdministration MUSS die Komponente referenzieren, die verordnet, eingenommen oder verabreicht wird, also die Untermedikation; ein Verweis nur auf die „obere" <code class="language-plaintext highlighter-rouge">Medication</code> der Kombinationspackung genügt nicht, weil sich Dosis, Darreichungsform und Einnahmezeitpunkt der Komponenten unterscheiden. Wird eine Kombinationspackung über ihre PZN verordnet, wird die Verordnung durch mehrere MedicationRequests abgebildet: eine für die Packung, die auf die „obere" <code class="language-plaintext highlighter-rouge">Medication</code> verweist, und je eine pro Komponente, die auf die Untermedikation verweist und angibt, wie diese Komponente einzunehmen ist. Die Verordnungen der Komponenten verweisen über <code class="language-plaintext highlighter-rouge">basedOn</code> auf die Verordnung der Packung. In Krankenhausinformationssystemen werden Kombinationspackungen kaum über die PZN verordnet; Gegenstand der Verordnung oder des Medikationseintrags ist in der Regel direkt die Komponente.</p>
+<p><strong>Verordnung, Medikationseintrag und Verabreichung von Kombinationspackungen.</strong> Eine MedicationRequest, MedicationStatement oder MedicationAdministration MUSS die Komponente referenzieren, die verordnet, eingenommen oder verabreicht wird, also die Untermedikation; ein Verweis nur auf die „obere” <code class="language-plaintext highlighter-rouge">Medication</code> der Kombinationspackung genügt nicht, weil sich Dosis, Darreichungsform und Einnahmezeitpunkt der Komponenten unterscheiden. Wird eine Kombinationspackung über ihre PZN verordnet, wird die Verordnung durch mehrere MedicationRequests abgebildet: eine für die Packung, die auf die „obere” <code class="language-plaintext highlighter-rouge">Medication</code> verweist, und je eine pro Komponente, die auf die Untermedikation verweist und angibt, wie diese Komponente einzunehmen ist. Die Verordnungen der Komponenten verweisen über <code class="language-plaintext highlighter-rouge">basedOn</code> auf die Verordnung der Packung. In Krankenhausinformationssystemen werden Kombinationspackungen kaum über die PZN verordnet; Gegenstand der Verordnung oder des Medikationseintrags ist in der Regel direkt die Komponente.</p>
 
 <h4 id="medikationseintrag">Medikationseintrag</h4>
 
@@ -519,7 +538,7 @@ Im Folgenden werden die Use Cases des Moduls sowie die dazugehörigen FHIR-Profi
   <li>Buckow, Karoline — TMF – Technologie- und Methodenplattform für die vernetzte medizinische Forschung e. V.</li>
 </ul>
 
-<p>Fragen zu der vorliegenden Publikation können jederzeit unter <a href="https://chat.fhir.org">chat.fhir.org</a> im Stream „german/mi-initiative" gestellt werden.</p>
+<p>Fragen zu der vorliegenden Publikation können jederzeit unter <a href="https://chat.fhir.org">chat.fhir.org</a> im Stream „german/mi-initiative” gestellt werden.</p>
 
 <p>Anmerkungen und Kritik werden in Form von Issues im <a href="https://github.com/medizininformatik-initiative/kerndatensatzmodul-medikation/issues">GitHub-Repository</a> stets gern entgegengenommen.</p>
 
@@ -576,9 +595,11 @@ Im Folgenden werden die Use Cases des Moduls sowie die dazugehörigen FHIR-Profi
   <script type="text/javascript" src="assets/js/flags.js"> </script>
 
   <script type="text/javascript" src="assets/js/window-hash.js"> </script>
+  <script type="text/javascript" src="assets/js/togglechanges.js"> </script>
+  <script type="text/javascript" src="assets/js/requirements-table.js"> </script>
   <a name="bottom"> </a>
   <div id="segment-footer" igtool="footer" class="segment">  <!-- segment-footer -->
-    <div class="container">  <!-- container -->
+    <div class="container" data-fhir="generated">  <!-- container -->
 
       <div class="inner-wrapper">
         <p>
@@ -587,7 +608,11 @@ Im Folgenden werden die Use Cases des Moduls sowie die dazugehörigen FHIR-Profi
 
           IG © 2019+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.netzwerk-universitaetsmedizin.de">NUM-DIZ</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.medikation#2027.0.0-ballot basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
-          Erstellt <span title="Fri, Dec 11, 2026 10:58+0000">2026-12-11</span>
+          Erstellt 
+  <span title="2026-12-16 08:39:00 +0000">
+    2026-12-16
+  </span>
+
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
             <!-- Branding override for the fhir2.base.template footer fragment.
@@ -597,9 +622,8 @@ Im Folgenden werden die Use Cases des Moduls sowie die dazugehörigen FHIR-Profi
      reason this override supplies its own is the Imprint label: the base ships no
      stringsBase key for it and a child template cannot add one (docs/styleguide.md
      section 6), and the same include.lang branch then has to carry the other
-     labels too. (The blank-label problem that first motivated this is separately
-     mitigated: this repo vendors the base's own German catalogs into
-     translations/ — see translations/README.md.) The override preserves the base
+     labels too. (The blank-label problem that first motivated this is gone: the
+     base ships German catalogs since 1.0.0.) The override preserves the base
      links (TOC, QA, feedback dashboards) and appends the project information links.
      NUM-DIZ takes over IG development and maintenance when MII funding ends
      (end-2026), so the NUM-DIZ website link renders BEFORE the MII website link —
@@ -621,7 +645,9 @@ Im Folgenden werden die Use Cases des Moduls sowie die dazugehörigen FHIR-Profi
      The QA link is root-relative and carries the rootpath prefix: '../'
      from a language-folder page, '' on a root page such as the root copy of
      validate.html - a '../' from the site root would escape the output
-     folder and the publisher's HTML check aborts the build. -->
+     folder and the publisher's HTML check aborts the build.
+     Base 1.1.1: values from the IG are escaped and feedback-dashboard links are
+     limited to http, https, mailto or relative, as in the base fragment. -->
 
 
           Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Inhaltsverzeichnis</a> |

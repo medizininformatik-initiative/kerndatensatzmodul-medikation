@@ -1,8 +1,5 @@
 # Logische Modelle - MII IG Medikation v2027.0.0-ballot
 
-* [**Inhaltsverzeichnis**](toc.md)
-* **Logische Modelle**
-
 ## Logische Modelle
 
 Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
@@ -54,7 +51,7 @@ Die vollständige Struktur mit Datentypen, Bindings und Invarianten steht auf de
 |             `EreignisbezogeneWiederholung` | 0..1 | Gibt ein periodisches Zeitintervall an, in dem die Wiederholung auf Aktivitäten des täglichen Lebens oder anderen wichtigen Ereignissen basiert, die zeitabhängig sind, jedoch nicht vollständig von der Zeit bestimmt werden |
 |                 `Ereignis` | 0..* | Ereignis, z. B. morgens, mittags, abends, zur Nacht |
 |                 `Offset` | 0..1 | Offset zum Ereignis, z. B. 30 Minuten vorher |
-|             `PeriodischesIntervall` | 0..1 | Ein Zeitintervall, das sich periodisch wiederholt. Periodische Intervalle haben zwei Eigenschaften, Phase und Periode. Die Phase gibt den "Typ" Intervall" an, der sich jede Periode wiederholt. Wiederholungsintervall (periodische Intervallsequenz), gibt an die Dauer jedes Vorkommens bzw. der Zeit zwischen den Vorkommnissen (period) der Ankerzeitpunkt (Startzeitpunkt), an dem die periodische Intervallsequenz beginnt (phase). |
+|             `PeriodischesIntervall` | 0..1 | Ein Zeitintervall, das sich periodisch wiederholt. Periodische Intervalle haben zwei Eigenschaften, Phase und Periode. Die Phase gibt den “Typ” Intervall” an, der sich jede Periode wiederholt. Wiederholungsintervall (periodische Intervallsequenz), gibt an die Dauer jedes Vorkommens bzw. der Zeit zwischen den Vorkommnissen (period) der Ankerzeitpunkt (Startzeitpunkt), an dem die periodische Intervallsequenz beginnt (phase). |
 |                 `Phase` | 0..* | Ankerzeitpunkt (Startzeitpunkt), an dem die periodische Intervallsequenz beginnt |
 |                 `Periode[x]` | 0..1 | Dauer jedes Vorkommens bzw. der Zeit zwischen den Vorkommnissen |
 |         `EinnahmeBeiBedarf[x]` | 0..1 | Einnahme des Medikaments bei Bedarf |
@@ -90,7 +87,7 @@ Die vollständige Struktur mit Datentypen, Bindings und Invarianten steht auf de
 |                 `EreignisbezogeneWiederholung` | 0..1 | Gibt ein periodisches Zeitintervall an, in dem die Wiederholung auf Aktivitäten des täglichen Lebens oder anderen wichtigen Ereignissen basiert, die zeitabhängig sind, jedoch nicht vollständig von der Zeit bestimmt werden |
 |                     `Ereignis` | 0..* | Ereignis, z. B. morgens, mittags, abends, zur Nacht |
 |                     `Offset` | 0..1 | Offset zum Ereignis, z. B. 30 Minuten vorher |
-|                 `PeriodischesIntervall` | 0..1 | Ein Zeitintervall, das sich periodisch wiederholt. Periodische Intervalle haben zwei Eigenschaften, Phase und Periode. Die Phase gibt den "Typ" Intervall" an, der sich jede Periode wiederholt. Wiederholungsintervall (periodische Intervallsequenz), gibt an die Dauer jedes Vorkommens bzw. der Zeit zwischen den Vorkommnissen (period) der Ankerzeitpunkt (Startzeitpunkt), an dem die periodische Intervallsequenz beginnt (phase). |
+|                 `PeriodischesIntervall` | 0..1 | Ein Zeitintervall, das sich periodisch wiederholt. Periodische Intervalle haben zwei Eigenschaften, Phase und Periode. Die Phase gibt den “Typ” Intervall” an, der sich jede Periode wiederholt. Wiederholungsintervall (periodische Intervallsequenz), gibt an die Dauer jedes Vorkommens bzw. der Zeit zwischen den Vorkommnissen (period) der Ankerzeitpunkt (Startzeitpunkt), an dem die periodische Intervallsequenz beginnt (phase). |
 |                     `Phase` | 0..* | Ankerzeitpunkt (Startzeitpunkt), an dem die periodische Intervallsequenz beginnt |
 |                     `Periode[x]` | 0..1 | Dauer jedes Vorkommens bzw. der Zeit zwischen den Vorkommnissen |
 |             `EinnahmeBeiBedarf[x]` | 0..1 | Einnahme des Medikaments bei Bedarf |

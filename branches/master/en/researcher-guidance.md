@@ -1,9 +1,5 @@
 # Guidance for Researchers - MII IG Medikation v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Guidance**](guidance.md)
-* **Guidance for Researchers**
-
 ## Guidance for Researchers
 
 > This page was newly written during the migration. The Simplifier guide had no guidance for researchers; the text draws together statements from the module description, the terminology page and the context chapter for this audience. Needs domain review.
@@ -20,9 +16,9 @@ A medication can be coded at three levels, and all three are permitted:
 * **Via the active ingredient**, using an ASK number, UNII or CAS. This identifies the substance, but not the preparation.
 * **Via the ATC classification**, which categorises anatomically, therapeutically and chemically. An ATC code is not unambiguously assigned to one substance — for a question about a specific ingredient it is too coarse.
 
-Practical consequence: searching for "all patients on bisoprolol" finds, via the PZN, only those cases where a product was recorded, and via the ATC code also combination products that contain more than what was sought. A defensible cohort usually emerges only from combining several routes.
+Practical consequence: searching for “all patients on bisoprolol” finds, via the PZN, only those cases where a product was recorded, and via the ATC code also combination products that contain more than what was sought. A defensible cohort usually emerges only from combining several routes.
 
-There is also the distinction between **precise and general ingredient**: "bisoprolol hemifumarate" and "bisoprolol" are not the same, and their quantities differ — 10 mg of the salt corresponds to 8.49 mg of the pure substance. Which level is present is stated by the [Wirkstofftyp](StructureDefinition-mii-ex-medikation-wirkstofftyp.md) extension; [Wirkstoffrelation](StructureDefinition-mii-ex-medikation-wirkstoffrelation.md) establishes the mapping between the two. Aggregating doses without accounting for this adds up unlike things.
+There is also the distinction between **precise and general ingredient**: “bisoprolol hemifumarate” and “bisoprolol” are not the same, and their quantities differ — 10 mg of the salt corresponds to 8.49 mg of the pure substance. Which level is present is stated by the [Wirkstofftyp](StructureDefinition-mii-ex-medikation-wirkstofftyp.md) extension; [Wirkstoffrelation](StructureDefinition-mii-ex-medikation-wirkstoffrelation.md) establishes the mapping between the two. Aggregating doses without accounting for this adds up unlike things.
 
 #### Medication resources can be nested
 

@@ -1,8 +1,5 @@
 # Examples - MII IG Medikation v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* **Examples**
-
 ## Examples
 
 This page lists the example instances of the **MII IG Medikation** module. The template ships the synthetic example [Max Mustermann-Testpatient](Patient-mii-exa-medikation-patient.md).

@@ -1,18 +1,10 @@
 # Home - MII IG Medikation v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* **Home**
-
 ## Home
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/ImplementationGuide/mii-ig-medikation | *Version*:2027.0.0-ballot |
-| Active as of 2026-09-11 | *Computable Name*:MII_IG_Medikation |
 
 ### Introduction
 
-This specification describes the FHIR representation of the Core Dataset (CDS) module **Medikation** of the Medical Informatics Initiative (MII). It covers the module's use cases and the associated FHIR profiles, extensions and terminology resources in their normative form. The MII Core Dataset enables the standardized secondary use of routine clinical data for medical research.
+This specification describes the FHIR representation of the Core Dataset (CDS) module **Medikation** of the Medical Informatics Initiative (MII). It covers the module’s use cases and the associated FHIR profiles, extensions and terminology resources in their normative form. The MII Core Dataset enables the standardized secondary use of routine clinical data for medical research.
 
 The Medikation module carries the data elements for documenting medication orders and administrations as well as medication plans. It is one of the base modules of the MII Core Dataset.
 
@@ -60,7 +52,7 @@ Five sub-modules are available for documenting medication, according to their sc
 
 How these resources work together from admission to discharge, and when to use which, is shown on the page [Medication process](medication-process.md).
 
-#### Stating the unit "package"
+#### Stating the unit “package”
 
 For medication information that demonstrably refers to whole packages via the PZN, the unit for the `Medication` instance is stated as follows:
 
@@ -86,15 +78,15 @@ For medication information that demonstrably refers to whole packages via the PZ
 
 ![](IG_Medikation_KDS_Kombinationspackungen.png)
 
-Combination packages can be represented straightforwardly by nesting `Medication` hierarchically, linking from `Item.reference` to other `Medication` instances. The "upper" `Medication` instance thus serves as the package hierarchy and as a container for the actual medication. It also carries the PZN of the combination package. The actual medication (the "sub-medication") is represented as a complete `Medication` instance — each without a PZN, with complete medication data including ASK and, where applicable, ATC.
+Combination packages can be represented straightforwardly by nesting `Medication` hierarchically, linking from `Item.reference` to other `Medication` instances. The “upper” `Medication` instance thus serves as the package hierarchy and as a container for the actual medication. It also carries the PZN of the combination package. The actual medication (the “sub-medication”) is represented as a complete `Medication` instance — each without a PZN, with complete medication data including ASK and, where applicable, ATC.
 
-**Orders, statements and administrations of combination packages.** A MedicationRequest, MedicationStatement or MedicationAdministration MUST reference the component that is ordered, taken or administered, i.e. the sub-`Medication`; referencing only the "upper" combination-package `Medication` is not sufficient, because dose, dose form and timing differ between the components. If a combination package is ordered by its PZN, the order is represented by several MedicationRequests: one for the package, referencing the "upper" `Medication`, and one per component, referencing the sub-`Medication` and stating how that component is to be taken. The component requests reference the package request via `basedOn`. In hospital information systems a combination package is rarely ordered by its PZN; the component itself is usually the subject of the order or statement.
+**Orders, statements and administrations of combination packages.** A MedicationRequest, MedicationStatement or MedicationAdministration MUST reference the component that is ordered, taken or administered, i.e. the sub-`Medication`; referencing only the “upper” combination-package `Medication` is not sufficient, because dose, dose form and timing differ between the components. If a combination package is ordered by its PZN, the order is represented by several MedicationRequests: one for the package, referencing the “upper” `Medication`, and one per component, referencing the sub-`Medication` and stating how that component is to be taken. The component requests reference the package request via `basedOn`. In hospital information systems a combination package is rarely ordered by its PZN; the component itself is usually the subject of the order or statement.
 
 #### Medication statement
 
 For documenting medication events independent of an order or an administration — for example in medication plans, or where patients state their own medication.
 
-A medication administration differs from a medication statement in that it carries fuller information about the administration, based on the actual administration data. A medication statement is therefore usually less specific. It does not prescribe documenting exactly when the medication was administered, only that a report of its intake exists — where information on time, amount or rate, or even the medicinal product itself, may be missing, incomplete or less precise. The information may come from the patient's memory, from a prescription, or from a medication list.
+A medication administration differs from a medication statement in that it carries fuller information about the administration, based on the actual administration data. A medication statement is therefore usually less specific. It does not prescribe documenting exactly when the medication was administered, only that a report of its intake exists — where information on time, amount or rate, or even the medicinal product itself, may be missing, incomplete or less precise. The information may come from the patient’s memory, from a prescription, or from a medication list.
 
 As a minimum, the active ingredient should be retrievable for a medication. At a further stage of expansion the following data elements should also be made available, depending on the source data:
 

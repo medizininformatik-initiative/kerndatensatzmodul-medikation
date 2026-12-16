@@ -1,7 +1,7 @@
 
-
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE HTML>
+
 
 
 <html xml:lang="en" xmlns="http://www.w3.org/1999/xhtml" lang="en" dir="ltr">
@@ -21,9 +21,9 @@
     <link href="assets/css/pygments-manni.css" rel="stylesheet"/>
     <link href="assets/css/jquery-ui.css" rel="stylesheet"/>
   	<link href="assets/css/prism.css" rel="stylesheet" />
+    <link href="assets/css/liquid.css" rel="stylesheet" />
     <link href="assets/css/project.css" rel="stylesheet"/>
-  	<link href="assets/css/cqf.css" rel="stylesheet" />
-    <!-- Branding override for the fhir2.base.template CSS placeholder
+  	<!-- Branding override for the fhir2.base.template CSS placeholder
      (base ships includes/fragment-css.html as a single comment; it is included
      in <head> AFTER all base stylesheets, so the linked files win the
      cascade).
@@ -48,6 +48,7 @@
 
 
     <script type="text/javascript" src="fhir-table-scripts.js"> </script>
+    <script type="text/javascript" src="fhir-publisher-scripts.js"> </script>
     <script type="text/javascript" src="assets/js/direction-management.js"> </script>
 
     <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
@@ -63,10 +64,11 @@
     <link rel="fhir-logo" href="assets/ico/icon-fhir-57.png"/>
     <link rel="shortcut icon" href="assets/ico/favicon.png"/>
   </head>
-  <body onload="document.body.style.opacity='1'">
+  <body>
 
-	  <script src="assets/js/prism.js"></script>
-    <script type="text/javascript" src="assets/js/mermaid.js"></script>
+	  <script type="text/javascript" src="assets/js/prism.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-fhirpath.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-cql.js"></script>
     <script type="text/javascript" src="assets/js/mermaid-init.js"></script>
     <style type="text/css">h2{--heading-prefix:"2.4"}
     h3,h4,h5,h6{--heading-prefix:"2.4"}</style>
@@ -139,10 +141,10 @@
 <script src="assets/js/back-to-top.js" defer></script>
 
 
-        <div id="ig-status">
+        <div id="ig-status" data-fhir="generated">
           <p><span style="font-size:12pt;font-weight:bold">MII IG Medikation</span>
             <br/>
-            <span style="display:inline-block;">2027.0.0-ballot - 
+            <span style="display:inline-block;">2027.0.0-ballot - Release
 
 
 
@@ -155,7 +157,7 @@
       </div> <!-- /container -->
     </div>  <!-- /segment-header -->
 
-    <div id="segment-navbar" class="segment">  <!-- segment-navbar -->
+    <div id="segment-navbar" class="segment" data-fhir="generated">  <!-- segment-navbar -->
       <div id="stripe"> </div>
       <div class="container">  <!-- container -->
         <!-- HEADER CONTENT -->
@@ -267,7 +269,7 @@
 
 <div style="float: var(--ig-right);padding: 8px 0px;" id="language">
   <div id="select_flg" class="flaglist" style="background-image: url(assets/images/icon_arrow_down.png);background-position: 133px 3px;">
-    <div><img class="flag" alt="flag en" src="assets/images/lang-en.png"/>English</div>
+    <div><img class="flag" alt="flag English" src="assets/images/lang-en.png"/>English</div>
   </div>
   <div style="float: var(--ig-right); margin: 2px 0px; padding: 1px 0;color: var(--btn-text-color);font-size:12px">Language:</div>
  	<div id="flaglist" class="flaglist" style="display: none;position: absolute;right: 0;z-index: 100;background-image: url(assets/images/icon_arrow_up.png);background-position: 133px 3px;">
@@ -288,7 +290,7 @@
     </div>  <!-- /segment-navbar -->
     <!--status-bar-->
 
-    <div id="segment-breadcrumb" class="segment">  <!-- segment-breadcrumb -->
+    <div id="segment-breadcrumb" class="segment" data-fhir="generated">  <!-- segment-breadcrumb -->
       <div class="container">  <!-- container -->
         <ul class="breadcrumb">
           <li><a href='toc.html'><b>Table of Contents</b></a></li><li><a href='guidance.html'><b>Guidance</b></a></li><li><b>Medication Process</b></li>
@@ -326,6 +328,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 
 
+
     <p><!-- white space is critical inside of capture --></p>
 <div class="markdown-toc">
 <ul id="markdown-toc">
@@ -336,14 +339,13 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 </ul>
 
 </div>
-
 <!-- markdownlint-disable MD041 -->
 
 <p>This page shows how the resources of the Medikation module work together over one hospital stay, from admission to discharge. It is meant for readers who know FHIR but are unsure when to use which medication resource and how the resources reference and overlap each other.</p>
 
-<p>The example: a patient is admitted with three home medications (Ramipril, Metformin and Ibuprofen as self-medication). Ibuprofen is stopped on admission, Ramipril is continued, Metformin is held and later resumed, and an intravenous antibiotic (piperacillin/tazobactam, "Pip/Taz") is started. At discharge the patient goes home with Ramipril and Metformin.</p>
+<p>The example: a patient is admitted with three home medications (Ramipril, Metformin and Ibuprofen as self-medication). Ibuprofen is stopped on admission, Ramipril is continued, Metformin is held and later resumed, and an intravenous antibiotic (piperacillin/tazobactam, “Pip/Taz”) is started. At discharge the patient goes home with Ramipril and Metformin.</p>
 
-<p>Read Figures 1 and 2 left to right for the clinical sequence. Arrows labelled <code class="language-plaintext highlighter-rouge">entry.item</code>, <code class="language-plaintext highlighter-rouge">basedOn</code>, <code class="language-plaintext highlighter-rouge">request</code> or <code class="language-plaintext highlighter-rouge">priorPrescription</code> point from the resource that contains the reference to the referenced resource. The arrow labelled "updated" connects two views of the same inpatient List.</p>
+<p>Read Figures 1 and 2 left to right for the clinical sequence. Arrows labelled <code class="language-plaintext highlighter-rouge">entry.item</code>, <code class="language-plaintext highlighter-rouge">basedOn</code>, <code class="language-plaintext highlighter-rouge">request</code> or <code class="language-plaintext highlighter-rouge">priorPrescription</code> point from the resource that contains the reference to the referenced resource. The arrow labelled “updated” connects two views of the same inpatient List.</p>
 
 <figure>
 <a href="medication-process-en.svg" title="Open the figure at full size"><img src="medication-process-en.svg" alt="Medication resources over a hospital stay: lists, statements, an order and administrations from admission to discharge" style="width:100%;max-width:1200px" /></a>
@@ -357,12 +359,12 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 <ul>
   <li><em>Admission</em> — the medication history is taken: one <a href="StructureDefinition-mii-pr-medikation-medication-statement.html">MedicationStatement</a> per medication the patient reports, here with <code class="language-plaintext highlighter-rouge">informationSource</code> = the patient. A <a href="StructureDefinition-mii-pr-medikation-medikationsliste.html">List</a> with the context code E210 groups them as the admission medication through <code class="language-plaintext highlighter-rouge">List.entry.item</code>; because it records the state at one point in time, its <code class="language-plaintext highlighter-rouge">mode</code> must be <code class="language-plaintext highlighter-rouge">snapshot</code>. The statements may carry the same context code in <code class="language-plaintext highlighter-rouge">category</code>; Figure 1 shows this once.</li>
   <li><em>Inpatient stay</em> — the inpatient List (E200) is a <code class="language-plaintext highlighter-rouge">working</code> list: the same List resource is updated during the stay. Figure 1 shows it at two times. While Metformin is held, its entry points to a statement with <code class="language-plaintext highlighter-rouge">status</code> = <code class="language-plaintext highlighter-rouge">on-hold</code>; after resumption, the entry points to a new statement with <code class="language-plaintext highlighter-rouge">status</code> = <code class="language-plaintext highlighter-rouge">active</code>. The admission List keeps pointing to the admission statements throughout, so what the patient reported on admission is preserved. Why a pause is recorded in several statements, and the open question of which status the held statement takes after resumption, are described on the <a href="StructureDefinition-mii-pr-medikation-medication-statement.html">MedicationStatement profile page</a>. Ibuprofen, stopped on admission, is not on the working list.</li>
-  <li><em>Inpatient stay, the antibiotic</em> — the new therapy is ordered with a <a href="StructureDefinition-mii-pr-medikation-medication-request.html">MedicationRequest</a> whose <code class="language-plaintext highlighter-rouge">dosageInstruction</code> carries the schedule as clock times (<code class="language-plaintext highlighter-rouge">timing.repeat.timeOfDay</code> 06:00, 14:00, 22:00), one of the timing schemes of the <a href="https://ig.fhir.de/igs/medication/index.html">Medication IG DE</a> on which the module's dosage profile builds. That IG does not combine an hourly interval such as "every 8 hours" with clock times: a dosage gives either the interval or the clock times. Each dose actually given is a <a href="StructureDefinition-mii-pr-medikation-medication-administration.html">MedicationAdministration</a> with its own time; in the example both administrations point to the order through <code class="language-plaintext highlighter-rouge">request</code>. The statement on the working list summarizes the regimen and, in the example, points to the order through <code class="language-plaintext highlighter-rouge">basedOn</code>. The order schedules three doses a day; administrations document the doses at 14:03 and 22:10. Whether the scheduled 06:00 dose was given is unknown: neither the order nor the statement shows that a dose was given.</li>
+  <li><em>Inpatient stay, the antibiotic</em> — the new therapy is ordered with a <a href="StructureDefinition-mii-pr-medikation-medication-request.html">MedicationRequest</a> whose <code class="language-plaintext highlighter-rouge">dosageInstruction</code> carries the schedule as clock times (<code class="language-plaintext highlighter-rouge">timing.repeat.timeOfDay</code> 06:00, 14:00, 22:00), one of the timing schemes of the <a href="https://ig.fhir.de/igs/medication/index.html">Medication IG DE</a> on which the module’s dosage profile builds. That IG does not combine an hourly interval such as “every 8 hours” with clock times: a dosage gives either the interval or the clock times. Each dose actually given is a <a href="StructureDefinition-mii-pr-medikation-medication-administration.html">MedicationAdministration</a> with its own time; in the example both administrations point to the order through <code class="language-plaintext highlighter-rouge">request</code>. The statement on the working list summarizes the regimen and, in the example, points to the order through <code class="language-plaintext highlighter-rouge">basedOn</code>. The order schedules three doses a day; administrations document the doses at 14:03 and 22:10. Whether the scheduled 06:00 dose was given is unknown: neither the order nor the statement shows that a dose was given.</li>
   <li><em>Discharge</em> — the medication in the discharge summary is recorded as statements and grouped in a <code class="language-plaintext highlighter-rouge">snapshot</code> List with the context code E230. These statements describe the regimen to continue at home; what the patient actually takes after discharge is not known. Medications that were stopped (Ibuprofen) or completed (the antibiotic) are not on it. A discharge prescription is a separate clinical record and is not shown.</li>
   <li><em>Medication</em> — statements, requests and administrations name the drug in <code class="language-plaintext highlighter-rouge">medication[x]</code>: either inline as <code class="language-plaintext highlighter-rouge">medicationCodeableConcept</code> (PZN, ATC …) or as <code class="language-plaintext highlighter-rouge">medicationReference</code> to a <a href="StructureDefinition-mii-pr-medikation-medication.html">Medication</a> resource that carries the code and/or the ingredients with their strength. A List reaches the drug only through its statements.</li>
 </ul>
 
-<p>The links drawn in Figures 1 and 2 are choices made for this example. The profiles require the List's context code and the matching <code class="language-plaintext highlighter-rouge">mode</code>, and allow only MedicationStatements as list entries. <code class="language-plaintext highlighter-rouge">MedicationAdministration.request</code>, <code class="language-plaintext highlighter-rouge">MedicationStatement.basedOn</code> and <code class="language-plaintext highlighter-rouge">MedicationRequest.priorPrescription</code> are optional Must Support references: populate them when the source system knows the relationship. A statement may also carry the context code in <code class="language-plaintext highlighter-rouge">category</code>. Which encounter each resource references is described in the <a href="implementer-guidance.html">Guidance for Implementers</a>.</p>
+<p>The links drawn in Figures 1 and 2 are choices made for this example. The profiles require the List’s context code and the matching <code class="language-plaintext highlighter-rouge">mode</code>, and allow only MedicationStatements as list entries. <code class="language-plaintext highlighter-rouge">MedicationAdministration.request</code>, <code class="language-plaintext highlighter-rouge">MedicationStatement.basedOn</code> and <code class="language-plaintext highlighter-rouge">MedicationRequest.priorPrescription</code> are optional Must Support references: populate them when the source system knows the relationship. A statement may also carry the context code in <code class="language-plaintext highlighter-rouge">category</code>. Which encounter each resource references is described in the <a href="implementer-guidance.html">Guidance for Implementers</a>.</p>
 
 <h3 id="worked-example-changing-an-order">Worked example: changing an order</h3>
 
@@ -389,7 +391,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
     <tr>
       <td>MedicationStatement</td>
       <td>What medication use is reported or documented?</td>
-      <td>medication history, ward round, discharge summary; by staff or from the patient's own account</td>
+      <td>medication history, ward round, discharge summary; by staff or from the patient’s own account</td>
       <td><code class="language-plaintext highlighter-rouge">status</code> (<code class="language-plaintext highlighter-rouge">active</code>, <code class="language-plaintext highlighter-rouge">on-hold</code>, <code class="language-plaintext highlighter-rouge">stopped</code> …), <code class="language-plaintext highlighter-rouge">category</code> (context code, optional), <code class="language-plaintext highlighter-rouge">informationSource</code>, <code class="language-plaintext highlighter-rouge">effective[x]</code></td>
       <td><strong>MedicationAdministration</strong>: a statement <em>reports</em> use, possibly vague or from memory; an administration <em>records the event</em> of one dose. <strong>MedicationRequest</strong>: a statement says what is taken, a request what should be given.</td>
     </tr>
@@ -398,7 +400,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
       <td>Which medications belong together at this point?</td>
       <td>admission, during the stay, discharge</td>
       <td><code class="language-plaintext highlighter-rouge">code</code> (medications + context code), <code class="language-plaintext highlighter-rouge">mode</code> (<code class="language-plaintext highlighter-rouge">snapshot</code> at admission and discharge, <code class="language-plaintext highlighter-rouge">working</code> during the stay), <code class="language-plaintext highlighter-rouge">entry.item</code> → statements</td>
-      <td><strong>MedicationStatement</strong>: the context code is required in the list's <code class="language-plaintext highlighter-rouge">code</code> and can also be given in each statement's <code class="language-plaintext highlighter-rouge">category</code>, so a statement can be found without its list.</td>
+      <td><strong>MedicationStatement</strong>: the context code is required in the list’s <code class="language-plaintext highlighter-rouge">code</code> and can also be given in each statement’s <code class="language-plaintext highlighter-rouge">category</code>, so a statement can be found without its list.</td>
     </tr>
     <tr>
       <td>MedicationRequest</td>
@@ -445,9 +447,11 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   <script type="text/javascript" src="assets/js/flags.js"> </script>
 
   <script type="text/javascript" src="assets/js/window-hash.js"> </script>
+  <script type="text/javascript" src="assets/js/togglechanges.js"> </script>
+  <script type="text/javascript" src="assets/js/requirements-table.js"> </script>
   <a name="bottom"> </a>
   <div id="segment-footer" igtool="footer" class="segment">  <!-- segment-footer -->
-    <div class="container">  <!-- container -->
+    <div class="container" data-fhir="generated">  <!-- container -->
 
       <div class="inner-wrapper">
         <p>
@@ -456,7 +460,11 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
           IG © 2019+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.netzwerk-universitaetsmedizin.de">NUM-DIZ</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.medikation#2027.0.0-ballot based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
-          Generated <span title="Fri, Dec 11, 2026 10:58+0000">2026-12-11</span>
+          Generated 
+  <span title="2026-12-16 08:39:00 +0000">
+    2026-12-16
+  </span>
+
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
             <!-- Branding override for the fhir2.base.template footer fragment.
@@ -466,9 +474,8 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
      reason this override supplies its own is the Imprint label: the base ships no
      stringsBase key for it and a child template cannot add one (docs/styleguide.md
      section 6), and the same include.lang branch then has to carry the other
-     labels too. (The blank-label problem that first motivated this is separately
-     mitigated: this repo vendors the base's own German catalogs into
-     translations/ — see translations/README.md.) The override preserves the base
+     labels too. (The blank-label problem that first motivated this is gone: the
+     base ships German catalogs since 1.0.0.) The override preserves the base
      links (TOC, QA, feedback dashboards) and appends the project information links.
      NUM-DIZ takes over IG development and maintenance when MII funding ends
      (end-2026), so the NUM-DIZ website link renders BEFORE the MII website link —
@@ -490,7 +497,9 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
      The QA link is root-relative and carries the rootpath prefix: '../'
      from a language-folder page, '' on a root page such as the root copy of
      validate.html - a '../' from the site root would escape the output
-     folder and the publisher's HTML check aborts the build. -->
+     folder and the publisher's HTML check aborts the build.
+     Base 1.1.1: values from the IG are escaped and feedback-dashboard links are
+     limited to http, https, mailto or relative, as in the base fragment. -->
 
 
           Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Table of Contents</a> |

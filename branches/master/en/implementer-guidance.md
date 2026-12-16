@@ -1,9 +1,5 @@
 # Guidance for Implementers - MII IG Medikation v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Guidance**](guidance.md)
-* **Guidance for Implementers**
-
 ## Guidance for Implementers
 
 ### Context within the overall project / relations to other modules

@@ -1,9 +1,5 @@
 # mii-param-medikation-manifest - MII IG Medikation v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **mii-param-medikation-manifest**
-
 ## Parameters: mii-param-medikation-manifest
 
 

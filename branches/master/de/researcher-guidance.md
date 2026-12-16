@@ -1,9 +1,5 @@
 # Anleitung für Forschende - MII IG Medikation v2027.0.0-ballot
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Anleitung**](guidance.md)
-* **Anleitung für Forschende**
-
 ## Anleitung für Forschende
 
 Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
@@ -22,9 +18,9 @@ Ein Medikament kann auf drei Ebenen codiert sein, und alle drei sind zulässig:
 * **Über den Wirkstoff**, per ASK-Nummer, UNII oder CAS. Damit ist die Substanz identifiziert, aber nicht das Präparat.
 * **Über die ATC-Klassifikation**, die anatomisch-therapeutisch-chemisch einordnet. Ein ATC-Code ist keiner Substanz eindeutig zugeordnet — für eine wirkstoffgenaue Frage ist er zu grob.
 
-Praktische Folge: Wer nach „allen Patientinnen unter Bisoprolol" sucht, findet über die PZN nur die Fälle, in denen ein Präparat erfasst wurde, und über den ATC-Code auch Kombinationspräparate, die mehr enthalten als gesucht. Eine belastbare Kohorte entsteht in der Regel erst aus der Kombination mehrerer Zugänge.
+Praktische Folge: Wer nach „allen Patientinnen unter Bisoprolol” sucht, findet über die PZN nur die Fälle, in denen ein Präparat erfasst wurde, und über den ATC-Code auch Kombinationspräparate, die mehr enthalten als gesucht. Eine belastbare Kohorte entsteht in der Regel erst aus der Kombination mehrerer Zugänge.
 
-Hinzu kommt die Unterscheidung zwischen **genauem und allgemeinem Wirkstoff**: „Bisoprololhemifumarat" und „Bisoprolol" sind nicht dasselbe, und ihre Mengenangaben unterscheiden sich — 10 mg des Salzes entsprechen 8,49 mg der reinen Substanz. Welche Ebene vorliegt, sagt die Extension [Wirkstofftyp](StructureDefinition-mii-ex-medikation-wirkstofftyp.md); die Zuordnung zwischen beiden stellt [Wirkstoffrelation](StructureDefinition-mii-ex-medikation-wirkstoffrelation.md) her. Wer Dosen aggregiert, ohne das zu berücksichtigen, addiert Ungleiches.
+Hinzu kommt die Unterscheidung zwischen **genauem und allgemeinem Wirkstoff**: „Bisoprololhemifumarat” und „Bisoprolol” sind nicht dasselbe, und ihre Mengenangaben unterscheiden sich — 10 mg des Salzes entsprechen 8,49 mg der reinen Substanz. Welche Ebene vorliegt, sagt die Extension [Wirkstofftyp](StructureDefinition-mii-ex-medikation-wirkstofftyp.md); die Zuordnung zwischen beiden stellt [Wirkstoffrelation](StructureDefinition-mii-ex-medikation-wirkstoffrelation.md) her. Wer Dosen aggregiert, ohne das zu berücksichtigen, addiert Ungleiches.
 
 #### Medikationsressourcen können geschachtelt sein
 

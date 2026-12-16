@@ -1,8 +1,5 @@
 # Capability Statements - MII IG Medikation v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* **Capability Statements**
-
 ## Capability Statements
 
 ### CapabilityStatement

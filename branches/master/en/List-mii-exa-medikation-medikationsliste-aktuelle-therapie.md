@@ -1,9 +1,5 @@
 # Aktuelle medikamentöse Therapie - MII IG Medikation v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **Aktuelle medikamentöse Therapie**
-
 ## Example List: Aktuelle medikamentöse Therapie
 
 -------
@@ -16,14 +12,14 @@ Profile: [MII PR Medikation Medikationsliste](StructureDefinition-mii-pr-medikat
 
 Security Label: [test health data (Details: ActReason code HTEST = 'test health data')](http://terminology.hl7.org/7.5.0/CodeSystem-v3-ActReason.html)
 
-## Aktuelle medikamentöse Therapie
+### Aktuelle medikamentöse Therapie
 
 | | | |
 | :--- | :--- | :--- |
 | Mode: Working List | Status: Current | Code: Medication List |
 | Subject:[Max Mustermann Male, DoB: 1965-03-14 ( https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/sid/patient#12345)](Patient-mii-exa-medikation-patient.md) | | |
 
-* **Items**: [MedicationStatement: status = active; medication[x] = ->Medication ; effective[x] = 2020-01-14 11:37:00+0100](MedicationStatement-mii-exa-medikation-medication-statement.md)
+* **Items**: [MedicationStatement: status = active; medication[x] = ->Medication Infusion bestehend aus 85mg Doxorubicin aufgeloest zur Verabreichung in 250ml 5-%iger (50 mg/ml) Glucose-Infusionsloesung; effective[x] = 2020-01-14 11:37:00+0100](MedicationStatement-mii-exa-medikation-medication-statement.md)
 
 
 

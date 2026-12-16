@@ -1,18 +1,6 @@
 # MII CM Medikation Wirkstofftyp - MII IG Medikation v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII CM Medikation Wirkstofftyp**
-
 ## ConceptMap: MII CM Medikation Wirkstofftyp 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/ConceptMap/mii-cm-medikation-wirkstofftyp | *Version*:2027.0.0-ballot |
-| Active as of 2026-11-11 | *Computable Name*:MII_CM_Medikation_Wirkstofftyp |
-
- 
-Maps the deprecated MII ingredient types to the code system WirkstofftypCS of the German base profiles de.basisprofil.r4. 
 
 
 
@@ -48,16 +36,6 @@ Maps the deprecated MII ingredient types to the code system WirkstofftypCS of th
         "code" : "package",
         "display" : "Package"
       }]
-    }
-  },
-  {
-    "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-11-11"
-  },
-  {
-    "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
-    "valuePeriod" : {
-      "start" : "2027"
     }
   },
   {
@@ -149,6 +127,16 @@ Maps the deprecated MII ingredient types to the code system WirkstofftypCS of th
         "code" : "CC-BY-4.0",
         "display" : "Creative Commons Attribution 4.0 International"
       }]
+    }
+  },
+  {
+    "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
+    "valueDate" : "2026-11-11"
+  },
+  {
+    "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
+    "valuePeriod" : {
+      "start" : "2027"
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/ConceptMap/mii-cm-medikation-wirkstofftyp",

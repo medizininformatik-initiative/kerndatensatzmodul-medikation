@@ -1,19 +1,6 @@
 # MII VS Medikation UNII - MII IG Medikation v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII VS Medikation UNII**
-
 ## ValueSet: MII VS Medikation UNII 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/ValueSet/mii-vs-medikation-unii | *Version*:2027.0.0-ballot |
-| Active as of 2025-11-05 | *Computable Name*:MII_VS_Medikation_UNII |
-| **Copyright/Legal**: U.S. Food and Drug Administration (FDA) | |
-
- 
-Enthaelt Unique Ingredient Identifier (UNII-Codes) 
 
  **References** 
 
@@ -80,12 +67,6 @@ No Expansion for this valueset (Unsupported Code System Version)
         "code" : "package",
         "display" : "Package"
       }]
-    }
-  },
-  {
-    "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
-    "valuePeriod" : {
-      "start" : "2027"
     }
   },
   {
@@ -162,10 +143,6 @@ No Expansion for this valueset (Unsupported Code System Version)
     }
   },
   {
-    "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-09"
-  },
-  {
     "url" : "http://hl7.org/fhir/StructureDefinition/artifact-versionAlgorithm",
     "valueCoding" : {
       "system" : "http://hl7.org/fhir/version-algorithm",
@@ -181,6 +158,16 @@ No Expansion for this valueset (Unsupported Code System Version)
         "code" : "CC-BY-4.0",
         "display" : "Creative Commons Attribution 4.0 International"
       }]
+    }
+  },
+  {
+    "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
+    "valueDate" : "2026-09-09"
+  },
+  {
+    "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
+    "valuePeriod" : {
+      "start" : "2027"
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/ValueSet/mii-vs-medikation-unii",

@@ -1,8 +1,5 @@
 # Code Systems - MII IG Medikation v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* **Code Systems**
-
 ## Code Systems
 
 ### Terminologies
@@ -36,7 +33,7 @@ Since version 2027.0.0 the profiles use the extension [WirkstofftypEX](https://s
 
 #### Sales status of a PZN
 
-Pharmazentralnummern are volatile: an article that is no longer in today's catalogue may well have been regularly on the market at the time of treatment. So that this can be documented, the module carries the sales status codes of the MMI Pharmindex (catalogue #116) as a code system of its own: [MII CS Medikation PZN Sales Status Codes](CodeSystem-mii-cs-medikation-pzn-sales-status-code.md).
+Pharmazentralnummern are volatile: an article that is no longer in today’s catalogue may well have been regularly on the market at the time of treatment. So that this can be documented, the module carries the sales status codes of the MMI Pharmindex (catalogue #116) as a code system of its own: [MII CS Medikation PZN Sales Status Codes](CodeSystem-mii-cs-medikation-pzn-sales-status-code.md).
 
 | | | |
 | :--- | :--- | :--- |
@@ -69,7 +66,7 @@ For combination packages — where the medicinal product consists of several com
 
 For the route of administration and the dose form the following are to be used:
 
-* the standard terminologies of the [EDQM (European Directorate for the Quality of Medicines and Health Care)](https://standardterms.edqm.eu/), "Routes and Methods of Administration" and "Pharmaceutical Dose Forms".
+* the standard terminologies of the [EDQM (European Directorate for the Quality of Medicines and Health Care)](https://standardterms.edqm.eu/), “Routes and Methods of Administration” and “Pharmaceutical Dose Forms”.
 * alternatively the dose form may be given as an IFA code, per the KBV medication plan specification. Key table: [https://applications.kbv.de/S_BMP_DARREICHUNGSFORM_V1.02.xhtml](https://applications.kbv.de/S_BMP_DARREICHUNGSFORM_V1.02.xhtml)
 
 The EDQM standard terminologies should be preferred, since they conform to the ISO standards for the Identification of Medicinal Products.

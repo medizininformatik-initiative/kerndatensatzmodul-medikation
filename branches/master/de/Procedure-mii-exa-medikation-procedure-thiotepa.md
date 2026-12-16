@@ -1,9 +1,5 @@
 # mii-exa-medikation-procedure-thiotepa - MII IG Medikation v2027.0.0-ballot
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **mii-exa-medikation-procedure-thiotepa**
-
 ## Beispiel Procedure: mii-exa-medikation-procedure-thiotepa
 
 -------
