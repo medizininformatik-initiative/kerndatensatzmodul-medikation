@@ -1,0 +1,959 @@
+{
+  "resourceType" : "Bundle",
+  "id" : "e7a7a341-39ed-497f-840f-d6d37bf1b893",
+  "meta" : {
+    "lastUpdated" : "2026-12-21T16:36:15.117+00:00"
+  },
+  "type" : "collection",
+  "entry" : [{
+    "fullUrl" : "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/ValueSet/fallkontext",
+    "resource" : {
+      "resourceType" : "ValueSet",
+      "meta" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "packageId",
+            "valueId" : "de.medizininformatikinitiative.kerndatensatz.medikation"
+          },
+          {
+            "url" : "version",
+            "valueString" : "2027.0.0"
+          },
+          {
+            "url" : "uri",
+            "valueUri" : "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/package-source"
+        }],
+        "profile" : ["http://hl7.org/fhir/StructureDefinition/shareablevalueset",
+        "http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-publishablevalueset",
+        "http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-computablevalueset"]
+      },
+      "text" : {
+        "status" : "generated",
+        "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\" data-fhir=\"generated\"><p class=\"res-header-id\"/><p style=\"border: black 1px dotted; background-color: #EEEEEE; padding: 8px; margin-bottom: 8px\">Expansion performed internally based on <a href=\"https://simplifier.net/resolve?scope=de.ihe-d.terminology@3.0.1&amp;canonical=http://ihe-d.de/CodeSystems/FallkontextBeiDokumentenerstellung\">codesystem Fallkontext Bei Dokumentenerstellung v2021-07-06T21:19:41 (CodeSystem)</a><span class=\"copy-text-inline\"><button data-clipboard-text=\"http://ihe-d.de/CodeSystems/FallkontextBeiDokumentenerstellung|2021-07-06T21:19:41\" title=\"Click to Copy URL\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></p><p>This value set contains 4 concepts</p><table class=\"codes\" data-fhir=\"generated\"><tr><td><b>System</b></td><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display (en)</b></td><td><b>Definition</b></td><td><b>JSON</b></td><td><b>XML</b></td></tr><tr><td><a name=\"x-http://ihe-d.de/CodeSystems/FallkontextBeiDokumentenerstellung-E100\"> </a><code>http://ihe-d.de/CodeSystems/FallkontextBeiDokumentenerstellung</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"https://simplifier.net/resolve?scope=de.ihe-d.terminology@3.0.1&amp;canonical=http://ihe-d.de/CodeSystems/FallkontextBeiDokumentenerstellung#FallkontextBeiDokumentenerstellung-E100\">E100</a></td><td>ambulanter Kontakt</td><td>Ambulanter Kontakt in beliebiger Einrichtung mit Teilnahme an der ambulanten Versorgung</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;http://ihe-d.de/CodeSystems/FallkontextBeiDokumentenerstellung&quot;, &quot;version&quot;: &quot;2021-07-06T21:19:41&quot;, &quot;code&quot;: &quot;E100&quot;, &quot;display&quot;: &quot;ambulanter Kontakt&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;http://ihe-d.de/CodeSystems/FallkontextBeiDokumentenerstellung&quot;/&gt;&lt;version value=&quot;2021-07-06T21:19:41&quot;/&gt;&lt;code value=&quot;E100&quot;/&gt;&lt;display value=&quot;ambulanter Kontakt&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-http://ihe-d.de/CodeSystems/FallkontextBeiDokumentenerstellung-E200\"> </a><code>http://ihe-d.de/CodeSystems/FallkontextBeiDokumentenerstellung</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"https://simplifier.net/resolve?scope=de.ihe-d.terminology@3.0.1&amp;canonical=http://ihe-d.de/CodeSystems/FallkontextBeiDokumentenerstellung#FallkontextBeiDokumentenerstellung-E200\">E200</a></td><td>stationärer Aufenthalt</td><td>Voll-, teil- oder nachstationäre Behandlung in einer Einrichtung mit Teilnahme an der stationären Versorgung</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;http://ihe-d.de/CodeSystems/FallkontextBeiDokumentenerstellung&quot;, &quot;version&quot;: &quot;2021-07-06T21:19:41&quot;, &quot;code&quot;: &quot;E200&quot;, &quot;display&quot;: &quot;stationärer Aufenthalt&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;http://ihe-d.de/CodeSystems/FallkontextBeiDokumentenerstellung&quot;/&gt;&lt;version value=&quot;2021-07-06T21:19:41&quot;/&gt;&lt;code value=&quot;E200&quot;/&gt;&lt;display value=&quot;stationärer Aufenthalt&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-http://ihe-d.de/CodeSystems/FallkontextBeiDokumentenerstellung-E210\"> </a><code>http://ihe-d.de/CodeSystems/FallkontextBeiDokumentenerstellung</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"https://simplifier.net/resolve?scope=de.ihe-d.terminology@3.0.1&amp;canonical=http://ihe-d.de/CodeSystems/FallkontextBeiDokumentenerstellung#FallkontextBeiDokumentenerstellung-E210\">E210</a></td><td>stationäre Aufnahme</td><td>Aufnahme zur voll-, teil- oder nachstationären Behandlung in eine Einrichtung mit Teilnahme an der stationären Versorgung</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;http://ihe-d.de/CodeSystems/FallkontextBeiDokumentenerstellung&quot;, &quot;version&quot;: &quot;2021-07-06T21:19:41&quot;, &quot;code&quot;: &quot;E210&quot;, &quot;display&quot;: &quot;stationäre Aufnahme&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;http://ihe-d.de/CodeSystems/FallkontextBeiDokumentenerstellung&quot;/&gt;&lt;version value=&quot;2021-07-06T21:19:41&quot;/&gt;&lt;code value=&quot;E210&quot;/&gt;&lt;display value=&quot;stationäre Aufnahme&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-http://ihe-d.de/CodeSystems/FallkontextBeiDokumentenerstellung-E230\"> </a><code>http://ihe-d.de/CodeSystems/FallkontextBeiDokumentenerstellung</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"https://simplifier.net/resolve?scope=de.ihe-d.terminology@3.0.1&amp;canonical=http://ihe-d.de/CodeSystems/FallkontextBeiDokumentenerstellung#FallkontextBeiDokumentenerstellung-E230\">E230</a></td><td>stationäre Entlassung</td><td>Entlassung nach voll-, teil- oder nachstationärer Behandlung aus einer Einrichtung mit Teilnahme an der stationären Versorgung</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;http://ihe-d.de/CodeSystems/FallkontextBeiDokumentenerstellung&quot;, &quot;version&quot;: &quot;2021-07-06T21:19:41&quot;, &quot;code&quot;: &quot;E230&quot;, &quot;display&quot;: &quot;stationäre Entlassung&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;http://ihe-d.de/CodeSystems/FallkontextBeiDokumentenerstellung&quot;/&gt;&lt;version value=&quot;2021-07-06T21:19:41&quot;/&gt;&lt;code value=&quot;E230&quot;/&gt;&lt;display value=&quot;stationäre Entlassung&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr></table></div>"
+      },
+      "url" : "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/ValueSet/fallkontext",
+      "version" : "2027.0.0",
+      "name" : "MII_VS_Medikation_Fallkontext",
+      "title" : "MII VS Medikation Fallkontext",
+      "status" : "active",
+      "experimental" : false,
+      "date" : "2024-11-14",
+      "jurisdiction" : [{
+        "coding" : [{
+          "system" : "urn:iso:std:iso:3166",
+          "code" : "DE",
+          "display" : "Germany"
+        }]
+      }],
+      "approvalDate" : "2026-12-08",
+      "effectivePeriod" : {
+        "start" : "2027"
+      },
+      "expansion" : {
+        "identifier" : "urn:uuid:331c1828-238d-45ee-a9a4-1ea3404a8980",
+        "timestamp" : "2026-12-21T16:38:33+00:00",
+        "total" : 4,
+        "offset" : 0,
+        "parameter" : [{
+          "name" : "displayLanguage",
+          "valueCode" : "en"
+        },
+        {
+          "name" : "count",
+          "valueInteger" : 1000
+        },
+        {
+          "name" : "offset",
+          "valueInteger" : 0
+        },
+        {
+          "name" : "excludeNested",
+          "valueBoolean" : false
+        },
+        {
+          "name" : "system-version",
+          "valueUri" : "http://ihe-d.de/CodeSystems/FallkontextBeiDokumentenerstellung|2021-07-06T21:19:41"
+        },
+        {
+          "name" : "used-codesystem",
+          "valueUri" : "http://ihe-d.de/CodeSystems/FallkontextBeiDokumentenerstellung|2021-07-06T21:19:41"
+        }],
+        "contains" : [{
+          "system" : "http://ihe-d.de/CodeSystems/FallkontextBeiDokumentenerstellung",
+          "code" : "E100",
+          "display" : "ambulanter Kontakt"
+        },
+        {
+          "system" : "http://ihe-d.de/CodeSystems/FallkontextBeiDokumentenerstellung",
+          "code" : "E200",
+          "display" : "stationärer Aufenthalt"
+        },
+        {
+          "system" : "http://ihe-d.de/CodeSystems/FallkontextBeiDokumentenerstellung",
+          "code" : "E210",
+          "display" : "stationäre Aufnahme"
+        },
+        {
+          "system" : "http://ihe-d.de/CodeSystems/FallkontextBeiDokumentenerstellung",
+          "code" : "E230",
+          "display" : "stationäre Entlassung"
+        }]
+      }
+    }
+  },
+  {
+    "fullUrl" : "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/ValueSet/fallkontext",
+    "resource" : {
+      "resourceType" : "ValueSet",
+      "meta" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "packageId",
+            "valueId" : "de.medizininformatikinitiative.kerndatensatz.medikation"
+          },
+          {
+            "url" : "version",
+            "valueString" : "2027.0.0"
+          },
+          {
+            "url" : "uri",
+            "valueUri" : "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/package-source"
+        }],
+        "profile" : ["http://hl7.org/fhir/StructureDefinition/shareablevalueset",
+        "http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-publishablevalueset",
+        "http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-computablevalueset"]
+      },
+      "text" : {
+        "status" : "generated",
+        "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\" data-fhir=\"generated\"><p class=\"res-header-id\"/><p style=\"border: black 1px dotted; background-color: #EEEEEE; padding: 8px; margin-bottom: 8px\">Expansion performed internally based on <a href=\"https://simplifier.net/resolve?scope=de.ihe-d.terminology@3.0.1&amp;canonical=http://ihe-d.de/CodeSystems/FallkontextBeiDokumentenerstellung\">codesystem Fallkontext Bei Dokumentenerstellung v2021-07-06T21:19:41 (CodeSystem)</a><span class=\"copy-text-inline\"><button data-clipboard-text=\"http://ihe-d.de/CodeSystems/FallkontextBeiDokumentenerstellung|2021-07-06T21:19:41\" title=\"Click to Copy URL\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></p><p>This value set contains 4 concepts</p><table class=\"codes\" data-fhir=\"generated\"><tr><td><b>System</b></td><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display (en)</b></td><td><b>Definition</b></td><td><b>JSON</b></td><td><b>XML</b></td></tr><tr><td><a name=\"x-http://ihe-d.de/CodeSystems/FallkontextBeiDokumentenerstellung-E100\"> </a><code>http://ihe-d.de/CodeSystems/FallkontextBeiDokumentenerstellung</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"https://simplifier.net/resolve?scope=de.ihe-d.terminology@3.0.1&amp;canonical=http://ihe-d.de/CodeSystems/FallkontextBeiDokumentenerstellung#FallkontextBeiDokumentenerstellung-E100\">E100</a></td><td>ambulanter Kontakt</td><td>Ambulanter Kontakt in beliebiger Einrichtung mit Teilnahme an der ambulanten Versorgung</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;http://ihe-d.de/CodeSystems/FallkontextBeiDokumentenerstellung&quot;, &quot;version&quot;: &quot;2021-07-06T21:19:41&quot;, &quot;code&quot;: &quot;E100&quot;, &quot;display&quot;: &quot;ambulanter Kontakt&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;http://ihe-d.de/CodeSystems/FallkontextBeiDokumentenerstellung&quot;/&gt;&lt;version value=&quot;2021-07-06T21:19:41&quot;/&gt;&lt;code value=&quot;E100&quot;/&gt;&lt;display value=&quot;ambulanter Kontakt&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-http://ihe-d.de/CodeSystems/FallkontextBeiDokumentenerstellung-E200\"> </a><code>http://ihe-d.de/CodeSystems/FallkontextBeiDokumentenerstellung</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"https://simplifier.net/resolve?scope=de.ihe-d.terminology@3.0.1&amp;canonical=http://ihe-d.de/CodeSystems/FallkontextBeiDokumentenerstellung#FallkontextBeiDokumentenerstellung-E200\">E200</a></td><td>stationärer Aufenthalt</td><td>Voll-, teil- oder nachstationäre Behandlung in einer Einrichtung mit Teilnahme an der stationären Versorgung</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;http://ihe-d.de/CodeSystems/FallkontextBeiDokumentenerstellung&quot;, &quot;version&quot;: &quot;2021-07-06T21:19:41&quot;, &quot;code&quot;: &quot;E200&quot;, &quot;display&quot;: &quot;stationärer Aufenthalt&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;http://ihe-d.de/CodeSystems/FallkontextBeiDokumentenerstellung&quot;/&gt;&lt;version value=&quot;2021-07-06T21:19:41&quot;/&gt;&lt;code value=&quot;E200&quot;/&gt;&lt;display value=&quot;stationärer Aufenthalt&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-http://ihe-d.de/CodeSystems/FallkontextBeiDokumentenerstellung-E210\"> </a><code>http://ihe-d.de/CodeSystems/FallkontextBeiDokumentenerstellung</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"https://simplifier.net/resolve?scope=de.ihe-d.terminology@3.0.1&amp;canonical=http://ihe-d.de/CodeSystems/FallkontextBeiDokumentenerstellung#FallkontextBeiDokumentenerstellung-E210\">E210</a></td><td>stationäre Aufnahme</td><td>Aufnahme zur voll-, teil- oder nachstationären Behandlung in eine Einrichtung mit Teilnahme an der stationären Versorgung</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;http://ihe-d.de/CodeSystems/FallkontextBeiDokumentenerstellung&quot;, &quot;version&quot;: &quot;2021-07-06T21:19:41&quot;, &quot;code&quot;: &quot;E210&quot;, &quot;display&quot;: &quot;stationäre Aufnahme&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;http://ihe-d.de/CodeSystems/FallkontextBeiDokumentenerstellung&quot;/&gt;&lt;version value=&quot;2021-07-06T21:19:41&quot;/&gt;&lt;code value=&quot;E210&quot;/&gt;&lt;display value=&quot;stationäre Aufnahme&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-http://ihe-d.de/CodeSystems/FallkontextBeiDokumentenerstellung-E230\"> </a><code>http://ihe-d.de/CodeSystems/FallkontextBeiDokumentenerstellung</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"https://simplifier.net/resolve?scope=de.ihe-d.terminology@3.0.1&amp;canonical=http://ihe-d.de/CodeSystems/FallkontextBeiDokumentenerstellung#FallkontextBeiDokumentenerstellung-E230\">E230</a></td><td>stationäre Entlassung</td><td>Entlassung nach voll-, teil- oder nachstationärer Behandlung aus einer Einrichtung mit Teilnahme an der stationären Versorgung</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;http://ihe-d.de/CodeSystems/FallkontextBeiDokumentenerstellung&quot;, &quot;version&quot;: &quot;2021-07-06T21:19:41&quot;, &quot;code&quot;: &quot;E230&quot;, &quot;display&quot;: &quot;stationäre Entlassung&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;http://ihe-d.de/CodeSystems/FallkontextBeiDokumentenerstellung&quot;/&gt;&lt;version value=&quot;2021-07-06T21:19:41&quot;/&gt;&lt;code value=&quot;E230&quot;/&gt;&lt;display value=&quot;stationäre Entlassung&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr></table></div>"
+      },
+      "url" : "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/ValueSet/fallkontext",
+      "version" : "2027.0.0",
+      "name" : "MII_VS_Medikation_Fallkontext",
+      "title" : "MII VS Medikation Fallkontext",
+      "status" : "active",
+      "experimental" : false,
+      "date" : "2024-11-14",
+      "jurisdiction" : [{
+        "coding" : [{
+          "system" : "urn:iso:std:iso:3166",
+          "code" : "DE",
+          "display" : "Germany"
+        }]
+      }],
+      "approvalDate" : "2026-12-08",
+      "effectivePeriod" : {
+        "start" : "2027"
+      },
+      "expansion" : {
+        "identifier" : "urn:uuid:331c1828-238d-45ee-a9a4-1ea3404a8980",
+        "timestamp" : "2026-12-21T16:38:33+00:00",
+        "total" : 4,
+        "offset" : 0,
+        "parameter" : [{
+          "name" : "displayLanguage",
+          "valueCode" : "en"
+        },
+        {
+          "name" : "count",
+          "valueInteger" : 1000
+        },
+        {
+          "name" : "offset",
+          "valueInteger" : 0
+        },
+        {
+          "name" : "excludeNested",
+          "valueBoolean" : false
+        },
+        {
+          "name" : "system-version",
+          "valueUri" : "http://ihe-d.de/CodeSystems/FallkontextBeiDokumentenerstellung|2021-07-06T21:19:41"
+        },
+        {
+          "name" : "used-codesystem",
+          "valueUri" : "http://ihe-d.de/CodeSystems/FallkontextBeiDokumentenerstellung|2021-07-06T21:19:41"
+        }],
+        "contains" : [{
+          "system" : "http://ihe-d.de/CodeSystems/FallkontextBeiDokumentenerstellung",
+          "code" : "E100",
+          "display" : "ambulanter Kontakt"
+        },
+        {
+          "system" : "http://ihe-d.de/CodeSystems/FallkontextBeiDokumentenerstellung",
+          "code" : "E200",
+          "display" : "stationärer Aufenthalt"
+        },
+        {
+          "system" : "http://ihe-d.de/CodeSystems/FallkontextBeiDokumentenerstellung",
+          "code" : "E210",
+          "display" : "stationäre Aufnahme"
+        },
+        {
+          "system" : "http://ihe-d.de/CodeSystems/FallkontextBeiDokumentenerstellung",
+          "code" : "E230",
+          "display" : "stationäre Entlassung"
+        }]
+      }
+    }
+  },
+  {
+    "fullUrl" : "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/ValueSet/fallkontext",
+    "resource" : {
+      "resourceType" : "ValueSet",
+      "meta" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "packageId",
+            "valueId" : "de.medizininformatikinitiative.kerndatensatz.medikation"
+          },
+          {
+            "url" : "version",
+            "valueString" : "2027.0.0"
+          },
+          {
+            "url" : "uri",
+            "valueUri" : "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/package-source"
+        }],
+        "profile" : ["http://hl7.org/fhir/StructureDefinition/shareablevalueset",
+        "http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-publishablevalueset",
+        "http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-computablevalueset"]
+      },
+      "text" : {
+        "status" : "generated",
+        "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\" data-fhir=\"generated\"><p class=\"res-header-id\"/><p style=\"border: black 1px dotted; background-color: #EEEEEE; padding: 8px; margin-bottom: 8px\">Expansion performed internally based on <a href=\"https://simplifier.net/resolve?scope=de.ihe-d.terminology@3.0.1&amp;canonical=http://ihe-d.de/CodeSystems/FallkontextBeiDokumentenerstellung\">codesystem Fallkontext Bei Dokumentenerstellung v2021-07-06T21:19:41 (CodeSystem)</a><span class=\"copy-text-inline\"><button data-clipboard-text=\"http://ihe-d.de/CodeSystems/FallkontextBeiDokumentenerstellung|2021-07-06T21:19:41\" title=\"Click to Copy URL\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></p><p>This value set contains 4 concepts</p><table class=\"codes\" data-fhir=\"generated\"><tr><td><b>System</b></td><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display (de)</b></td><td><b>Definition</b></td><td><b>JSON</b></td><td><b>XML</b></td></tr><tr><td><a name=\"x-http://ihe-d.de/CodeSystems/FallkontextBeiDokumentenerstellung-E100\"> </a><code>http://ihe-d.de/CodeSystems/FallkontextBeiDokumentenerstellung</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"https://simplifier.net/resolve?scope=de.ihe-d.terminology@3.0.1&amp;canonical=http://ihe-d.de/CodeSystems/FallkontextBeiDokumentenerstellung#FallkontextBeiDokumentenerstellung-E100\">E100</a></td><td/><td>Ambulanter Kontakt in beliebiger Einrichtung mit Teilnahme an der ambulanten Versorgung</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;http://ihe-d.de/CodeSystems/FallkontextBeiDokumentenerstellung&quot;, &quot;version&quot;: &quot;2021-07-06T21:19:41&quot;, &quot;code&quot;: &quot;E100&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;http://ihe-d.de/CodeSystems/FallkontextBeiDokumentenerstellung&quot;/&gt;&lt;version value=&quot;2021-07-06T21:19:41&quot;/&gt;&lt;code value=&quot;E100&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-http://ihe-d.de/CodeSystems/FallkontextBeiDokumentenerstellung-E200\"> </a><code>http://ihe-d.de/CodeSystems/FallkontextBeiDokumentenerstellung</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"https://simplifier.net/resolve?scope=de.ihe-d.terminology@3.0.1&amp;canonical=http://ihe-d.de/CodeSystems/FallkontextBeiDokumentenerstellung#FallkontextBeiDokumentenerstellung-E200\">E200</a></td><td/><td>Voll-, teil- oder nachstationäre Behandlung in einer Einrichtung mit Teilnahme an der stationären Versorgung</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;http://ihe-d.de/CodeSystems/FallkontextBeiDokumentenerstellung&quot;, &quot;version&quot;: &quot;2021-07-06T21:19:41&quot;, &quot;code&quot;: &quot;E200&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;http://ihe-d.de/CodeSystems/FallkontextBeiDokumentenerstellung&quot;/&gt;&lt;version value=&quot;2021-07-06T21:19:41&quot;/&gt;&lt;code value=&quot;E200&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-http://ihe-d.de/CodeSystems/FallkontextBeiDokumentenerstellung-E210\"> </a><code>http://ihe-d.de/CodeSystems/FallkontextBeiDokumentenerstellung</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"https://simplifier.net/resolve?scope=de.ihe-d.terminology@3.0.1&amp;canonical=http://ihe-d.de/CodeSystems/FallkontextBeiDokumentenerstellung#FallkontextBeiDokumentenerstellung-E210\">E210</a></td><td/><td>Aufnahme zur voll-, teil- oder nachstationären Behandlung in eine Einrichtung mit Teilnahme an der stationären Versorgung</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;http://ihe-d.de/CodeSystems/FallkontextBeiDokumentenerstellung&quot;, &quot;version&quot;: &quot;2021-07-06T21:19:41&quot;, &quot;code&quot;: &quot;E210&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;http://ihe-d.de/CodeSystems/FallkontextBeiDokumentenerstellung&quot;/&gt;&lt;version value=&quot;2021-07-06T21:19:41&quot;/&gt;&lt;code value=&quot;E210&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-http://ihe-d.de/CodeSystems/FallkontextBeiDokumentenerstellung-E230\"> </a><code>http://ihe-d.de/CodeSystems/FallkontextBeiDokumentenerstellung</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"https://simplifier.net/resolve?scope=de.ihe-d.terminology@3.0.1&amp;canonical=http://ihe-d.de/CodeSystems/FallkontextBeiDokumentenerstellung#FallkontextBeiDokumentenerstellung-E230\">E230</a></td><td/><td>Entlassung nach voll-, teil- oder nachstationärer Behandlung aus einer Einrichtung mit Teilnahme an der stationären Versorgung</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;http://ihe-d.de/CodeSystems/FallkontextBeiDokumentenerstellung&quot;, &quot;version&quot;: &quot;2021-07-06T21:19:41&quot;, &quot;code&quot;: &quot;E230&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;http://ihe-d.de/CodeSystems/FallkontextBeiDokumentenerstellung&quot;/&gt;&lt;version value=&quot;2021-07-06T21:19:41&quot;/&gt;&lt;code value=&quot;E230&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr></table></div>"
+      },
+      "url" : "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/ValueSet/fallkontext",
+      "version" : "2027.0.0",
+      "name" : "MII_VS_Medikation_Fallkontext",
+      "title" : "MII VS Medikation Fallkontext",
+      "status" : "active",
+      "experimental" : false,
+      "date" : "2024-11-14",
+      "jurisdiction" : [{
+        "coding" : [{
+          "system" : "urn:iso:std:iso:3166",
+          "code" : "DE",
+          "display" : "Germany"
+        }]
+      }],
+      "approvalDate" : "2026-12-08",
+      "effectivePeriod" : {
+        "start" : "2027"
+      },
+      "expansion" : {
+        "identifier" : "urn:uuid:fe261bac-3609-4054-86a1-4b73d6d2ff5c",
+        "timestamp" : "2026-12-21T16:38:33+00:00",
+        "total" : 4,
+        "offset" : 0,
+        "parameter" : [{
+          "name" : "displayLanguage",
+          "valueCode" : "de"
+        },
+        {
+          "name" : "count",
+          "valueInteger" : 1000
+        },
+        {
+          "name" : "offset",
+          "valueInteger" : 0
+        },
+        {
+          "name" : "excludeNested",
+          "valueBoolean" : false
+        },
+        {
+          "name" : "system-version",
+          "valueUri" : "http://ihe-d.de/CodeSystems/FallkontextBeiDokumentenerstellung|2021-07-06T21:19:41"
+        },
+        {
+          "name" : "used-codesystem",
+          "valueUri" : "http://ihe-d.de/CodeSystems/FallkontextBeiDokumentenerstellung|2021-07-06T21:19:41"
+        }],
+        "contains" : [{
+          "system" : "http://ihe-d.de/CodeSystems/FallkontextBeiDokumentenerstellung",
+          "code" : "E100"
+        },
+        {
+          "system" : "http://ihe-d.de/CodeSystems/FallkontextBeiDokumentenerstellung",
+          "code" : "E200"
+        },
+        {
+          "system" : "http://ihe-d.de/CodeSystems/FallkontextBeiDokumentenerstellung",
+          "code" : "E210"
+        },
+        {
+          "system" : "http://ihe-d.de/CodeSystems/FallkontextBeiDokumentenerstellung",
+          "code" : "E230"
+        }]
+      }
+    }
+  },
+  {
+    "fullUrl" : "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/ValueSet/mii-vs-medikation-pzn-sales-status-code",
+    "resource" : {
+      "resourceType" : "ValueSet",
+      "meta" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "packageId",
+            "valueId" : "de.medizininformatikinitiative.kerndatensatz.medikation"
+          },
+          {
+            "url" : "version",
+            "valueString" : "2027.0.0"
+          },
+          {
+            "url" : "uri",
+            "valueUri" : "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/package-source"
+        }],
+        "profile" : ["http://hl7.org/fhir/StructureDefinition/shareablevalueset",
+        "http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-publishablevalueset",
+        "http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-computablevalueset"]
+      },
+      "text" : {
+        "status" : "generated",
+        "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\" data-fhir=\"generated\"><p class=\"res-header-id\"/><p style=\"border: black 1px dotted; background-color: #EEEEEE; padding: 8px; margin-bottom: 8px\">Expansion performed internally based on <a href=\"CodeSystem-mii-cs-medikation-pzn-sales-status-code.html\">codesystem MII CS Medikation PZN Sales Status Codes v2027.0.0 (CodeSystem)</a><span class=\"copy-text-inline\"><button data-clipboard-text=\"https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/mii-cs-medikation-pzn-sales-status-code|2027.0.0\" title=\"Click to Copy URL\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></p><p>This value set contains 5 concepts</p><table class=\"codes\" data-fhir=\"generated\"><tr><td><b>System</b></td><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display (en)</b></td><td><b>Definition</b></td><td><b>JSON</b></td><td><b>XML</b></td></tr><tr><td><a name=\"x-https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/mii-cs-medikation-pzn-sales-status-code-D\"> </a><code>https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/mii-cs-medikation-pzn-sales-status-code</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-mii-cs-medikation-pzn-sales-status-code.html#mii-cs-medikation-pzn-sales-status-code-D\">D</a></td><td>Wegfall</td><td>Verkehrsfähigkeit ist erloschen</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/mii-cs-medikation-pzn-sales-status-code&quot;, &quot;version&quot;: &quot;2027.0.0&quot;, &quot;code&quot;: &quot;D&quot;, &quot;display&quot;: &quot;Wegfall&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/mii-cs-medikation-pzn-sales-status-code&quot;/&gt;&lt;version value=&quot;2027.0.0&quot;/&gt;&lt;code value=&quot;D&quot;/&gt;&lt;display value=&quot;Wegfall&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/mii-cs-medikation-pzn-sales-status-code-F\"> </a><code>https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/mii-cs-medikation-pzn-sales-status-code</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-mii-cs-medikation-pzn-sales-status-code.html#mii-cs-medikation-pzn-sales-status-code-F\">F</a></td><td>Außer Vertrieb</td><td>Lagerware darf abverkauft werden, sofern der 'Verkehrsfähigkeitsstatus' dies zulässt</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/mii-cs-medikation-pzn-sales-status-code&quot;, &quot;version&quot;: &quot;2027.0.0&quot;, &quot;code&quot;: &quot;F&quot;, &quot;display&quot;: &quot;Außer Vertrieb&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/mii-cs-medikation-pzn-sales-status-code&quot;/&gt;&lt;version value=&quot;2027.0.0&quot;/&gt;&lt;code value=&quot;F&quot;/&gt;&lt;display value=&quot;Außer Vertrieb&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/mii-cs-medikation-pzn-sales-status-code-N\"> </a><code>https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/mii-cs-medikation-pzn-sales-status-code</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-mii-cs-medikation-pzn-sales-status-code.html#mii-cs-medikation-pzn-sales-status-code-N\">N</a></td><td>Im Vertrieb</td><td>Ein Artikel mit Status im Vertrieb ist im Markt erhältlich und wird vom Anbieter vertrieben</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/mii-cs-medikation-pzn-sales-status-code&quot;, &quot;version&quot;: &quot;2027.0.0&quot;, &quot;code&quot;: &quot;N&quot;, &quot;display&quot;: &quot;Im Vertrieb&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/mii-cs-medikation-pzn-sales-status-code&quot;/&gt;&lt;version value=&quot;2027.0.0&quot;/&gt;&lt;code value=&quot;N&quot;/&gt;&lt;display value=&quot;Im Vertrieb&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/mii-cs-medikation-pzn-sales-status-code-R\"> </a><code>https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/mii-cs-medikation-pzn-sales-status-code</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-mii-cs-medikation-pzn-sales-status-code.html#mii-cs-medikation-pzn-sales-status-code-R\">R</a></td><td>Rückruf</td><td>Ein Artikel, der zurückgerufen wurde darf nicht mehr abgegeben werden</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/mii-cs-medikation-pzn-sales-status-code&quot;, &quot;version&quot;: &quot;2027.0.0&quot;, &quot;code&quot;: &quot;R&quot;, &quot;display&quot;: &quot;Rückruf&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/mii-cs-medikation-pzn-sales-status-code&quot;/&gt;&lt;version value=&quot;2027.0.0&quot;/&gt;&lt;code value=&quot;R&quot;/&gt;&lt;display value=&quot;Rückruf&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/mii-cs-medikation-pzn-sales-status-code-Z\"> </a><code>https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/mii-cs-medikation-pzn-sales-status-code</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-mii-cs-medikation-pzn-sales-status-code.html#mii-cs-medikation-pzn-sales-status-code-Z\">Z</a></td><td>Zurückgezogen</td><td>Ein Artikel, der zurückgezogen wurde darf nicht mehr abgegeben werden</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/mii-cs-medikation-pzn-sales-status-code&quot;, &quot;version&quot;: &quot;2027.0.0&quot;, &quot;code&quot;: &quot;Z&quot;, &quot;display&quot;: &quot;Zurückgezogen&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/mii-cs-medikation-pzn-sales-status-code&quot;/&gt;&lt;version value=&quot;2027.0.0&quot;/&gt;&lt;code value=&quot;Z&quot;/&gt;&lt;display value=&quot;Zurückgezogen&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr></table></div>"
+      },
+      "url" : "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/ValueSet/mii-vs-medikation-pzn-sales-status-code",
+      "version" : "2027.0.0",
+      "name" : "MII_VS_Medikation_PZN_Sales_Status_Codes",
+      "title" : "MII VS Medikation PZN Sales Status Codes",
+      "status" : "active",
+      "experimental" : false,
+      "date" : "2026-09-09",
+      "jurisdiction" : [{
+        "coding" : [{
+          "system" : "urn:iso:std:iso:3166",
+          "code" : "DE",
+          "display" : "Germany"
+        }]
+      }],
+      "approvalDate" : "2026-12-08",
+      "effectivePeriod" : {
+        "start" : "2027"
+      },
+      "expansion" : {
+        "identifier" : "urn:uuid:e1bc1aa1-469e-447f-9657-0adb4bc74010",
+        "timestamp" : "2026-12-21T16:38:33+00:00",
+        "total" : 5,
+        "offset" : 0,
+        "parameter" : [{
+          "name" : "displayLanguage",
+          "valueCode" : "en"
+        },
+        {
+          "name" : "count",
+          "valueInteger" : 1000
+        },
+        {
+          "name" : "offset",
+          "valueInteger" : 0
+        },
+        {
+          "name" : "excludeNested",
+          "valueBoolean" : false
+        },
+        {
+          "name" : "system-version",
+          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/mii-cs-medikation-pzn-sales-status-code|2027.0.0"
+        },
+        {
+          "name" : "used-codesystem",
+          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/mii-cs-medikation-pzn-sales-status-code|2027.0.0"
+        }],
+        "contains" : [{
+          "system" : "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/mii-cs-medikation-pzn-sales-status-code",
+          "code" : "D",
+          "display" : "Wegfall"
+        },
+        {
+          "system" : "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/mii-cs-medikation-pzn-sales-status-code",
+          "code" : "F",
+          "display" : "Außer Vertrieb"
+        },
+        {
+          "system" : "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/mii-cs-medikation-pzn-sales-status-code",
+          "code" : "N",
+          "display" : "Im Vertrieb"
+        },
+        {
+          "system" : "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/mii-cs-medikation-pzn-sales-status-code",
+          "code" : "R",
+          "display" : "Rückruf"
+        },
+        {
+          "system" : "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/mii-cs-medikation-pzn-sales-status-code",
+          "code" : "Z",
+          "display" : "Zurückgezogen"
+        }]
+      }
+    }
+  },
+  {
+    "fullUrl" : "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/ValueSet/mii-vs-medikation-pzn-sales-status-code",
+    "resource" : {
+      "resourceType" : "ValueSet",
+      "meta" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "packageId",
+            "valueId" : "de.medizininformatikinitiative.kerndatensatz.medikation"
+          },
+          {
+            "url" : "version",
+            "valueString" : "2027.0.0"
+          },
+          {
+            "url" : "uri",
+            "valueUri" : "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/package-source"
+        }],
+        "profile" : ["http://hl7.org/fhir/StructureDefinition/shareablevalueset",
+        "http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-publishablevalueset",
+        "http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-computablevalueset"]
+      },
+      "text" : {
+        "status" : "generated",
+        "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\" data-fhir=\"generated\"><p class=\"res-header-id\"/><p style=\"border: black 1px dotted; background-color: #EEEEEE; padding: 8px; margin-bottom: 8px\">Expansion performed internally based on <a href=\"CodeSystem-mii-cs-medikation-pzn-sales-status-code.html\">codesystem MII CS Medikation PZN Sales Status Codes v2027.0.0 (CodeSystem)</a><span class=\"copy-text-inline\"><button data-clipboard-text=\"https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/mii-cs-medikation-pzn-sales-status-code|2027.0.0\" title=\"Click to Copy URL\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></p><p>This value set contains 5 concepts</p><table class=\"codes\" data-fhir=\"generated\"><tr><td><b>System</b></td><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display (en)</b></td><td><b>Definition</b></td><td><b>JSON</b></td><td><b>XML</b></td></tr><tr><td><a name=\"x-https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/mii-cs-medikation-pzn-sales-status-code-D\"> </a><code>https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/mii-cs-medikation-pzn-sales-status-code</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-mii-cs-medikation-pzn-sales-status-code.html#mii-cs-medikation-pzn-sales-status-code-D\">D</a></td><td>Wegfall</td><td>Verkehrsfähigkeit ist erloschen</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/mii-cs-medikation-pzn-sales-status-code&quot;, &quot;version&quot;: &quot;2027.0.0&quot;, &quot;code&quot;: &quot;D&quot;, &quot;display&quot;: &quot;Wegfall&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/mii-cs-medikation-pzn-sales-status-code&quot;/&gt;&lt;version value=&quot;2027.0.0&quot;/&gt;&lt;code value=&quot;D&quot;/&gt;&lt;display value=&quot;Wegfall&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/mii-cs-medikation-pzn-sales-status-code-F\"> </a><code>https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/mii-cs-medikation-pzn-sales-status-code</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-mii-cs-medikation-pzn-sales-status-code.html#mii-cs-medikation-pzn-sales-status-code-F\">F</a></td><td>Außer Vertrieb</td><td>Lagerware darf abverkauft werden, sofern der 'Verkehrsfähigkeitsstatus' dies zulässt</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/mii-cs-medikation-pzn-sales-status-code&quot;, &quot;version&quot;: &quot;2027.0.0&quot;, &quot;code&quot;: &quot;F&quot;, &quot;display&quot;: &quot;Außer Vertrieb&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/mii-cs-medikation-pzn-sales-status-code&quot;/&gt;&lt;version value=&quot;2027.0.0&quot;/&gt;&lt;code value=&quot;F&quot;/&gt;&lt;display value=&quot;Außer Vertrieb&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/mii-cs-medikation-pzn-sales-status-code-N\"> </a><code>https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/mii-cs-medikation-pzn-sales-status-code</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-mii-cs-medikation-pzn-sales-status-code.html#mii-cs-medikation-pzn-sales-status-code-N\">N</a></td><td>Im Vertrieb</td><td>Ein Artikel mit Status im Vertrieb ist im Markt erhältlich und wird vom Anbieter vertrieben</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/mii-cs-medikation-pzn-sales-status-code&quot;, &quot;version&quot;: &quot;2027.0.0&quot;, &quot;code&quot;: &quot;N&quot;, &quot;display&quot;: &quot;Im Vertrieb&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/mii-cs-medikation-pzn-sales-status-code&quot;/&gt;&lt;version value=&quot;2027.0.0&quot;/&gt;&lt;code value=&quot;N&quot;/&gt;&lt;display value=&quot;Im Vertrieb&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/mii-cs-medikation-pzn-sales-status-code-R\"> </a><code>https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/mii-cs-medikation-pzn-sales-status-code</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-mii-cs-medikation-pzn-sales-status-code.html#mii-cs-medikation-pzn-sales-status-code-R\">R</a></td><td>Rückruf</td><td>Ein Artikel, der zurückgerufen wurde darf nicht mehr abgegeben werden</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/mii-cs-medikation-pzn-sales-status-code&quot;, &quot;version&quot;: &quot;2027.0.0&quot;, &quot;code&quot;: &quot;R&quot;, &quot;display&quot;: &quot;Rückruf&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/mii-cs-medikation-pzn-sales-status-code&quot;/&gt;&lt;version value=&quot;2027.0.0&quot;/&gt;&lt;code value=&quot;R&quot;/&gt;&lt;display value=&quot;Rückruf&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/mii-cs-medikation-pzn-sales-status-code-Z\"> </a><code>https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/mii-cs-medikation-pzn-sales-status-code</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-mii-cs-medikation-pzn-sales-status-code.html#mii-cs-medikation-pzn-sales-status-code-Z\">Z</a></td><td>Zurückgezogen</td><td>Ein Artikel, der zurückgezogen wurde darf nicht mehr abgegeben werden</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/mii-cs-medikation-pzn-sales-status-code&quot;, &quot;version&quot;: &quot;2027.0.0&quot;, &quot;code&quot;: &quot;Z&quot;, &quot;display&quot;: &quot;Zurückgezogen&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/mii-cs-medikation-pzn-sales-status-code&quot;/&gt;&lt;version value=&quot;2027.0.0&quot;/&gt;&lt;code value=&quot;Z&quot;/&gt;&lt;display value=&quot;Zurückgezogen&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr></table></div>"
+      },
+      "url" : "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/ValueSet/mii-vs-medikation-pzn-sales-status-code",
+      "version" : "2027.0.0",
+      "name" : "MII_VS_Medikation_PZN_Sales_Status_Codes",
+      "title" : "MII VS Medikation PZN Sales Status Codes",
+      "status" : "active",
+      "experimental" : false,
+      "date" : "2026-09-09",
+      "jurisdiction" : [{
+        "coding" : [{
+          "system" : "urn:iso:std:iso:3166",
+          "code" : "DE",
+          "display" : "Germany"
+        }]
+      }],
+      "approvalDate" : "2026-12-08",
+      "effectivePeriod" : {
+        "start" : "2027"
+      },
+      "expansion" : {
+        "identifier" : "urn:uuid:e1bc1aa1-469e-447f-9657-0adb4bc74010",
+        "timestamp" : "2026-12-21T16:38:33+00:00",
+        "total" : 5,
+        "offset" : 0,
+        "parameter" : [{
+          "name" : "displayLanguage",
+          "valueCode" : "en"
+        },
+        {
+          "name" : "count",
+          "valueInteger" : 1000
+        },
+        {
+          "name" : "offset",
+          "valueInteger" : 0
+        },
+        {
+          "name" : "excludeNested",
+          "valueBoolean" : false
+        },
+        {
+          "name" : "system-version",
+          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/mii-cs-medikation-pzn-sales-status-code|2027.0.0"
+        },
+        {
+          "name" : "used-codesystem",
+          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/mii-cs-medikation-pzn-sales-status-code|2027.0.0"
+        }],
+        "contains" : [{
+          "system" : "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/mii-cs-medikation-pzn-sales-status-code",
+          "code" : "D",
+          "display" : "Wegfall"
+        },
+        {
+          "system" : "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/mii-cs-medikation-pzn-sales-status-code",
+          "code" : "F",
+          "display" : "Außer Vertrieb"
+        },
+        {
+          "system" : "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/mii-cs-medikation-pzn-sales-status-code",
+          "code" : "N",
+          "display" : "Im Vertrieb"
+        },
+        {
+          "system" : "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/mii-cs-medikation-pzn-sales-status-code",
+          "code" : "R",
+          "display" : "Rückruf"
+        },
+        {
+          "system" : "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/mii-cs-medikation-pzn-sales-status-code",
+          "code" : "Z",
+          "display" : "Zurückgezogen"
+        }]
+      }
+    }
+  },
+  {
+    "fullUrl" : "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/ValueSet/mii-vs-medikation-pzn-sales-status-code",
+    "resource" : {
+      "resourceType" : "ValueSet",
+      "meta" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "packageId",
+            "valueId" : "de.medizininformatikinitiative.kerndatensatz.medikation"
+          },
+          {
+            "url" : "version",
+            "valueString" : "2027.0.0"
+          },
+          {
+            "url" : "uri",
+            "valueUri" : "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/package-source"
+        }],
+        "profile" : ["http://hl7.org/fhir/StructureDefinition/shareablevalueset",
+        "http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-publishablevalueset",
+        "http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-computablevalueset"]
+      },
+      "text" : {
+        "status" : "generated",
+        "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\" data-fhir=\"generated\"><p class=\"res-header-id\"/><p style=\"border: black 1px dotted; background-color: #EEEEEE; padding: 8px; margin-bottom: 8px\">Expansion performed internally based on <a href=\"CodeSystem-mii-cs-medikation-pzn-sales-status-code.html\">codesystem MII CS Medikation PZN Sales Status Codes v2027.0.0 (CodeSystem)</a><span class=\"copy-text-inline\"><button data-clipboard-text=\"https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/mii-cs-medikation-pzn-sales-status-code|2027.0.0\" title=\"Click to Copy URL\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></p><p>This value set contains 5 concepts</p><table class=\"codes\" data-fhir=\"generated\"><tr><td><b>System</b></td><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display (de)</b></td><td><b>Definition</b></td><td><b>JSON</b></td><td><b>XML</b></td></tr><tr><td><a name=\"x-https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/mii-cs-medikation-pzn-sales-status-code-D\"> </a><code>https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/mii-cs-medikation-pzn-sales-status-code</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-mii-cs-medikation-pzn-sales-status-code.html#mii-cs-medikation-pzn-sales-status-code-D\">D</a></td><td/><td>Verkehrsfähigkeit ist erloschen</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/mii-cs-medikation-pzn-sales-status-code&quot;, &quot;version&quot;: &quot;2027.0.0&quot;, &quot;code&quot;: &quot;D&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/mii-cs-medikation-pzn-sales-status-code&quot;/&gt;&lt;version value=&quot;2027.0.0&quot;/&gt;&lt;code value=&quot;D&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/mii-cs-medikation-pzn-sales-status-code-F\"> </a><code>https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/mii-cs-medikation-pzn-sales-status-code</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-mii-cs-medikation-pzn-sales-status-code.html#mii-cs-medikation-pzn-sales-status-code-F\">F</a></td><td/><td>Lagerware darf abverkauft werden, sofern der 'Verkehrsfähigkeitsstatus' dies zulässt</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/mii-cs-medikation-pzn-sales-status-code&quot;, &quot;version&quot;: &quot;2027.0.0&quot;, &quot;code&quot;: &quot;F&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/mii-cs-medikation-pzn-sales-status-code&quot;/&gt;&lt;version value=&quot;2027.0.0&quot;/&gt;&lt;code value=&quot;F&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/mii-cs-medikation-pzn-sales-status-code-N\"> </a><code>https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/mii-cs-medikation-pzn-sales-status-code</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-mii-cs-medikation-pzn-sales-status-code.html#mii-cs-medikation-pzn-sales-status-code-N\">N</a></td><td/><td>Ein Artikel mit Status im Vertrieb ist im Markt erhältlich und wird vom Anbieter vertrieben</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/mii-cs-medikation-pzn-sales-status-code&quot;, &quot;version&quot;: &quot;2027.0.0&quot;, &quot;code&quot;: &quot;N&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/mii-cs-medikation-pzn-sales-status-code&quot;/&gt;&lt;version value=&quot;2027.0.0&quot;/&gt;&lt;code value=&quot;N&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/mii-cs-medikation-pzn-sales-status-code-R\"> </a><code>https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/mii-cs-medikation-pzn-sales-status-code</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-mii-cs-medikation-pzn-sales-status-code.html#mii-cs-medikation-pzn-sales-status-code-R\">R</a></td><td/><td>Ein Artikel, der zurückgerufen wurde darf nicht mehr abgegeben werden</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/mii-cs-medikation-pzn-sales-status-code&quot;, &quot;version&quot;: &quot;2027.0.0&quot;, &quot;code&quot;: &quot;R&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/mii-cs-medikation-pzn-sales-status-code&quot;/&gt;&lt;version value=&quot;2027.0.0&quot;/&gt;&lt;code value=&quot;R&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/mii-cs-medikation-pzn-sales-status-code-Z\"> </a><code>https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/mii-cs-medikation-pzn-sales-status-code</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-mii-cs-medikation-pzn-sales-status-code.html#mii-cs-medikation-pzn-sales-status-code-Z\">Z</a></td><td/><td>Ein Artikel, der zurückgezogen wurde darf nicht mehr abgegeben werden</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/mii-cs-medikation-pzn-sales-status-code&quot;, &quot;version&quot;: &quot;2027.0.0&quot;, &quot;code&quot;: &quot;Z&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/mii-cs-medikation-pzn-sales-status-code&quot;/&gt;&lt;version value=&quot;2027.0.0&quot;/&gt;&lt;code value=&quot;Z&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr></table></div>"
+      },
+      "url" : "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/ValueSet/mii-vs-medikation-pzn-sales-status-code",
+      "version" : "2027.0.0",
+      "name" : "MII_VS_Medikation_PZN_Sales_Status_Codes",
+      "title" : "MII VS Medikation PZN Sales Status Codes",
+      "status" : "active",
+      "experimental" : false,
+      "date" : "2026-09-09",
+      "jurisdiction" : [{
+        "coding" : [{
+          "system" : "urn:iso:std:iso:3166",
+          "code" : "DE",
+          "display" : "Germany"
+        }]
+      }],
+      "approvalDate" : "2026-12-08",
+      "effectivePeriod" : {
+        "start" : "2027"
+      },
+      "expansion" : {
+        "identifier" : "urn:uuid:3daa4aba-56e1-40b7-829d-8402c35fcd6f",
+        "timestamp" : "2026-12-21T16:38:33+00:00",
+        "total" : 5,
+        "offset" : 0,
+        "parameter" : [{
+          "name" : "displayLanguage",
+          "valueCode" : "de"
+        },
+        {
+          "name" : "count",
+          "valueInteger" : 1000
+        },
+        {
+          "name" : "offset",
+          "valueInteger" : 0
+        },
+        {
+          "name" : "excludeNested",
+          "valueBoolean" : false
+        },
+        {
+          "name" : "system-version",
+          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/mii-cs-medikation-pzn-sales-status-code|2027.0.0"
+        },
+        {
+          "name" : "used-codesystem",
+          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/mii-cs-medikation-pzn-sales-status-code|2027.0.0"
+        }],
+        "contains" : [{
+          "system" : "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/mii-cs-medikation-pzn-sales-status-code",
+          "code" : "D"
+        },
+        {
+          "system" : "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/mii-cs-medikation-pzn-sales-status-code",
+          "code" : "F"
+        },
+        {
+          "system" : "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/mii-cs-medikation-pzn-sales-status-code",
+          "code" : "N"
+        },
+        {
+          "system" : "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/mii-cs-medikation-pzn-sales-status-code",
+          "code" : "R"
+        },
+        {
+          "system" : "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/mii-cs-medikation-pzn-sales-status-code",
+          "code" : "Z"
+        }]
+      }
+    }
+  },
+  {
+    "fullUrl" : "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/ValueSet/wirkstofftyp",
+    "resource" : {
+      "resourceType" : "ValueSet",
+      "meta" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "packageId",
+            "valueId" : "de.medizininformatikinitiative.kerndatensatz.medikation"
+          },
+          {
+            "url" : "version",
+            "valueString" : "2027.0.0"
+          },
+          {
+            "url" : "uri",
+            "valueUri" : "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/package-source"
+        }],
+        "profile" : ["http://hl7.org/fhir/StructureDefinition/shareablevalueset",
+        "http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-publishablevalueset",
+        "http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-computablevalueset"]
+      },
+      "text" : {
+        "status" : "generated",
+        "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\" data-fhir=\"generated\"><p class=\"res-header-id\"/><p style=\"border: black 1px dotted; background-color: #EEEEEE; padding: 8px; margin-bottom: 8px\">Expansion performed internally based on <a href=\"CodeSystem-mii-cs-medikation-wirkstofftyp.html\">codesystem MII CS Medikation Wirkstofftyp v2027.0.0 (CodeSystem)</a><span class=\"copy-text-inline\"><button data-clipboard-text=\"https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/wirkstofftyp|2027.0.0\" title=\"Click to Copy URL\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></p><p>This value set contains 3 concepts</p><table class=\"codes\" data-fhir=\"generated\"><tr><td><b>System</b></td><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display (en)</b></td><td><b>Definition</b></td><td><b><a href=\"https://simplifier.net/resolve?scope=de.basisprofil.r4@1.6.0&amp;canonical=http://fhir.de/ValueSet/WirkstofftypVS\">MII CM Medikation Wirkstofftyp</a></b></td><td><b>JSON</b></td><td><b>XML</b></td></tr><tr><td><a name=\"x-https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/wirkstofftyp-IN\"> </a><code>https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/wirkstofftyp</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-mii-cs-medikation-wirkstofftyp.html#mii-cs-medikation-wirkstofftyp-IN\">IN</a></td><td>ingredient</td><td>The name of the substance.</td><td><span title=\"EQUIVALENT\">~</span><a href=\"https://simplifier.net/resolve?scope=de.basisprofil.r4@1.6.0&amp;canonical=http://fhir.de/CodeSystem/WirkstofftypCS#WirkstofftypCS-IN\">IN</a></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/wirkstofftyp&quot;, &quot;version&quot;: &quot;2027.0.0&quot;, &quot;code&quot;: &quot;IN&quot;, &quot;display&quot;: &quot;ingredient&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/wirkstofftyp&quot;/&gt;&lt;version value=&quot;2027.0.0&quot;/&gt;&lt;code value=&quot;IN&quot;/&gt;&lt;display value=&quot;ingredient&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/wirkstofftyp-PIN\"> </a><code>https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/wirkstofftyp</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-mii-cs-medikation-wirkstofftyp.html#mii-cs-medikation-wirkstofftyp-PIN\">PIN</a></td><td>precise ingredient</td><td>The name of the substance expressed precisely as a salt or ester of the ingredient.</td><td><span title=\"EQUIVALENT\">~</span><a href=\"https://simplifier.net/resolve?scope=de.basisprofil.r4@1.6.0&amp;canonical=http://fhir.de/CodeSystem/WirkstofftypCS#WirkstofftypCS-PIN\">PIN</a></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/wirkstofftyp&quot;, &quot;version&quot;: &quot;2027.0.0&quot;, &quot;code&quot;: &quot;PIN&quot;, &quot;display&quot;: &quot;precise ingredient&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/wirkstofftyp&quot;/&gt;&lt;version value=&quot;2027.0.0&quot;/&gt;&lt;code value=&quot;PIN&quot;/&gt;&lt;display value=&quot;precise ingredient&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/wirkstofftyp-MIN\"> </a><code>https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/wirkstofftyp</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-mii-cs-medikation-wirkstofftyp.html#mii-cs-medikation-wirkstofftyp-MIN\">MIN</a></td><td>multiple ingredients</td><td>The name of the substances in a combination product.</td><td><span title=\"EQUIVALENT\">~</span><a href=\"https://simplifier.net/resolve?scope=de.basisprofil.r4@1.6.0&amp;canonical=http://fhir.de/CodeSystem/WirkstofftypCS#WirkstofftypCS-MIN\">MIN</a></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/wirkstofftyp&quot;, &quot;version&quot;: &quot;2027.0.0&quot;, &quot;code&quot;: &quot;MIN&quot;, &quot;display&quot;: &quot;multiple ingredients&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/wirkstofftyp&quot;/&gt;&lt;version value=&quot;2027.0.0&quot;/&gt;&lt;code value=&quot;MIN&quot;/&gt;&lt;display value=&quot;multiple ingredients&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr></table></div>"
+      },
+      "url" : "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/ValueSet/wirkstofftyp",
+      "version" : "2027.0.0",
+      "name" : "MII_VS_Medikation_Wirkstofftyp",
+      "_name" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "en-US"
+          },
+          {
+            "url" : "content",
+            "valueString" : "MII_VS_Medikation_IngredientType"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "title" : "MII VS Medikation Wirkstofftypen",
+      "_title" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "en-US"
+          },
+          {
+            "url" : "content",
+            "valueString" : "MII VS Medikation IngredientType"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "status" : "active",
+      "experimental" : false,
+      "date" : "2024-11-14",
+      "jurisdiction" : [{
+        "coding" : [{
+          "system" : "urn:iso:std:iso:3166",
+          "code" : "DE",
+          "display" : "Germany"
+        }]
+      }],
+      "approvalDate" : "2026-12-08",
+      "effectivePeriod" : {
+        "start" : "2027"
+      },
+      "expansion" : {
+        "identifier" : "urn:uuid:fe63fd0e-2f62-4f68-9282-e3aa8302bf73",
+        "timestamp" : "2026-12-21T16:38:34+00:00",
+        "total" : 3,
+        "offset" : 0,
+        "parameter" : [{
+          "name" : "displayLanguage",
+          "valueCode" : "en"
+        },
+        {
+          "name" : "count",
+          "valueInteger" : 1000
+        },
+        {
+          "name" : "offset",
+          "valueInteger" : 0
+        },
+        {
+          "name" : "excludeNested",
+          "valueBoolean" : false
+        },
+        {
+          "name" : "system-version",
+          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/wirkstofftyp|2027.0.0"
+        },
+        {
+          "name" : "used-codesystem",
+          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/wirkstofftyp|2027.0.0"
+        }],
+        "contains" : [{
+          "system" : "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/wirkstofftyp",
+          "code" : "IN",
+          "display" : "ingredient"
+        },
+        {
+          "system" : "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/wirkstofftyp",
+          "code" : "PIN",
+          "display" : "precise ingredient"
+        },
+        {
+          "system" : "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/wirkstofftyp",
+          "code" : "MIN",
+          "display" : "multiple ingredients"
+        }]
+      }
+    }
+  },
+  {
+    "fullUrl" : "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/ValueSet/wirkstofftyp",
+    "resource" : {
+      "resourceType" : "ValueSet",
+      "meta" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "packageId",
+            "valueId" : "de.medizininformatikinitiative.kerndatensatz.medikation"
+          },
+          {
+            "url" : "version",
+            "valueString" : "2027.0.0"
+          },
+          {
+            "url" : "uri",
+            "valueUri" : "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/package-source"
+        }],
+        "profile" : ["http://hl7.org/fhir/StructureDefinition/shareablevalueset",
+        "http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-publishablevalueset",
+        "http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-computablevalueset"]
+      },
+      "text" : {
+        "status" : "generated",
+        "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\" data-fhir=\"generated\"><p class=\"res-header-id\"/><p style=\"border: black 1px dotted; background-color: #EEEEEE; padding: 8px; margin-bottom: 8px\">Expansion performed internally based on <a href=\"CodeSystem-mii-cs-medikation-wirkstofftyp.html\">codesystem MII CS Medikation Wirkstofftyp v2027.0.0 (CodeSystem)</a><span class=\"copy-text-inline\"><button data-clipboard-text=\"https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/wirkstofftyp|2027.0.0\" title=\"Click to Copy URL\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></p><p>This value set contains 3 concepts</p><table class=\"codes\" data-fhir=\"generated\"><tr><td><b>System</b></td><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display (en)</b></td><td><b>Definition</b></td><td><b><a href=\"https://simplifier.net/resolve?scope=de.basisprofil.r4@1.6.0&amp;canonical=http://fhir.de/ValueSet/WirkstofftypVS\">MII CM Medikation Wirkstofftyp</a></b></td><td><b>JSON</b></td><td><b>XML</b></td></tr><tr><td><a name=\"x-https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/wirkstofftyp-IN\"> </a><code>https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/wirkstofftyp</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-mii-cs-medikation-wirkstofftyp.html#mii-cs-medikation-wirkstofftyp-IN\">IN</a></td><td>ingredient</td><td>The name of the substance.</td><td><span title=\"EQUIVALENT\">~</span><a href=\"https://simplifier.net/resolve?scope=de.basisprofil.r4@1.6.0&amp;canonical=http://fhir.de/CodeSystem/WirkstofftypCS#WirkstofftypCS-IN\">IN</a></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/wirkstofftyp&quot;, &quot;version&quot;: &quot;2027.0.0&quot;, &quot;code&quot;: &quot;IN&quot;, &quot;display&quot;: &quot;ingredient&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/wirkstofftyp&quot;/&gt;&lt;version value=&quot;2027.0.0&quot;/&gt;&lt;code value=&quot;IN&quot;/&gt;&lt;display value=&quot;ingredient&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/wirkstofftyp-PIN\"> </a><code>https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/wirkstofftyp</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-mii-cs-medikation-wirkstofftyp.html#mii-cs-medikation-wirkstofftyp-PIN\">PIN</a></td><td>precise ingredient</td><td>The name of the substance expressed precisely as a salt or ester of the ingredient.</td><td><span title=\"EQUIVALENT\">~</span><a href=\"https://simplifier.net/resolve?scope=de.basisprofil.r4@1.6.0&amp;canonical=http://fhir.de/CodeSystem/WirkstofftypCS#WirkstofftypCS-PIN\">PIN</a></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/wirkstofftyp&quot;, &quot;version&quot;: &quot;2027.0.0&quot;, &quot;code&quot;: &quot;PIN&quot;, &quot;display&quot;: &quot;precise ingredient&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/wirkstofftyp&quot;/&gt;&lt;version value=&quot;2027.0.0&quot;/&gt;&lt;code value=&quot;PIN&quot;/&gt;&lt;display value=&quot;precise ingredient&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/wirkstofftyp-MIN\"> </a><code>https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/wirkstofftyp</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-mii-cs-medikation-wirkstofftyp.html#mii-cs-medikation-wirkstofftyp-MIN\">MIN</a></td><td>multiple ingredients</td><td>The name of the substances in a combination product.</td><td><span title=\"EQUIVALENT\">~</span><a href=\"https://simplifier.net/resolve?scope=de.basisprofil.r4@1.6.0&amp;canonical=http://fhir.de/CodeSystem/WirkstofftypCS#WirkstofftypCS-MIN\">MIN</a></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/wirkstofftyp&quot;, &quot;version&quot;: &quot;2027.0.0&quot;, &quot;code&quot;: &quot;MIN&quot;, &quot;display&quot;: &quot;multiple ingredients&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/wirkstofftyp&quot;/&gt;&lt;version value=&quot;2027.0.0&quot;/&gt;&lt;code value=&quot;MIN&quot;/&gt;&lt;display value=&quot;multiple ingredients&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr></table></div>"
+      },
+      "url" : "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/ValueSet/wirkstofftyp",
+      "version" : "2027.0.0",
+      "name" : "MII_VS_Medikation_Wirkstofftyp",
+      "_name" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "en-US"
+          },
+          {
+            "url" : "content",
+            "valueString" : "MII_VS_Medikation_IngredientType"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "title" : "MII VS Medikation Wirkstofftypen",
+      "_title" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "en-US"
+          },
+          {
+            "url" : "content",
+            "valueString" : "MII VS Medikation IngredientType"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "status" : "active",
+      "experimental" : false,
+      "date" : "2024-11-14",
+      "jurisdiction" : [{
+        "coding" : [{
+          "system" : "urn:iso:std:iso:3166",
+          "code" : "DE",
+          "display" : "Germany"
+        }]
+      }],
+      "approvalDate" : "2026-12-08",
+      "effectivePeriod" : {
+        "start" : "2027"
+      },
+      "expansion" : {
+        "identifier" : "urn:uuid:fe63fd0e-2f62-4f68-9282-e3aa8302bf73",
+        "timestamp" : "2026-12-21T16:38:34+00:00",
+        "total" : 3,
+        "offset" : 0,
+        "parameter" : [{
+          "name" : "displayLanguage",
+          "valueCode" : "en"
+        },
+        {
+          "name" : "count",
+          "valueInteger" : 1000
+        },
+        {
+          "name" : "offset",
+          "valueInteger" : 0
+        },
+        {
+          "name" : "excludeNested",
+          "valueBoolean" : false
+        },
+        {
+          "name" : "system-version",
+          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/wirkstofftyp|2027.0.0"
+        },
+        {
+          "name" : "used-codesystem",
+          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/wirkstofftyp|2027.0.0"
+        }],
+        "contains" : [{
+          "system" : "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/wirkstofftyp",
+          "code" : "IN",
+          "display" : "ingredient"
+        },
+        {
+          "system" : "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/wirkstofftyp",
+          "code" : "PIN",
+          "display" : "precise ingredient"
+        },
+        {
+          "system" : "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/wirkstofftyp",
+          "code" : "MIN",
+          "display" : "multiple ingredients"
+        }]
+      }
+    }
+  },
+  {
+    "fullUrl" : "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/ValueSet/wirkstofftyp",
+    "resource" : {
+      "resourceType" : "ValueSet",
+      "meta" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "packageId",
+            "valueId" : "de.medizininformatikinitiative.kerndatensatz.medikation"
+          },
+          {
+            "url" : "version",
+            "valueString" : "2027.0.0"
+          },
+          {
+            "url" : "uri",
+            "valueUri" : "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/package-source"
+        }],
+        "profile" : ["http://hl7.org/fhir/StructureDefinition/shareablevalueset",
+        "http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-publishablevalueset",
+        "http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-computablevalueset"]
+      },
+      "text" : {
+        "status" : "generated",
+        "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\" data-fhir=\"generated\"><p class=\"res-header-id\"/><p style=\"border: black 1px dotted; background-color: #EEEEEE; padding: 8px; margin-bottom: 8px\">Expansion performed internally based on <a href=\"CodeSystem-mii-cs-medikation-wirkstofftyp.html\">codesystem MII CS Medikation Wirkstofftyp v2027.0.0 (CodeSystem)</a><span class=\"copy-text-inline\"><button data-clipboard-text=\"https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/wirkstofftyp|2027.0.0\" title=\"Click to Copy URL\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></p><p>This value set contains 3 concepts</p><table class=\"codes\" data-fhir=\"generated\"><tr><td><b>System</b></td><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display (de)</b></td><td><b>Definition</b></td><td><b><a href=\"https://simplifier.net/resolve?scope=de.basisprofil.r4@1.6.0&amp;canonical=http://fhir.de/ValueSet/WirkstofftypVS\">MII CM Medikation Wirkstofftyp</a></b></td><td><b>JSON</b></td><td><b>XML</b></td></tr><tr><td><a name=\"x-https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/wirkstofftyp-IN\"> </a><code>https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/wirkstofftyp</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-mii-cs-medikation-wirkstofftyp.html#mii-cs-medikation-wirkstofftyp-IN\">IN</a></td><td>Wirkstoff allgemein</td><td>The name of the substance.</td><td><span title=\"EQUIVALENT\">~</span><a href=\"https://simplifier.net/resolve?scope=de.basisprofil.r4@1.6.0&amp;canonical=http://fhir.de/CodeSystem/WirkstofftypCS#WirkstofftypCS-IN\">IN</a></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/wirkstofftyp&quot;, &quot;version&quot;: &quot;2027.0.0&quot;, &quot;code&quot;: &quot;IN&quot;, &quot;display&quot;: &quot;Wirkstoff allgemein&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/wirkstofftyp&quot;/&gt;&lt;version value=&quot;2027.0.0&quot;/&gt;&lt;code value=&quot;IN&quot;/&gt;&lt;display value=&quot;Wirkstoff allgemein&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/wirkstofftyp-PIN\"> </a><code>https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/wirkstofftyp</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-mii-cs-medikation-wirkstofftyp.html#mii-cs-medikation-wirkstofftyp-PIN\">PIN</a></td><td>Wirkstoff präzise</td><td>The name of the substance expressed precisely as a salt or ester of the ingredient.</td><td><span title=\"EQUIVALENT\">~</span><a href=\"https://simplifier.net/resolve?scope=de.basisprofil.r4@1.6.0&amp;canonical=http://fhir.de/CodeSystem/WirkstofftypCS#WirkstofftypCS-PIN\">PIN</a></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/wirkstofftyp&quot;, &quot;version&quot;: &quot;2027.0.0&quot;, &quot;code&quot;: &quot;PIN&quot;, &quot;display&quot;: &quot;Wirkstoff präzise&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/wirkstofftyp&quot;/&gt;&lt;version value=&quot;2027.0.0&quot;/&gt;&lt;code value=&quot;PIN&quot;/&gt;&lt;display value=&quot;Wirkstoff präzise&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/wirkstofftyp-MIN\"> </a><code>https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/wirkstofftyp</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-mii-cs-medikation-wirkstofftyp.html#mii-cs-medikation-wirkstofftyp-MIN\">MIN</a></td><td>Kombinationswirkstoff</td><td>The name of the substances in a combination product.</td><td><span title=\"EQUIVALENT\">~</span><a href=\"https://simplifier.net/resolve?scope=de.basisprofil.r4@1.6.0&amp;canonical=http://fhir.de/CodeSystem/WirkstofftypCS#WirkstofftypCS-MIN\">MIN</a></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/wirkstofftyp&quot;, &quot;version&quot;: &quot;2027.0.0&quot;, &quot;code&quot;: &quot;MIN&quot;, &quot;display&quot;: &quot;Kombinationswirkstoff&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/wirkstofftyp&quot;/&gt;&lt;version value=&quot;2027.0.0&quot;/&gt;&lt;code value=&quot;MIN&quot;/&gt;&lt;display value=&quot;Kombinationswirkstoff&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr></table></div>"
+      },
+      "url" : "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/ValueSet/wirkstofftyp",
+      "version" : "2027.0.0",
+      "name" : "MII_VS_Medikation_Wirkstofftyp",
+      "_name" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "en-US"
+          },
+          {
+            "url" : "content",
+            "valueString" : "MII_VS_Medikation_IngredientType"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "title" : "MII VS Medikation Wirkstofftypen",
+      "_title" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "en-US"
+          },
+          {
+            "url" : "content",
+            "valueString" : "MII VS Medikation IngredientType"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "status" : "active",
+      "experimental" : false,
+      "date" : "2024-11-14",
+      "jurisdiction" : [{
+        "coding" : [{
+          "system" : "urn:iso:std:iso:3166",
+          "code" : "DE",
+          "display" : "Germany"
+        }]
+      }],
+      "approvalDate" : "2026-12-08",
+      "effectivePeriod" : {
+        "start" : "2027"
+      },
+      "expansion" : {
+        "identifier" : "urn:uuid:a785da41-bf02-4995-b6f8-090823eac4d6",
+        "timestamp" : "2026-12-21T16:38:34+00:00",
+        "total" : 3,
+        "offset" : 0,
+        "parameter" : [{
+          "name" : "displayLanguage",
+          "valueCode" : "de"
+        },
+        {
+          "name" : "count",
+          "valueInteger" : 1000
+        },
+        {
+          "name" : "offset",
+          "valueInteger" : 0
+        },
+        {
+          "name" : "excludeNested",
+          "valueBoolean" : false
+        },
+        {
+          "name" : "system-version",
+          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/wirkstofftyp|2027.0.0"
+        },
+        {
+          "name" : "used-codesystem",
+          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/wirkstofftyp|2027.0.0"
+        }],
+        "contains" : [{
+          "system" : "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/wirkstofftyp",
+          "code" : "IN",
+          "display" : "Wirkstoff allgemein"
+        },
+        {
+          "system" : "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/wirkstofftyp",
+          "code" : "PIN",
+          "display" : "Wirkstoff präzise"
+        },
+        {
+          "system" : "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/wirkstofftyp",
+          "code" : "MIN",
+          "display" : "Kombinationswirkstoff"
+        }]
+      }
+    }
+  }]
+}
