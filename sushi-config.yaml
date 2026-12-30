@@ -275,7 +275,7 @@ extension:
 # check reject floating versions; the dependency checker proposes bumps).
 dependencies:
   # Aus der Quelle uebernommen (sushi-config.yaml auf master, Release 2026.0.1).
-  hl7.fhir.uv.ips: 2.0.0
+  hl7.fhir.uv.ips: 2.0.1
   # The package ships no ImplementationGuide resource, so SUSHI falls back to the
   # bare package canonical, which the IG Publisher rejects (IG_DEPENDENCY_DIRECT:
   # the uri must contain '/ImplementationGuide/'). The validator also requires the
